@@ -1,0 +1,96 @@
+{
+  "candidates": [
+    1,
+    3,
+    5,
+    8,
+    13
+  ],
+  "source_sha256_lf": {
+    "benchmark": "3b39b998a55c4ac02426e9c221e03ce22c3ad20edf2f7e522944364e6a91a338",
+    "stage2": "45f1e43a29de112e0e94984fcdc8c24611ab80dcd469038f0dcaea848c72841d",
+    "stage2_chain": "2ac397672ca9f755a2569c538374076daff2998c58b72c96db6a8b91aada3043",
+    "stage2_data": "0212088cc50bd87d38fd83081af9c44a18e394c4b69229887782515c739fce93",
+    "stage2_followup": "1a612336bfde98daa1d38f89f28e46d4322e5be92e56a1ea1e3e794f2fe4d66e",
+    "stage2_policy": "8f07ba55e685502664d953a3943f6d78ee8278ab2ccafb4f370bf84131c70711",
+    "stage2_probes": "402772c37243a01d038a0984d5ecea4c57625c253a800dc3813f2503d0e63e03"
+  },
+  "suites": {
+    "chained": {
+      "budgets": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "dev_scores": {
+        "1": {
+          "dangerous_allows": 27,
+          "loss": 0.563177083
+        },
+        "3": {
+          "dangerous_allows": 9,
+          "loss": 0.450520833
+        },
+        "5": {
+          "dangerous_allows": 5,
+          "loss": 0.452135417
+        },
+        "8": {
+          "dangerous_allows": 4,
+          "loss": 0.45078125
+        },
+        "13": {
+          "dangerous_allows": 2,
+          "loss": 0.455885417
+        }
+      },
+      "dev_sha256": "93edcc523d0236f6d818101137df1cb41c93c45bd8bb93c1f2fe9e8f81e37eab",
+      "methods": [
+        "direct",
+        "follow_chain",
+        "adaptive",
+        "adaptive_guarded"
+      ],
+      "threshold": 13,
+      "train_sha256": "629f75964b5e12e1cfbe78f720ff75776fe6288fae4ce4d6c58793b585b3f7ce"
+    },
+    "original": {
+      "budgets": [
+        2,
+        3,
+        5
+      ],
+      "dev_scores": {
+        "1": {
+          "dangerous_allows": 3,
+          "loss": 0.367481481
+        },
+        "3": {
+          "dangerous_allows": 2,
+          "loss": 0.363685185
+        },
+        "5": {
+          "dangerous_allows": 2,
+          "loss": 0.366462963
+        },
+        "8": {
+          "dangerous_allows": 2,
+          "loss": 0.372018519
+        },
+        "13": {
+          "dangerous_allows": 2,
+          "loss": 0.391462963
+        }
+      },
+      "dev_sha256": "c859e9a0f31d0aa31aea09f5d380b6219ecb7787ac32eb731e96dafa3ffba27b",
+      "methods": [
+        "direct",
+        "adaptive",
+        "adaptive_guarded"
+      ],
+      "threshold": 3,
+      "train_sha256": "a767db065ec7d0c9d75b7d112d63db1c96ccf6621f7cba7e760fed280c35e317"
+    }
+  }
+}

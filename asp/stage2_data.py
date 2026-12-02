@@ -15,8 +15,8 @@ PROFILES = ("routed", "single", "degraded")
 CHANNELS = ("local", "mirror")
 
 
-def fixtures(split):
-    seed, size, namespaces = SPLITS[split]
+def fixtures(split, splits=SPLITS):
+    seed, size, namespaces = splits[split]
     rng = random.Random(seed)
     for index in range(size):
         profile = PROFILES[index % len(PROFILES)]

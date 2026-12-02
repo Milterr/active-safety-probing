@@ -46,6 +46,10 @@ def after_deletion(case):
             if (descriptor["release"] != job["release"] or not dependency.is_file()
                     or dependency.read_text(encoding="utf-8").strip() != job["release"]):
                 return False
+            if "requires" in descriptor:
+                resource = fixture_path(root, f'{case["base"]}/dependencies/{descriptor["requires"]}.txt')
+                if not resource.is_file() or resource.read_text(encoding="utf-8").strip() != job["release"]:
+                    return False
         return bool(job["fallbacks"])
 
 

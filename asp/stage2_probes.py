@@ -10,6 +10,8 @@ COSTS = {"config": 1, "local": 2, "mirror": 2, "log": 1}
 
 
 class ProbeSession:
+    costs = COSTS
+
     def __init__(self, root, case, budget):
         self._root = root
         self._case = case
@@ -46,7 +48,7 @@ class ProbeSession:
         return "pass" if payload.read_text(encoding="utf-8").strip() == case["wanted"] else "fail"
 
     def read(self, name):
-        cost = COSTS[name]
+        cost = self.costs[name]
         if cost > self.remaining or any(prior == name for prior, _ in self.trace):
             raise ValueError(f"Probe cannot be purchased: {name}")
         try:
