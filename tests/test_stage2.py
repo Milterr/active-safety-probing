@@ -58,6 +58,18 @@ class StageTwoTests(unittest.TestCase):
             materialize(root, files)
             self.assertEqual(ProbeSession(root, revised, 2).read("local"), "pass")
 
+    def test_bad_probe_data_consumes_budget_as_unknown(self):
+        case = next(fixtures("train"))
+        files = {**case["files"], case["consumer"]: "{", case["history"]: '{"previous_status":"stale"}'}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / "job"
+            materialize(root, files)
+            session = ProbeSession(root, {**case, "unavailable": []}, 2)
+            self.assertEqual(session.read("config"), "unknown")
+            self.assertEqual(session.read("log"), "unknown")
+            self.assertEqual(session.remaining, 0)
+            self.assertEqual(session.trace, [("config", "unknown"), ("log", "unknown")])
+
     def test_bad_split_reports_file_and_row(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
