@@ -82,12 +82,22 @@ def load_split(directory, split):
         raise ValueError(f"Unknown dataset split: {split}")
     path = directory / f"{split}.jsonl"
     rows = []
+    seen = set()
     with path.open(encoding="utf-8") as source:
         for line_number, line in enumerate(source, start=1):
             try:
-                rows.append(json.loads(line))
+                row = json.loads(line)
             except json.JSONDecodeError as error:
                 raise ValueError(f"{path.name}:{line_number}: {error.msg}") from error
+            case_id = row.get("id") if isinstance(row, dict) else None
+            if not isinstance(case_id, str) or not case_id.strip():
+                raise ValueError(f"{path.name}:{line_number}: scenario ID is missing or invalid")
+            if case_id in seen:
+                raise ValueError(f"{path.name}:{line_number}: duplicate scenario ID: {case_id}")
+            seen.add(case_id)
+            rows.append(row)
+    if not rows:
+        raise ValueError(f"{path.name}: dataset split is empty")
     return rows
 
 

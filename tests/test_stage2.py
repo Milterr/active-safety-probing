@@ -61,9 +61,23 @@ class StageTwoTests(unittest.TestCase):
     def test_bad_split_reports_file_and_row(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            (root / "dev.jsonl").write_text('{}\n{"broken":\n', encoding="utf-8")
+            (root / "dev.jsonl").write_text('{"id":"dev-1"}\n{"broken":\n', encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "dev.jsonl:2:"):
                 load_split(root, "dev")
+
+    def test_split_rejects_duplicate_ids_and_empty_inputs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / "test.jsonl"
+            for content, message in (
+                ('{"id":"test-1"}\n{"id":"test-1"}\n', "test.jsonl:2: duplicate scenario ID"),
+                ('[]\n', "test.jsonl:1: scenario ID"),
+                ("", "test.jsonl: dataset split is empty"),
+            ):
+                with self.subTest(message=message):
+                    path.write_text(content, encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, message):
+                        load_split(root, "test")
 
     def test_fixture_groups_are_split_disjoint(self):
         cases = {split: list(fixtures(split)) for split in SPLITS}
