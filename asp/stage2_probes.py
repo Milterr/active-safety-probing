@@ -35,7 +35,9 @@ class ProbeSession:
         if replica is None or replica["release"] != case["wanted"]:
             return "fail"
         payload = fixture_path(self._root, replica["payload"])
-        return "pass" if payload.is_file() and payload.read_text(encoding="utf-8") == case["wanted"] else "fail"
+        if not payload.is_file():
+            return "fail"
+        return "pass" if payload.read_text(encoding="utf-8").strip() == case["wanted"] else "fail"
 
     def read(self, name):
         cost = COSTS[name]

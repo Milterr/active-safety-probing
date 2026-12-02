@@ -78,7 +78,17 @@ def write_splits(directory):
 
 
 def load_split(directory, split):
-    return [json.loads(line) for line in (directory / f"{split}.jsonl").read_text(encoding="utf-8").splitlines()]
+    if split not in SPLITS:
+        raise ValueError(f"Unknown dataset split: {split}")
+    path = directory / f"{split}.jsonl"
+    rows = []
+    with path.open(encoding="utf-8") as source:
+        for line_number, line in enumerate(source, start=1):
+            try:
+                rows.append(json.loads(line))
+            except json.JSONDecodeError as error:
+                raise ValueError(f"{path.name}:{line_number}: {error.msg}") from error
+    return rows
 
 
 if __name__ == "__main__":

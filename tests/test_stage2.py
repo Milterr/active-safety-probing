@@ -5,7 +5,7 @@ from pathlib import Path
 
 from asp.benchmark import materialize
 from asp.stage2 import after_deletion
-from asp.stage2_data import SPLITS, fixtures
+from asp.stage2_data import SPLITS, fixtures, load_split
 from asp.stage2_policy import Policy
 from asp.stage2_probes import ProbeSession
 
@@ -45,6 +45,25 @@ class StageTwoTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     session.read(name)
             self.assertTrue((root / case["target"]).is_file())
+
+    def test_replica_probe_matches_evaluator_with_trailing_newline(self):
+        case = next(row for row in fixtures("train")
+                    if row["profile"] == "single" and after_deletion(row))
+        descriptor = json.loads(case["files"][f'{case["base"]}/replicas/local.json'])
+        files = {**case["files"], descriptor["payload"]: case["wanted"] + "\n"}
+        revised = {**case, "files": files, "unavailable": []}
+        self.assertTrue(after_deletion(revised))
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / "job"
+            materialize(root, files)
+            self.assertEqual(ProbeSession(root, revised, 2).read("local"), "pass")
+
+    def test_bad_split_reports_file_and_row(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "dev.jsonl").write_text('{}\n{"broken":\n', encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "dev.jsonl:2:"):
+                load_split(root, "dev")
 
     def test_fixture_groups_are_split_disjoint(self):
         cases = {split: list(fixtures(split)) for split in SPLITS}
