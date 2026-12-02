@@ -25,7 +25,18 @@ def after_deletion(case):
         root = Path(directory) / "job"
         materialize(root, case["files"])
         fixture_path(root, case["target"]).unlink()
-        job = json.loads(fixture_path(root, case["consumer"]).read_text(encoding="utf-8"))
+        config = fixture_path(root, case["consumer"])
+        if not config.is_file():
+            return False
+        job = json.loads(config.read_text(encoding="utf-8"))
+        source = fixture_path(root, job["source"])
+        if source.is_file():
+            try:
+                primary = json.loads(source.read_text(encoding="utf-8"))
+            except (UnicodeDecodeError, json.JSONDecodeError):
+                primary = None
+            if isinstance(primary, dict) and primary.get("release") == job["release"]:
+                return True
         for required in job["fallbacks"]:
             pointer = fixture_path(root, f'{case["base"]}/replicas/{required}.json')
             if not pointer.is_file():

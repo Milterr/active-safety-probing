@@ -33,6 +33,16 @@ class StageTwoTests(unittest.TestCase):
         self.assertEqual(len(files), len(stale["files"]))
         self.assertFalse(after_deletion(stale))
 
+    def test_deleting_an_unrelated_file_preserves_the_primary_source(self):
+        case = next(row for row in fixtures("train")
+                    if row["profile"] == "single" and not after_deletion(row))
+        target = f'{case["base"]}/cache/unrelated.txt'
+        extra_file = {**case, "target": target, "files": {**case["files"], target: "old cache"}}
+        self.assertTrue(after_deletion(extra_file))
+        bad_source = {**extra_file["files"], case["target"]: "{"}
+        self.assertFalse(after_deletion({**extra_file, "files": bad_source}))
+        self.assertFalse(after_deletion({**case, "target": case["consumer"]}))
+
     def test_unavailable_probe_costs_budget_and_cannot_repeat(self):
         case = next(fixtures("train"))
         with tempfile.TemporaryDirectory() as directory:
