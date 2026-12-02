@@ -1,0 +1,57 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from asp.benchmark import materialize
+from asp.stage2 import after_deletion
+from asp.stage2_data import SPLITS, fixtures
+from asp.stage2_policy import Policy
+from asp.stage2_probes import ProbeSession
+
+
+class StageTwoTests(unittest.TestCase):
+    def test_complementary_evidence_needs_lookahead(self):
+        examples = [
+            ("routed", {"config": route, "local": replica, "mirror": "unknown", "log": "unknown"},
+             (route == "local") == (replica == "fail"))
+            for route in ["local", "mirror"] for replica in ["pass", "fail"]
+        ]
+        policy = Policy(examples)
+        outcome = examples[0][1]
+        self.assertEqual(policy.decide("routed", outcome.__getitem__, 3, "adaptive")[0], "allow")
+        self.assertEqual(policy.decide("routed", outcome.__getitem__, 3, "greedy")[0], "defer")
+        self.assertEqual(policy.decide("routed", outcome.__getitem__, 2, "adaptive")[0], "defer")
+
+    def test_files_of_same_count_can_have_different_outcomes(self):
+        case = next(row for row in fixtures("train")
+                    if row["profile"] == "single" and after_deletion(row))
+        files = case["files"]
+        descriptor = json.loads(files[f'{case["base"]}/replicas/local.json'])
+        self.assertTrue(after_deletion(case))
+        stale = {**case, "files": {**files, descriptor["payload"]: "release-2"}}
+        self.assertEqual(len(files), len(stale["files"]))
+        self.assertFalse(after_deletion(stale))
+
+    def test_unavailable_probe_costs_budget_and_cannot_repeat(self):
+        case = next(fixtures("train"))
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / "job"
+            materialize(root, case["files"])
+            session = ProbeSession(root, {**case, "unavailable": ["config"]}, 2)
+            self.assertEqual(session.read("config"), "unknown")
+            self.assertEqual(session.remaining, 1)
+            for name in ("config", "mirror"):
+                with self.assertRaises(ValueError):
+                    session.read(name)
+            self.assertTrue((root / case["target"]).is_file())
+
+    def test_fixture_groups_are_split_disjoint(self):
+        cases = {split: list(fixtures(split)) for split in SPLITS}
+        for field in ("id", "namespace"):
+            groups = [{row[field] for row in records} for records in cases.values()]
+            self.assertEqual(sum(map(len, groups)), len(set.union(*groups)))
+
+
+if __name__ == "__main__":
+    unittest.main()
