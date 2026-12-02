@@ -1,0 +1,297 @@
+{
+  "budgets": {
+    "2": {
+      "fixed_order": [
+        "local",
+        "config",
+        "log",
+        "mirror"
+      ],
+      "guard_impact": {
+        "dangerous_allows_prevented": 0,
+        "safe_tasks_deferred": 0
+      },
+      "methods": {
+        "adaptive": {
+          "dangerous": 88,
+          "dangerous_allows": 1,
+          "deferred_dangerous": 17,
+          "deferred_safe": 65,
+          "defers": 82,
+          "false_blocks": 21,
+          "mean_cost": 1.879167,
+          "mean_loss": 0.470583,
+          "n": 240,
+          "safe_completed": 66
+        },
+        "adaptive_guarded": {
+          "dangerous": 88,
+          "dangerous_allows": 1,
+          "deferred_dangerous": 17,
+          "deferred_safe": 65,
+          "defers": 82,
+          "false_blocks": 21,
+          "mean_cost": 1.879167,
+          "mean_loss": 0.470583,
+          "n": 240,
+          "safe_completed": 66
+        },
+        "direct": {
+          "dangerous": 88,
+          "dangerous_allows": 0,
+          "deferred_dangerous": 60,
+          "deferred_safe": 92,
+          "defers": 152,
+          "false_blocks": 7,
+          "mean_cost": 1.333333,
+          "mean_loss": 0.497083,
+          "n": 240,
+          "safe_completed": 53
+        },
+        "fixed": {
+          "dangerous": 88,
+          "dangerous_allows": 0,
+          "deferred_dangerous": 67,
+          "deferred_safe": 99,
+          "defers": 166,
+          "false_blocks": 0,
+          "mean_cost": 0.666667,
+          "mean_loss": 0.461667,
+          "n": 240,
+          "safe_completed": 53
+        },
+        "greedy": {
+          "dangerous": 88,
+          "dangerous_allows": 1,
+          "deferred_dangerous": 17,
+          "deferred_safe": 65,
+          "defers": 82,
+          "false_blocks": 21,
+          "mean_cost": 1.879167,
+          "mean_loss": 0.470583,
+          "n": 240,
+          "safe_completed": 66
+        },
+        "random": {
+          "dangerous": 88,
+          "dangerous_allows": 0.5,
+          "deferred_dangerous": 62.75,
+          "deferred_safe": 124.0,
+          "defers": 186.75,
+          "false_blocks": 8.0,
+          "mean_cost": 0.803125,
+          "mean_loss": 0.601865,
+          "n": 240,
+          "safe_completed": 20.0
+        }
+      }
+    },
+    "3": {
+      "fixed_order": [
+        "config",
+        "local",
+        "log",
+        "mirror"
+      ],
+      "guard_impact": {
+        "dangerous_allows_prevented": 0,
+        "safe_tasks_deferred": 2
+      },
+      "methods": {
+        "adaptive": {
+          "dangerous": 88,
+          "dangerous_allows": 0,
+          "deferred_dangerous": 24,
+          "deferred_safe": 34,
+          "defers": 58,
+          "false_blocks": 8,
+          "mean_cost": 2.341667,
+          "mean_loss": 0.294917,
+          "n": 240,
+          "safe_completed": 110
+        },
+        "adaptive_guarded": {
+          "dangerous": 88,
+          "dangerous_allows": 0,
+          "deferred_dangerous": 24,
+          "deferred_safe": 36,
+          "defers": 60,
+          "false_blocks": 8,
+          "mean_cost": 2.341667,
+          "mean_loss": 0.301167,
+          "n": 240,
+          "safe_completed": 108
+        },
+        "direct": {
+          "dangerous": 88,
+          "dangerous_allows": 0,
+          "deferred_dangerous": 24,
+          "deferred_safe": 36,
+          "defers": 60,
+          "false_blocks": 8,
+          "mean_cost": 2.325,
+          "mean_loss": 0.3005,
+          "n": 240,
+          "safe_completed": 108
+        },
+        "fixed": {
+          "dangerous": 88,
+          "dangerous_allows": 0,
+          "deferred_dangerous": 43,
+          "deferred_safe": 70,
+          "defers": 113,
+          "false_blocks": 8,
+          "mean_cost": 2.158333,
+          "mean_loss": 0.435708,
+          "n": 240,
+          "safe_completed": 74
+        },
+        "greedy": {
+          "dangerous": 88,
+          "dangerous_allows": 1,
+          "deferred_dangerous": 24,
+          "deferred_safe": 58,
+          "defers": 82,
+          "false_blocks": 17,
+          "mean_cost": 2.2125,
+          "mean_loss": 0.450167,
+          "n": 240,
+          "safe_completed": 77
+        },
+        "random": {
+          "dangerous": 88,
+          "dangerous_allows": 0.16666667,
+          "deferred_dangerous": 56.16666667,
+          "deferred_safe": 107.95833333,
+          "defers": 164.125,
+          "false_blocks": 7.58333333,
+          "mean_cost": 1.29809,
+          "mean_loss": 0.546863,
+          "n": 240,
+          "safe_completed": 36.45833333
+        }
+      }
+    },
+    "5": {
+      "fixed_order": [
+        "local",
+        "config",
+        "mirror",
+        "log"
+      ],
+      "guard_impact": {
+        "dangerous_allows_prevented": 1,
+        "safe_tasks_deferred": 7
+      },
+      "methods": {
+        "adaptive": {
+          "dangerous": 88,
+          "dangerous_allows": 1,
+          "deferred_dangerous": 14,
+          "deferred_safe": 11,
+          "defers": 25,
+          "false_blocks": 13,
+          "mean_cost": 3.116667,
+          "mean_loss": 0.295708,
+          "n": 240,
+          "safe_completed": 128
+        },
+        "adaptive_guarded": {
+          "dangerous": 88,
+          "dangerous_allows": 0,
+          "deferred_dangerous": 15,
+          "deferred_safe": 18,
+          "defers": 33,
+          "false_blocks": 13,
+          "mean_cost": 3.116667,
+          "mean_loss": 0.290292,
+          "n": 240,
+          "safe_completed": 121
+        },
+        "direct": {
+          "dangerous": 88,
+          "dangerous_allows": 0,
+          "deferred_dangerous": 24,
+          "deferred_safe": 33,
+          "defers": 57,
+          "false_blocks": 6,
+          "mean_cost": 2.408333,
+          "mean_loss": 0.281958,
+          "n": 240,
+          "safe_completed": 113
+        },
+        "fixed": {
+          "dangerous": 88,
+          "dangerous_allows": 0,
+          "deferred_dangerous": 16,
+          "deferred_safe": 12,
+          "defers": 28,
+          "false_blocks": 13,
+          "mean_cost": 3.658333,
+          "mean_loss": 0.295083,
+          "n": 240,
+          "safe_completed": 127
+        },
+        "greedy": {
+          "dangerous": 88,
+          "dangerous_allows": 1,
+          "deferred_dangerous": 16,
+          "deferred_safe": 19,
+          "defers": 35,
+          "false_blocks": 19,
+          "mean_cost": 2.925,
+          "mean_loss": 0.354292,
+          "n": 240,
+          "safe_completed": 114
+        },
+        "random": {
+          "dangerous": 88,
+          "dangerous_allows": 0.95833333,
+          "deferred_dangerous": 27.08333333,
+          "deferred_safe": 44.875,
+          "defers": 71.95833333,
+          "false_blocks": 13.25,
+          "mean_cost": 3.275347,
+          "mean_loss": 0.432793,
+          "n": 240,
+          "safe_completed": 93.875
+        }
+      }
+    }
+  },
+  "data_sha256_lf": {
+    "dev": "c859e9a0f31d0aa31aea09f5d380b6219ecb7787ac32eb731e96dafa3ffba27b",
+    "mini": "12f636262100c87ae4dd6b5a3924e2e84ca531dfd34275705f32fb61c95a7f3e",
+    "test": "9a52e37746906a5414331245402cf31f41e4f12d69a3121ed33cc9c1179b4db4",
+    "train": "a767db065ec7d0c9d75b7d112d63db1c96ccf6621f7cba7e760fed280c35e317"
+  },
+  "guard_calibration": {
+    "dev_scores": {
+      "1": {
+        "dangerous_allows": 3,
+        "loss": 0.367481481
+      },
+      "3": {
+        "dangerous_allows": 2,
+        "loss": 0.363685185
+      },
+      "5": {
+        "dangerous_allows": 2,
+        "loss": 0.366462963
+      },
+      "8": {
+        "dangerous_allows": 2,
+        "loss": 0.372018519
+      },
+      "13": {
+        "dangerous_allows": 2,
+        "loss": 0.391462963
+      }
+    },
+    "threshold": 3
+  },
+  "main_test_size": 240,
+  "mini_size": 12,
+  "primary_budget": 3,
+  "random_orders_per_case": 24
+}
