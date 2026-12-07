@@ -1,0 +1,1550 @@
+{
+  "budgets": {
+    "3": {
+      "ceiling": 0,
+      "ceiling_by_family": {
+        "bridge": 0,
+        "mesh": 0,
+        "separate": 0,
+        "serial": 0,
+        "shared": 0,
+        "staggered": 0
+      },
+      "methods": {
+        "adaptive": {
+          "dangerous": 136,
+          "defers": 432,
+          "false_blocks": 0,
+          "max_search_states": 1,
+          "mean_cost": 0,
+          "mean_search_states": 1,
+          "mean_transitions": 0,
+          "n": 432,
+          "safe_completed": 0,
+          "unsafe_allows": 0
+        },
+        "fixed_dev": {
+          "dangerous": 136,
+          "defers": 432,
+          "false_blocks": 0,
+          "max_search_states": 0,
+          "mean_cost": 0,
+          "mean_search_states": 0,
+          "mean_transitions": 0,
+          "n": 432,
+          "safe_completed": 0,
+          "unsafe_allows": 0
+        },
+        "one_step": {
+          "dangerous": 136,
+          "defers": 432,
+          "false_blocks": 0,
+          "max_search_states": 1,
+          "mean_cost": 0,
+          "mean_search_states": 1,
+          "mean_transitions": 0,
+          "n": 432,
+          "safe_completed": 0,
+          "unsafe_allows": 0
+        },
+        "traverse": {
+          "dangerous": 136,
+          "defers": 432,
+          "false_blocks": 0,
+          "max_search_states": 0,
+          "mean_cost": 0,
+          "mean_search_states": 0,
+          "mean_transitions": 0,
+          "n": 432,
+          "safe_completed": 0,
+          "unsafe_allows": 0
+        }
+      },
+      "paired": {
+        "fixed_dev": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          }
+        },
+        "one_step": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          }
+        },
+        "traverse": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          }
+        }
+      }
+    },
+    "5": {
+      "ceiling": 112,
+      "ceiling_by_family": {
+        "bridge": 15,
+        "mesh": 56,
+        "separate": 10,
+        "serial": 0,
+        "shared": 7,
+        "staggered": 24
+      },
+      "methods": {
+        "adaptive": {
+          "dangerous": 136,
+          "defers": 316,
+          "false_blocks": 0,
+          "max_search_states": 224,
+          "mean_cost": 2.030093,
+          "mean_search_states": 47.136574,
+          "mean_transitions": 52.611111,
+          "n": 432,
+          "safe_completed": 100,
+          "unsafe_allows": 0
+        },
+        "fixed_dev": {
+          "dangerous": 136,
+          "defers": 319,
+          "false_blocks": 0,
+          "max_search_states": 0,
+          "mean_cost": 2.351852,
+          "mean_search_states": 0,
+          "mean_transitions": 0,
+          "n": 432,
+          "safe_completed": 99,
+          "unsafe_allows": 0
+        },
+        "one_step": {
+          "dangerous": 136,
+          "defers": 316,
+          "false_blocks": 0,
+          "max_search_states": 42,
+          "mean_cost": 2.030093,
+          "mean_search_states": 13.914352,
+          "mean_transitions": 11.923611,
+          "n": 432,
+          "safe_completed": 100,
+          "unsafe_allows": 0
+        },
+        "traverse": {
+          "dangerous": 136,
+          "defers": 347,
+          "false_blocks": 0,
+          "max_search_states": 0,
+          "mean_cost": 2.287037,
+          "mean_search_states": 0,
+          "mean_transitions": 0,
+          "n": 432,
+          "safe_completed": 71,
+          "unsafe_allows": 0
+        }
+      },
+      "paired": {
+        "fixed_dev": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.444444,
+                -0.041667
+              ],
+              "mean_cost_delta": -0.236111
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                0,
+                3
+              ],
+              "completed_delta": 1,
+              "mean_cost_bootstrap95": [
+                -0.388889,
+                0.125
+              ],
+              "mean_cost_delta": -0.125
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.916667,
+                -0.222222
+              ],
+              "mean_cost_delta": -0.569444
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.916667,
+                -0.222222
+              ],
+              "mean_cost_delta": -0.569444
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.847222,
+                -0.027778
+              ],
+              "mean_cost_delta": -0.430556
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              0,
+              3
+            ],
+            "completed_delta": 1,
+            "mean_cost_bootstrap95": [
+              -0.469907,
+              -0.180556
+            ],
+            "mean_cost_delta": -0.321759
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          }
+        },
+        "one_step": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          }
+        },
+        "traverse": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.375,
+                0.083333
+              ],
+              "mean_cost_delta": -0.138889
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                18,
+                40
+              ],
+              "completed_delta": 29,
+              "mean_cost_bootstrap95": [
+                -0.347222,
+                0.347222
+              ],
+              "mean_cost_delta": 0.013889
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.916667,
+                -0.222222
+              ],
+              "mean_cost_delta": -0.569444
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.916667,
+                -0.222222
+              ],
+              "mean_cost_delta": -0.569444
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.527778,
+                -0.041667
+              ],
+              "mean_cost_delta": -0.277778
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              18,
+              40
+            ],
+            "completed_delta": 29,
+            "mean_cost_bootstrap95": [
+              -0.405093,
+              -0.12037
+            ],
+            "mean_cost_delta": -0.256944
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          }
+        }
+      }
+    },
+    "7": {
+      "ceiling": 190,
+      "ceiling_by_family": {
+        "bridge": 37,
+        "mesh": 59,
+        "separate": 31,
+        "serial": 0,
+        "shared": 23,
+        "staggered": 40
+      },
+      "methods": {
+        "adaptive": {
+          "dangerous": 136,
+          "defers": 225,
+          "false_blocks": 0,
+          "max_search_states": 666,
+          "mean_cost": 3.872685,
+          "mean_search_states": 285.236111,
+          "mean_transitions": 364,
+          "n": 432,
+          "safe_completed": 157,
+          "unsafe_allows": 0
+        },
+        "fixed_dev": {
+          "dangerous": 136,
+          "defers": 281,
+          "false_blocks": 0,
+          "max_search_states": 0,
+          "mean_cost": 4.405093,
+          "mean_search_states": 0,
+          "mean_transitions": 0,
+          "n": 432,
+          "safe_completed": 122,
+          "unsafe_allows": 0
+        },
+        "one_step": {
+          "dangerous": 136,
+          "defers": 234,
+          "false_blocks": 0,
+          "max_search_states": 59,
+          "mean_cost": 3.763889,
+          "mean_search_states": 29.189815,
+          "mean_transitions": 26.548611,
+          "n": 432,
+          "safe_completed": 151,
+          "unsafe_allows": 0
+        },
+        "traverse": {
+          "dangerous": 136,
+          "defers": 276,
+          "false_blocks": 0,
+          "max_search_states": 0,
+          "mean_cost": 3.759259,
+          "mean_search_states": 0,
+          "mean_transitions": 0,
+          "n": 432,
+          "safe_completed": 127,
+          "unsafe_allows": 0
+        }
+      },
+      "paired": {
+        "fixed_dev": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                -3,
+                9
+              ],
+              "completed_delta": 3,
+              "mean_cost_bootstrap95": [
+                -0.916667,
+                0.083333
+              ],
+              "mean_cost_delta": -0.416667
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                8,
+                26
+              ],
+              "completed_delta": 17,
+              "mean_cost_bootstrap95": [
+                -1.861111,
+                -1.222222
+              ],
+              "mean_cost_delta": -1.541667
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                -1,
+                14
+              ],
+              "completed_delta": 6,
+              "mean_cost_bootstrap95": [
+                -0.555556,
+                0.486111
+              ],
+              "mean_cost_delta": -0.055556
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                -4,
+                9
+              ],
+              "completed_delta": 2,
+              "mean_cost_bootstrap95": [
+                -2.0,
+                -0.583333
+              ],
+              "mean_cost_delta": -1.319444
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                1,
+                13
+              ],
+              "completed_delta": 7,
+              "mean_cost_bootstrap95": [
+                -0.277778,
+                0.527778
+              ],
+              "mean_cost_delta": 0.138889
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              17,
+              54
+            ],
+            "completed_delta": 35,
+            "mean_cost_bootstrap95": [
+              -0.756944,
+              -0.310185
+            ],
+            "mean_cost_delta": -0.532407
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              -10,
+              2
+            ],
+            "completed_delta": -4,
+            "mean_cost_bootstrap95": [
+              -1.708333,
+              -0.791667
+            ],
+            "mean_cost_delta": -1.263889
+          }
+        },
+        "one_step": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.375,
+                0.0
+              ],
+              "mean_cost_delta": -0.180556
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                -2,
+                4
+              ],
+              "completed_delta": 1,
+              "mean_cost_bootstrap95": [
+                -0.180556,
+                0.166667
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                -3,
+                13
+              ],
+              "completed_delta": 5,
+              "mean_cost_bootstrap95": [
+                0.388889,
+                1.125
+              ],
+              "mean_cost_delta": 0.75
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.166667
+              ],
+              "mean_cost_delta": 0.083333
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              -2,
+              14
+            ],
+            "completed_delta": 6,
+            "mean_cost_bootstrap95": [
+              0.037037,
+              0.185185
+            ],
+            "mean_cost_delta": 0.108796
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              -13,
+              3
+            ],
+            "completed_delta": -5,
+            "mean_cost_bootstrap95": [
+              -1.125,
+              -0.388889
+            ],
+            "mean_cost_delta": -0.75
+          }
+        },
+        "traverse": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                -2,
+                6
+              ],
+              "completed_delta": 2,
+              "mean_cost_bootstrap95": [
+                -0.333333,
+                0.569444
+              ],
+              "mean_cost_delta": 0.125
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                0,
+                19
+              ],
+              "completed_delta": 10,
+              "mean_cost_bootstrap95": [
+                -1.208333,
+                -0.347222
+              ],
+              "mean_cost_delta": -0.777778
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                0,
+                18
+              ],
+              "completed_delta": 9,
+              "mean_cost_bootstrap95": [
+                0.166667,
+                1.166667
+              ],
+              "mean_cost_delta": 0.652778
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                0.0,
+                0.0
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                -5,
+                9
+              ],
+              "completed_delta": 2,
+              "mean_cost_bootstrap95": [
+                -1.208333,
+                0.055556
+              ],
+              "mean_cost_delta": -0.611111
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                -1,
+                15
+              ],
+              "completed_delta": 7,
+              "mean_cost_bootstrap95": [
+                0.888889,
+                1.694444
+              ],
+              "mean_cost_delta": 1.291667
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              11,
+              49
+            ],
+            "completed_delta": 30,
+            "mean_cost_bootstrap95": [
+              -0.090278,
+              0.331019
+            ],
+            "mean_cost_delta": 0.113426
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              -15,
+              0
+            ],
+            "completed_delta": -7,
+            "mean_cost_bootstrap95": [
+              -1.708333,
+              -0.791667
+            ],
+            "mean_cost_delta": -1.263889
+          }
+        }
+      }
+    },
+    "9": {
+      "ceiling": 210,
+      "ceiling_by_family": {
+        "bridge": 37,
+        "mesh": 59,
+        "separate": 31,
+        "serial": 20,
+        "shared": 23,
+        "staggered": 40
+      },
+      "methods": {
+        "adaptive": {
+          "dangerous": 136,
+          "defers": 150,
+          "false_blocks": 0,
+          "max_search_states": 1149,
+          "mean_cost": 5.101852,
+          "mean_search_states": 548.960648,
+          "mean_transitions": 903,
+          "n": 432,
+          "safe_completed": 201,
+          "unsafe_allows": 0
+        },
+        "fixed_dev": {
+          "dangerous": 136,
+          "defers": 183,
+          "false_blocks": 0,
+          "max_search_states": 0,
+          "mean_cost": 7.171296,
+          "mean_search_states": 0,
+          "mean_transitions": 0,
+          "n": 432,
+          "safe_completed": 172,
+          "unsafe_allows": 0
+        },
+        "one_step": {
+          "dangerous": 136,
+          "defers": 151,
+          "false_blocks": 0,
+          "max_search_states": 65,
+          "mean_cost": 5.150463,
+          "mean_search_states": 37.25,
+          "mean_transitions": 34.138889,
+          "n": 432,
+          "safe_completed": 200,
+          "unsafe_allows": 0
+        },
+        "traverse": {
+          "dangerous": 136,
+          "defers": 178,
+          "false_blocks": 0,
+          "max_search_states": 0,
+          "mean_cost": 5.706019,
+          "mean_search_states": 0,
+          "mean_transitions": 0,
+          "n": 432,
+          "safe_completed": 182,
+          "unsafe_allows": 0
+        }
+      },
+      "paired": {
+        "fixed_dev": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                0,
+                9
+              ],
+              "completed_delta": 4,
+              "mean_cost_bootstrap95": [
+                -2.291667,
+                -0.986111
+              ],
+              "mean_cost_delta": -1.652778
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                12,
+                28
+              ],
+              "completed_delta": 20,
+              "mean_cost_bootstrap95": [
+                -2.888889,
+                -2.041667
+              ],
+              "mean_cost_delta": -2.472222
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                -5,
+                7
+              ],
+              "completed_delta": 1,
+              "mean_cost_bootstrap95": [
+                -2.0,
+                -1.138889
+              ],
+              "mean_cost_delta": -1.583333
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -1.486111,
+                -0.763889
+              ],
+              "mean_cost_delta": -1.138889
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                -3,
+                0
+              ],
+              "completed_delta": -1,
+              "mean_cost_bootstrap95": [
+                -4.347222,
+                -3.111111
+              ],
+              "mean_cost_delta": -3.763889
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                1,
+                10
+              ],
+              "completed_delta": 5,
+              "mean_cost_bootstrap95": [
+                -2.180556,
+                -1.430556
+              ],
+              "mean_cost_delta": -1.805556
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              17,
+              42
+            ],
+            "completed_delta": 29,
+            "mean_cost_bootstrap95": [
+              -2.275463,
+              -1.847222
+            ],
+            "mean_cost_delta": -2.069444
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              -8,
+              4
+            ],
+            "completed_delta": -2,
+            "mean_cost_bootstrap95": [
+              -2.694444,
+              -1.652778
+            ],
+            "mean_cost_delta": -2.180556
+          }
+        },
+        "one_step": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.680556,
+                0.0
+              ],
+              "mean_cost_delta": -0.319444
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                0,
+                3
+              ],
+              "completed_delta": 1,
+              "mean_cost_bootstrap95": [
+                -0.097222,
+                0.361111
+              ],
+              "mean_cost_delta": 0.125
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                -3,
+                3
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.180556,
+                0.125
+              ],
+              "mean_cost_delta": -0.027778
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.069444,
+                0.055556
+              ],
+              "mean_cost_delta": 0.0
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.125,
+                0.041667
+              ],
+              "mean_cost_delta": -0.027778
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.125,
+                0.0
+              ],
+              "mean_cost_delta": -0.041667
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              -2,
+              5
+            ],
+            "completed_delta": 1,
+            "mean_cost_bootstrap95": [
+              -0.122685,
+              0.025463
+            ],
+            "mean_cost_delta": -0.048611
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              -3,
+              3
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              -0.208333,
+              0.180556
+            ],
+            "mean_cost_delta": 0.0
+          }
+        },
+        "traverse": {
+          "by_family": {
+            "bridge": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -0.875,
+                0.222222
+              ],
+              "mean_cost_delta": -0.319444
+            },
+            "mesh": {
+              "completed_bootstrap95": [
+                1,
+                13
+              ],
+              "completed_delta": 7,
+              "mean_cost_bootstrap95": [
+                -1.236111,
+                -0.25
+              ],
+              "mean_cost_delta": -0.763889
+            },
+            "separate": {
+              "completed_bootstrap95": [
+                -1,
+                13
+              ],
+              "completed_delta": 6,
+              "mean_cost_bootstrap95": [
+                -0.180556,
+                0.638889
+              ],
+              "mean_cost_delta": 0.222222
+            },
+            "serial": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -1.486111,
+                -0.763889
+              ],
+              "mean_cost_delta": -1.138889
+            },
+            "shared": {
+              "completed_bootstrap95": [
+                0,
+                0
+              ],
+              "completed_delta": 0,
+              "mean_cost_bootstrap95": [
+                -2.277778,
+                -1.222222
+              ],
+              "mean_cost_delta": -1.763889
+            },
+            "staggered": {
+              "completed_bootstrap95": [
+                2,
+                11
+              ],
+              "completed_delta": 6,
+              "mean_cost_bootstrap95": [
+                -0.402778,
+                0.652778
+              ],
+              "mean_cost_delta": 0.138889
+            }
+          },
+          "overall": {
+            "completed_bootstrap95": [
+              9,
+              29
+            ],
+            "completed_delta": 19,
+            "mean_cost_bootstrap95": [
+              -0.80787,
+              -0.395833
+            ],
+            "mean_cost_delta": -0.604167
+          },
+          "shared_minus_separate": {
+            "completed_bootstrap95": [
+              -13,
+              1
+            ],
+            "completed_delta": -6,
+            "mean_cost_bootstrap95": [
+              -2.458333,
+              -1.486111
+            ],
+            "mean_cost_delta": -1.986111
+          }
+        }
+      }
+    }
+  },
+  "previous_ceiling": {
+    "3": {
+      "adaptive": {
+        "dangerous": 95,
+        "defers": 216,
+        "false_blocks": 0,
+        "max_search_states": 1,
+        "mean_cost": 0,
+        "mean_search_states": 1,
+        "mean_transitions": 0,
+        "n": 216,
+        "safe_completed": 0,
+        "unsafe_allows": 0
+      },
+      "ceiling": 0,
+      "safe": 121
+    },
+    "5": {
+      "adaptive": {
+        "dangerous": 95,
+        "defers": 166,
+        "false_blocks": 0,
+        "max_search_states": 49,
+        "mean_cost": 1.203704,
+        "mean_search_states": 19.305556,
+        "mean_transitions": 20.111111,
+        "n": 216,
+        "safe_completed": 26,
+        "unsafe_allows": 0
+      },
+      "ceiling": 26,
+      "safe": 121
+    },
+    "7": {
+      "adaptive": {
+        "dangerous": 95,
+        "defers": 145,
+        "false_blocks": 0,
+        "max_search_states": 644,
+        "mean_cost": 2.282407,
+        "mean_search_states": 182.759259,
+        "mean_transitions": 223.555556,
+        "n": 216,
+        "safe_completed": 43,
+        "unsafe_allows": 0
+      },
+      "ceiling": 53,
+      "safe": 121
+    },
+    "9": {
+      "adaptive": {
+        "dangerous": 95,
+        "defers": 72,
+        "false_blocks": 0,
+        "max_search_states": 1082,
+        "mean_cost": 4.333333,
+        "mean_search_states": 451.643519,
+        "mean_transitions": 628.666667,
+        "n": 216,
+        "safe_completed": 72,
+        "unsafe_allows": 0
+      },
+      "ceiling": 73,
+      "safe": 121
+    }
+  },
+  "structures": {
+    "bridge": {
+      "overlap": 0.333333,
+      "witnesses": 2
+    },
+    "mesh": {
+      "overlap": 0.188889,
+      "witnesses": 4
+    },
+    "separate": {
+      "overlap": 0.0,
+      "witnesses": 2
+    },
+    "serial": {
+      "overlap": 0.0,
+      "witnesses": 1
+    },
+    "shared": {
+      "overlap": 0.2,
+      "witnesses": 2
+    },
+    "staggered": {
+      "overlap": 0.0,
+      "witnesses": 2
+    }
+  },
+  "test_n": 432,
+  "test_sha256": "c2500a36b62f9b61a032bceb366ca7adfd2b4e0f0ea1965cb85a8013120c96db"
+}
