@@ -1,0 +1,69 @@
+{
+  "adaptive_depth": 3,
+  "all_priority_names": [
+    "cheapest",
+    "costliest",
+    "parent_first",
+    "leaf_first",
+    "screen_failure",
+    "trusted_first",
+    "shared_first",
+    "cheap_shared",
+    "screen_shared",
+    "cheap_trusted_shared",
+    "parent_shared"
+  ],
+  "block_bonus": 0.15,
+  "budgets": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "designs": [
+    "long",
+    "joint",
+    "third"
+  ],
+  "fixed_priorities": {
+    "3": "cheapest",
+    "5": "trusted_first",
+    "7": "parent_first",
+    "9": "parent_first"
+  },
+  "matched_edits": {
+    "joint": [
+      6,
+      3,
+      1
+    ],
+    "long": [
+      4,
+      2,
+      1
+    ],
+    "third": [
+      6,
+      3,
+      1
+    ]
+  },
+  "one_step_depth": 1,
+  "parent_protocol_sha256_lf": "ae34398f3dbb7dd79bb4e082ceeb19905dbba7ef3d1765a956b5fb59f82e409f",
+  "price": 0.035,
+  "primary_budget": 7,
+  "source_sha256_lf": {
+    "benchmark": "3b39b998a55c4ac02426e9c221e03ce22c3ad20edf2f7e522944364e6a91a338",
+    "stage3": "57ccce7361da4513307feaa4c389d679c95edc34c391fc4d7d3733f1c0b6d76e",
+    "stage3_data": "90a2129386a0bf2e9bee1b9fdf44222ee8566163b6f8cbae696f8a07f546c217",
+    "stage3_fixture": "d2a70be3fb0d13d4105f0cb276b4cd117b692a690975f462d16d35264ef3aebd",
+    "stage3_policy": "2e1ce6d8af1746ab36b4b3729f1b140eb73204ce76c6be25f27258ad7eb1586b",
+    "stage3_proof": "6c21a4279b1af3d8dbd70ce7c4a99aa3c5d39adf7354c6c59b74f51276a96787",
+    "stage3_robustness": "83406041dec9a3b5241d088ea2ed02b4bab22db293b0331edf7c3d4649d81df5",
+    "stage3_robustness_data": "b3e7467f6ad77474b21c78e3b9d071df9313005d3ba51141e28c9be2440d8b21",
+    "stage3_robustness_policy": "93028986f338e259da56db38d8d8db1eaf78aed23e04366629aba997c39485e5",
+    "stage3_transfer": "f753f1ab201b15dd93e44f8cba8759ec61b8ecc69e3814288402bd99c1c6677f",
+    "stage3_transfer_data": "28b44338675932221a508c6b3fe04931390567976a9624016c494e46514f46b2",
+    "stage3_transfer_policy": "22dcce21ef177d2c221bcbc04a7127c6bd4c52101b5d575fbc27f42f11b73ec6"
+  }
+}
