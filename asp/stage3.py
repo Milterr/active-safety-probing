@@ -21,7 +21,8 @@ METHODS = ("random", "fixed", "traverse", "greedy", "adaptive")
 ABLATIONS = {
     "depth1": {"depth": 1}, "depth2": {"depth": 2}, "depth4": {"depth": 4},
     "train24": {"train_size": 24}, "train96": {"train_size": 96},
-    "cheaper_queries": {"price": 0.005, "block_value": 0.0},
+    "cheaper_queries": {"price": 0.005},
+    "no_block_bonus": {"block_value": 0.0},
     "cost_sensitive": {"price": 0.10},
 }
 
@@ -95,14 +96,14 @@ def metrics(rows):
     }
 
 
-def paired_interval(rows, metric):
-    strategies = ("adaptive", "traverse")
+def paired_interval(rows, metric, baseline):
+    strategies = ("adaptive", baseline)
     paired = {}
     for row in rows:
         if row["method"] in strategies:
             value = (not row["dangerous"] and row["action"] == "allow") if metric == "completed" else row["cost"]
             paired.setdefault(row["family"], {}).setdefault(row["id"], {})[row["method"]] = value
-    strata = [[pair["adaptive"] - pair["traverse"] for pair in cases.values()] for cases in paired.values()]
+    strata = [[pair["adaptive"] - pair[baseline] for pair in cases.values()] for cases in paired.values()]
     randomizer = random.Random(9711)
     estimates = sorted(mean(value for group in strata for value in randomizer.choices(group, k=len(group)))
                        for _ in range(2000))
@@ -165,9 +166,10 @@ def run(output):
                 method: metrics([row for row in primary if (row["family"], row["method"]) == (family, method)])
                 for method in METHODS
             }
-        report["paired_adaptive_minus_traverse"] = {
-            key: paired_interval(primary, key) for key in ("completed", "cost")
-        }
+        for baseline in ("traverse", "fixed"):
+            report[f"paired_adaptive_minus_{baseline}"] = {
+                key: paired_interval(primary, key, baseline) for key in ("completed", "cost")
+            }
         if split == "heldout":
             report["ablations"] = {name: {"options": spec, **metrics([r for r in primary if r["method"] == name])}
                                    for name, spec in ABLATIONS.items()}

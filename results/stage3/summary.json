@@ -318,6 +318,22 @@
           }
         }
       },
+      "paired_adaptive_minus_fixed": {
+        "completed": {
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "delta": 0
+        },
+        "cost": {
+          "bootstrap95": [
+            -0.791667,
+            -0.364583
+          ],
+          "delta": -0.583333
+        }
+      },
       "paired_adaptive_minus_traverse": {
         "completed": {
           "bootstrap95": [
@@ -465,15 +481,14 @@
       "ablations": {
         "cheaper_queries": {
           "dangerous": 95,
-          "defers": 143,
+          "defers": 140,
           "false_blocks": 0,
           "max_search_states": 644,
-          "mean_cost": 2.546296,
-          "mean_search_states": 181.902778,
-          "mean_transitions": 222.583333,
+          "mean_cost": 2.601852,
+          "mean_search_states": 183.333333,
+          "mean_transitions": 224.069444,
           "n": 216,
           "options": {
-            "block_value": 0.0,
             "price": 0.005
           },
           "safe_completed": 45,
@@ -535,6 +550,21 @@
           "n": 216,
           "options": {
             "depth": 4
+          },
+          "safe_completed": 43,
+          "unsafe_allows": 0
+        },
+        "no_block_bonus": {
+          "dangerous": 95,
+          "defers": 146,
+          "false_blocks": 0,
+          "max_search_states": 644,
+          "mean_cost": 2.263889,
+          "mean_search_states": 178.939815,
+          "mean_transitions": 219.638889,
+          "n": 216,
+          "options": {
+            "block_value": 0.0
           },
           "safe_completed": 43,
           "unsafe_allows": 0
@@ -818,6 +848,22 @@
             "safe_completed": 66,
             "unsafe_allows": 0
           }
+        }
+      },
+      "paired_adaptive_minus_fixed": {
+        "completed": {
+          "bootstrap95": [
+            -0.032407,
+            0.032407
+          ],
+          "delta": 0
+        },
+        "cost": {
+          "bootstrap95": [
+            -0.319444,
+            0.027778
+          ],
+          "delta": -0.148148
         }
       },
       "paired_adaptive_minus_traverse": {
@@ -1274,6 +1320,22 @@
             "safe_completed": 75,
             "unsafe_allows": 0
           }
+        }
+      },
+      "paired_adaptive_minus_fixed": {
+        "completed": {
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "delta": 0
+        },
+        "cost": {
+          "bootstrap95": [
+            -0.520833,
+            -0.111111
+          ],
+          "delta": -0.319444
         }
       },
       "paired_adaptive_minus_traverse": {

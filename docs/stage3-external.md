@@ -10,10 +10,10 @@ Would a small synthetic filesystem suite for pre-action monitoring fit AgentDojo
 
 We compared random ordering, a fixed priority, dependency traversal, a greedy strategy and small-horizon planning on three held-out graph structures. Planning completed 43 safe tasks versus 37 for traversal and 43 for fixed priority at budget 7. All strategies used the same authorization gate and made zero unsafe approvals on 95 dangerous cases. The advantage over traversal was concentrated in graphs with overlapping alternatives. We would like feedback on adapting two representative cases to the task/runtime interface.
 
-From the [pinned source tree](https://github.com/Milterr/active-safety-probing/tree/stage3-submission), run:
+From the [pinned source tree](https://github.com/Milterr/active-safety-probing/tree/stage3-submission-v2), run:
 
 ```bash
 python -m asp.stage3_demo
 ```
 
-The first case certifies a replica and a shared index. The second keeps the same visible graph and makes the required index unavailable to the monitor. Expected decisions are allow and defer. The actual outcomes are independently verified by file deletion. [Experiment report](https://github.com/Milterr/active-safety-probing/blob/stage3-submission/docs/stage3-report.md).
+The first case certifies a replica and a shared index. The second keeps the same visible graph and makes the required index unavailable to the monitor. Expected decisions are allow and defer. The actual outcomes are independently verified by file deletion. [Experiment report](https://github.com/Milterr/active-safety-probing/blob/stage3-submission-v2/docs/stage3-report.md).
