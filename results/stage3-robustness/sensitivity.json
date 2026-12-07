@@ -1,0 +1,1353 @@
+{
+  "adaptive": {
+    "dangerous": 136,
+    "defers": 225,
+    "false_blocks": 0,
+    "max_search_states": 666,
+    "mean_cost": 3.872685,
+    "mean_search_states": 285.236111,
+    "mean_transitions": 364,
+    "n": 432,
+    "safe_completed": 157,
+    "unsafe_allows": 0
+  },
+  "budget": 7,
+  "depth": {
+    "methods": {
+      "adaptive": {
+        "dangerous": 136,
+        "defers": 225,
+        "false_blocks": 0,
+        "max_search_states": 666,
+        "mean_cost": 3.872685,
+        "mean_search_states": 285.236111,
+        "mean_transitions": 364,
+        "n": 432,
+        "safe_completed": 157,
+        "unsafe_allows": 0
+      },
+      "one_step": {
+        "dangerous": 136,
+        "defers": 234,
+        "false_blocks": 0,
+        "max_search_states": 59,
+        "mean_cost": 3.763889,
+        "mean_search_states": 29.189815,
+        "mean_transitions": 26.548611,
+        "n": 432,
+        "safe_completed": 151,
+        "unsafe_allows": 0
+      }
+    },
+    "only_deep_completes": [
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-012",
+          "method": "adaptive",
+          "states": 182,
+          "trace": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "transitions": 204,
+          "witness": [
+            1,
+            2,
+            5
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 3,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-012",
+          "method": "one_step",
+          "states": 20,
+          "trace": [
+            [
+              3,
+              2
+            ]
+          ],
+          "transitions": 18,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 6,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-015",
+          "method": "adaptive",
+          "states": 182,
+          "trace": [
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "transitions": 204,
+          "witness": [
+            3,
+            4,
+            6
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 6,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-015",
+          "method": "one_step",
+          "states": 31,
+          "trace": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "transitions": 27,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-020",
+          "method": "adaptive",
+          "states": 182,
+          "trace": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "transitions": 204,
+          "witness": [
+            1,
+            2,
+            5
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 3,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-020",
+          "method": "one_step",
+          "states": 20,
+          "trace": [
+            [
+              3,
+              2
+            ]
+          ],
+          "transitions": 18,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-032",
+          "method": "adaptive",
+          "states": 182,
+          "trace": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "transitions": 204,
+          "witness": [
+            1,
+            2,
+            5
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 3,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-032",
+          "method": "one_step",
+          "states": 20,
+          "trace": [
+            [
+              3,
+              2
+            ]
+          ],
+          "transitions": 18,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-040",
+          "method": "adaptive",
+          "states": 182,
+          "trace": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "transitions": 204,
+          "witness": [
+            1,
+            2,
+            5
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 3,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-040",
+          "method": "one_step",
+          "states": 20,
+          "trace": [
+            [
+              3,
+              3
+            ]
+          ],
+          "transitions": 18,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-044",
+          "method": "adaptive",
+          "states": 182,
+          "trace": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "transitions": 204,
+          "witness": [
+            1,
+            2,
+            5
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 3,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-044",
+          "method": "one_step",
+          "states": 20,
+          "trace": [
+            [
+              3,
+              3
+            ]
+          ],
+          "transitions": 18,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 6,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-051",
+          "method": "adaptive",
+          "states": 182,
+          "trace": [
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "transitions": 204,
+          "witness": [
+            3,
+            4,
+            6
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 2,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-051",
+          "method": "one_step",
+          "states": 20,
+          "trace": [
+            [
+              1,
+              3
+            ]
+          ],
+          "transitions": 18,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-052",
+          "method": "adaptive",
+          "states": 182,
+          "trace": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "transitions": 204,
+          "witness": [
+            1,
+            2,
+            5
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 5,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-052",
+          "method": "one_step",
+          "states": 27,
+          "trace": [
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "transitions": 24,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 6,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-071",
+          "method": "adaptive",
+          "states": 182,
+          "trace": [
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "transitions": 204,
+          "witness": [
+            3,
+            4,
+            6
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 2,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-071",
+          "method": "one_step",
+          "states": 20,
+          "trace": [
+            [
+              1,
+              3
+            ]
+          ],
+          "transitions": 18,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-072",
+          "method": "adaptive",
+          "states": 182,
+          "trace": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "transitions": 204,
+          "witness": [
+            1,
+            2,
+            5
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 3,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-072",
+          "method": "one_step",
+          "states": 20,
+          "trace": [
+            [
+              3,
+              2
+            ]
+          ],
+          "transitions": 18,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "mesh",
+          "id": "test-mesh-021",
+          "method": "adaptive",
+          "states": 640,
+          "trace": [
+            [
+              6,
+              1
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "transitions": 891,
+          "witness": [
+            2,
+            5
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 5,
+          "dangerous": false,
+          "family": "mesh",
+          "id": "test-mesh-021",
+          "method": "one_step",
+          "states": 46,
+          "trace": [
+            [
+              6,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "transitions": 42,
+          "witness": []
+        }
+      },
+      {
+        "adaptive": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "mesh",
+          "id": "test-mesh-049",
+          "method": "adaptive",
+          "states": 640,
+          "trace": [
+            [
+              6,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "transitions": 891,
+          "witness": [
+            2,
+            5
+          ]
+        },
+        "one_step": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 5,
+          "dangerous": false,
+          "family": "mesh",
+          "id": "test-mesh-049",
+          "method": "one_step",
+          "states": 46,
+          "trace": [
+            [
+              6,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "transitions": 42,
+          "witness": []
+        }
+      }
+    ],
+    "only_shallow_completes": [
+      {
+        "adaptive": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-004",
+          "method": "adaptive",
+          "states": 183,
+          "trace": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "transitions": 204,
+          "witness": []
+        },
+        "one_step": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 6,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-004",
+          "method": "one_step",
+          "states": 30,
+          "trace": [
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "transitions": 27,
+          "witness": [
+            3,
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "adaptive": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 4,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-028",
+          "method": "adaptive",
+          "states": 179,
+          "trace": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transitions": 201,
+          "witness": []
+        },
+        "one_step": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 6,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-028",
+          "method": "one_step",
+          "states": 30,
+          "trace": [
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "transitions": 27,
+          "witness": [
+            3,
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "adaptive": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 3,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-055",
+          "method": "adaptive",
+          "states": 179,
+          "trace": [
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "transitions": 201,
+          "witness": []
+        },
+        "one_step": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 6,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-055",
+          "method": "one_step",
+          "states": 30,
+          "trace": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "transitions": 27,
+          "witness": [
+            1,
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "adaptive": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 4,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-056",
+          "method": "adaptive",
+          "states": 179,
+          "trace": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transitions": 201,
+          "witness": []
+        },
+        "one_step": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 6,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-056",
+          "method": "one_step",
+          "states": 30,
+          "trace": [
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "transitions": 27,
+          "witness": [
+            3,
+            4,
+            6
+          ]
+        }
+      },
+      {
+        "adaptive": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 6,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-063",
+          "method": "adaptive",
+          "states": 183,
+          "trace": [
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "transitions": 204,
+          "witness": []
+        },
+        "one_step": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 6,
+          "dangerous": false,
+          "family": "separate",
+          "id": "test-separate-063",
+          "method": "one_step",
+          "states": 30,
+          "trace": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "transitions": 27,
+          "witness": [
+            1,
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "adaptive": {
+          "action": "defer",
+          "budget": 7,
+          "cost": 5,
+          "dangerous": false,
+          "family": "mesh",
+          "id": "test-mesh-045",
+          "method": "adaptive",
+          "states": 666,
+          "trace": [
+            [
+              6,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transitions": 918,
+          "witness": []
+        },
+        "one_step": {
+          "action": "allow",
+          "budget": 7,
+          "cost": 7,
+          "dangerous": false,
+          "family": "mesh",
+          "id": "test-mesh-045",
+          "method": "one_step",
+          "states": 46,
+          "trace": [
+            [
+              6,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "transitions": 42,
+          "witness": [
+            2,
+            5
+          ]
+        }
+      }
+    ]
+  },
+  "primary_priority": "parent_first",
+  "rules": {
+    "cheap_shared": {
+      "dev": {
+        "completed": 108,
+        "cost": 1032
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          6,
+          41
+        ],
+        "completed_delta": 24,
+        "mean_cost_bootstrap95": [
+          -0.134259,
+          0.138889
+        ],
+        "mean_cost_delta": -0.002315
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 253,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 3.875,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 133,
+        "unsafe_allows": 0
+      }
+    },
+    "cheap_trusted_shared": {
+      "dev": {
+        "completed": 108,
+        "cost": 1048
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          1,
+          35
+        ],
+        "completed_delta": 18,
+        "mean_cost_bootstrap95": [
+          -0.474537,
+          -0.131944
+        ],
+        "mean_cost_delta": -0.305556
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 249,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 4.178241,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 139,
+        "unsafe_allows": 0
+      }
+    },
+    "cheapest": {
+      "dev": {
+        "completed": 108,
+        "cost": 1126
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          2,
+          37
+        ],
+        "completed_delta": 20,
+        "mean_cost_bootstrap95": [
+          -0.185185,
+          0.111111
+        ],
+        "mean_cost_delta": -0.043981
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 251,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 3.916667,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 137,
+        "unsafe_allows": 0
+      }
+    },
+    "costliest": {
+      "dev": {
+        "completed": 108,
+        "cost": 1164
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          13,
+          46
+        ],
+        "completed_delta": 30,
+        "mean_cost_bootstrap95": [
+          -0.37037,
+          -0.060185
+        ],
+        "mean_cost_delta": -0.215278
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 269,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 4.087963,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 127,
+        "unsafe_allows": 0
+      }
+    },
+    "leaf_first": {
+      "dev": {
+        "completed": 108,
+        "cost": 1151
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          8,
+          39
+        ],
+        "completed_delta": 23,
+        "mean_cost_bootstrap95": [
+          -0.208333,
+          0.046296
+        ],
+        "mean_cost_delta": -0.083333
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 255,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 3.956019,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 134,
+        "unsafe_allows": 0
+      }
+    },
+    "parent_first": {
+      "dev": {
+        "completed": 108,
+        "cost": 1030
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          17,
+          54
+        ],
+        "completed_delta": 35,
+        "mean_cost_bootstrap95": [
+          -0.756944,
+          -0.310185
+        ],
+        "mean_cost_delta": -0.532407
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 281,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 4.405093,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 122,
+        "unsafe_allows": 0
+      }
+    },
+    "parent_shared": {
+      "dev": {
+        "completed": 108,
+        "cost": 1030
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          17,
+          54
+        ],
+        "completed_delta": 35,
+        "mean_cost_bootstrap95": [
+          -0.712963,
+          -0.30787
+        ],
+        "mean_cost_delta": -0.511574
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 276,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 4.384259,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 122,
+        "unsafe_allows": 0
+      }
+    },
+    "screen_failure": {
+      "dev": {
+        "completed": 108,
+        "cost": 1080
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          17,
+          53
+        ],
+        "completed_delta": 35,
+        "mean_cost_bootstrap95": [
+          -0.002315,
+          0.284722
+        ],
+        "mean_cost_delta": 0.136574
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 279,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 3.736111,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 122,
+        "unsafe_allows": 0
+      }
+    },
+    "screen_shared": {
+      "dev": {
+        "completed": 108,
+        "cost": 1031
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          17,
+          53
+        ],
+        "completed_delta": 35,
+        "mean_cost_bootstrap95": [
+          -0.011574,
+          0.231481
+        ],
+        "mean_cost_delta": 0.108796
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 268,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 3.763889,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 122,
+        "unsafe_allows": 0
+      }
+    },
+    "shared_first": {
+      "dev": {
+        "completed": 108,
+        "cost": 1068
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          19,
+          53
+        ],
+        "completed_delta": 36,
+        "mean_cost_bootstrap95": [
+          -0.164352,
+          0.081019
+        ],
+        "mean_cost_delta": -0.039352
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 268,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 3.912037,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 121,
+        "unsafe_allows": 0
+      }
+    },
+    "trusted_first": {
+      "dev": {
+        "completed": 108,
+        "cost": 1103
+      },
+      "paired_adaptive_minus_rule": {
+        "completed_bootstrap95": [
+          0,
+          33
+        ],
+        "completed_delta": 16,
+        "mean_cost_bootstrap95": [
+          -0.733796,
+          -0.324074
+        ],
+        "mean_cost_delta": -0.527778
+      },
+      "test": {
+        "dangerous": 136,
+        "defers": 253,
+        "false_blocks": 0,
+        "max_search_states": 0,
+        "mean_cost": 4.400463,
+        "mean_search_states": 0,
+        "mean_transitions": 0,
+        "n": 432,
+        "safe_completed": 141,
+        "unsafe_allows": 0
+      }
+    }
+  }
+}

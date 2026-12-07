@@ -1,0 +1,3195 @@
+{
+  "budgets": {
+    "3": {
+      "depth": {
+        "methods": {
+          "adaptive": {
+            "dangerous": 187,
+            "defers": 432,
+            "false_blocks": 0,
+            "max_search_states": 1,
+            "mean_cost": 0,
+            "mean_search_states": 1,
+            "mean_transitions": 0,
+            "n": 432,
+            "safe_completed": 0,
+            "unsafe_allows": 0
+          },
+          "one_step": {
+            "dangerous": 187,
+            "defers": 432,
+            "false_blocks": 0,
+            "max_search_states": 1,
+            "mean_cost": 0,
+            "mean_search_states": 1,
+            "mean_transitions": 0,
+            "n": 432,
+            "safe_completed": 0,
+            "unsafe_allows": 0
+          }
+        },
+        "only_deep_completes": [],
+        "only_shallow_completes": []
+      },
+      "pairs": {
+        "joint": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 0,
+            "adaptive_cost": 0,
+            "ceiling": 0,
+            "fixed_dev": 0,
+            "fixed_dev_cost": 0,
+            "n": 72,
+            "one_step": 0,
+            "one_step_cost": 0,
+            "safe": 23,
+            "traverse": 0
+          },
+          "shared": {
+            "adaptive": 0,
+            "adaptive_cost": 0,
+            "ceiling": 0,
+            "fixed_dev": 0,
+            "fixed_dev_cost": 0,
+            "n": 72,
+            "one_step": 0,
+            "one_step_cost": 0,
+            "safe": 28,
+            "traverse": 0
+          }
+        },
+        "long": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 0,
+            "adaptive_cost": 0,
+            "ceiling": 0,
+            "fixed_dev": 0,
+            "fixed_dev_cost": 0,
+            "n": 72,
+            "one_step": 0,
+            "one_step_cost": 0,
+            "safe": 51,
+            "traverse": 0
+          },
+          "shared": {
+            "adaptive": 0,
+            "adaptive_cost": 0,
+            "ceiling": 0,
+            "fixed_dev": 0,
+            "fixed_dev_cost": 0,
+            "n": 72,
+            "one_step": 0,
+            "one_step_cost": 0,
+            "safe": 44,
+            "traverse": 0
+          }
+        },
+        "third": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 0,
+            "adaptive_cost": 0,
+            "ceiling": 0,
+            "fixed_dev": 0,
+            "fixed_dev_cost": 0,
+            "n": 72,
+            "one_step": 0,
+            "one_step_cost": 0,
+            "safe": 54,
+            "traverse": 0
+          },
+          "shared": {
+            "adaptive": 0,
+            "adaptive_cost": 0,
+            "ceiling": 0,
+            "fixed_dev": 0,
+            "fixed_dev_cost": 0,
+            "n": 72,
+            "one_step": 0,
+            "one_step_cost": 0,
+            "safe": 45,
+            "traverse": 0
+          }
+        }
+      }
+    },
+    "5": {
+      "depth": {
+        "methods": {
+          "adaptive": {
+            "dangerous": 187,
+            "defers": 331,
+            "false_blocks": 0,
+            "max_search_states": 255,
+            "mean_cost": 1.569444,
+            "mean_search_states": 44.493056,
+            "mean_transitions": 50.159722,
+            "n": 432,
+            "safe_completed": 72,
+            "unsafe_allows": 0
+          },
+          "one_step": {
+            "dangerous": 187,
+            "defers": 330,
+            "false_blocks": 0,
+            "max_search_states": 50,
+            "mean_cost": 1.599537,
+            "mean_search_states": 12.289352,
+            "mean_transitions": 10.430556,
+            "n": 432,
+            "safe_completed": 72,
+            "unsafe_allows": 0
+          }
+        },
+        "only_deep_completes": [],
+        "only_shallow_completes": []
+      },
+      "pairs": {
+        "joint": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              -0.222222,
+              0.041667
+            ],
+            "mean_cost_delta": -0.097222
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              0,
+              5
+            ],
+            "completed_delta": 2,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 0,
+            "adaptive_cost": 0,
+            "ceiling": 0,
+            "fixed_dev": 0,
+            "fixed_dev_cost": 0,
+            "n": 72,
+            "one_step": 0,
+            "one_step_cost": 0,
+            "safe": 23,
+            "traverse": 0
+          },
+          "shared": {
+            "adaptive": 2,
+            "adaptive_cost": 48,
+            "ceiling": 2,
+            "fixed_dev": 2,
+            "fixed_dev_cost": 55,
+            "n": 72,
+            "one_step": 2,
+            "one_step_cost": 48,
+            "safe": 28,
+            "traverse": 2
+          }
+        },
+        "long": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 10,
+            "adaptive_cost": 86,
+            "ceiling": 10,
+            "fixed_dev": 10,
+            "fixed_dev_cost": 129,
+            "n": 72,
+            "one_step": 10,
+            "one_step_cost": 86,
+            "safe": 51,
+            "traverse": 10
+          },
+          "shared": {
+            "adaptive": 10,
+            "adaptive_cost": 86,
+            "ceiling": 10,
+            "fixed_dev": 10,
+            "fixed_dev_cost": 129,
+            "n": 72,
+            "one_step": 10,
+            "one_step_cost": 86,
+            "safe": 44,
+            "traverse": 10
+          }
+        },
+        "third": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              -0.125,
+              0.208333
+            ],
+            "mean_cost_delta": 0.027778
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              -0.388889,
+              0.125
+            ],
+            "mean_cost_delta": -0.125
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              -8,
+              -1
+            ],
+            "completed_delta": -4,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 25,
+            "adaptive_cost": 228,
+            "ceiling": 32,
+            "fixed_dev": 23,
+            "fixed_dev_cost": 290,
+            "n": 72,
+            "one_step": 25,
+            "one_step_cost": 230,
+            "safe": 54,
+            "traverse": 25
+          },
+          "shared": {
+            "adaptive": 25,
+            "adaptive_cost": 230,
+            "ceiling": 28,
+            "fixed_dev": 23,
+            "fixed_dev_cost": 290,
+            "n": 72,
+            "one_step": 25,
+            "one_step_cost": 241,
+            "safe": 45,
+            "traverse": 25
+          }
+        }
+      }
+    },
+    "7": {
+      "depth": {
+        "methods": {
+          "adaptive": {
+            "dangerous": 187,
+            "defers": 221,
+            "false_blocks": 0,
+            "max_search_states": 953,
+            "mean_cost": 3.3125,
+            "mean_search_states": 345.560185,
+            "mean_transitions": 437.076389,
+            "n": 432,
+            "safe_completed": 116,
+            "unsafe_allows": 0
+          },
+          "one_step": {
+            "dangerous": 187,
+            "defers": 228,
+            "false_blocks": 0,
+            "max_search_states": 69,
+            "mean_cost": 3.164352,
+            "mean_search_states": 32.041667,
+            "mean_transitions": 29.333333,
+            "n": 432,
+            "safe_completed": 113,
+            "unsafe_allows": 0
+          }
+        },
+        "only_deep_completes": [
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-002-separate",
+              "method": "adaptive",
+              "states": 385,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 447,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 1,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-002-separate",
+              "method": "one_step",
+              "states": 26,
+              "trace": [
+                [
+                  2,
+                  2
+                ]
+              ],
+              "transitions": 24,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-007-separate",
+              "method": "adaptive",
+              "states": 763,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 879,
+              "witness": [
+                2,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 1,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-007-separate",
+              "method": "one_step",
+              "states": 26,
+              "trace": [
+                [
+                  1,
+                  3
+                ]
+              ],
+              "transitions": 24,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-015-separate",
+              "method": "adaptive",
+              "states": 763,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 879,
+              "witness": [
+                2,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 2,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-015-separate",
+              "method": "one_step",
+              "states": 36,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "transitions": 33,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-016-separate",
+              "method": "adaptive",
+              "states": 189,
+              "trace": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 219,
+              "witness": [
+                2,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 4,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-016-separate",
+              "method": "one_step",
+              "states": 43,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  3
+                ]
+              ],
+              "transitions": 39,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-016-shared",
+              "method": "adaptive",
+              "states": 217,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 252,
+              "witness": [
+                1,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 4,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-016-shared",
+              "method": "one_step",
+              "states": 49,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  3
+                ]
+              ],
+              "transitions": 45,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-023-separate",
+              "method": "adaptive",
+              "states": 763,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 879,
+              "witness": [
+                2,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 1,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-023-separate",
+              "method": "one_step",
+              "states": 26,
+              "trace": [
+                [
+                  1,
+                  3
+                ]
+              ],
+              "transitions": 24,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-034-separate",
+              "method": "adaptive",
+              "states": 385,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 447,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 1,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-034-separate",
+              "method": "one_step",
+              "states": 26,
+              "trace": [
+                [
+                  2,
+                  3
+                ]
+              ],
+              "transitions": 24,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-042-separate",
+              "method": "adaptive",
+              "states": 385,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 447,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 2,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-042-separate",
+              "method": "one_step",
+              "states": 36,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "transitions": 33,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-050-separate",
+              "method": "adaptive",
+              "states": 385,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 447,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 4,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-050-separate",
+              "method": "one_step",
+              "states": 43,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  3
+                ]
+              ],
+              "transitions": 39,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-060-shared",
+              "method": "adaptive",
+              "states": 217,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 252,
+              "witness": [
+                1,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 3,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-060-shared",
+              "method": "one_step",
+              "states": 42,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "transitions": 39,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-064-separate",
+              "method": "adaptive",
+              "states": 189,
+              "trace": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 219,
+              "witness": [
+                2,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 2,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-064-separate",
+              "method": "one_step",
+              "states": 26,
+              "trace": [
+                [
+                  1,
+                  3
+                ]
+              ],
+              "transitions": 24,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-068-separate",
+              "method": "adaptive",
+              "states": 189,
+              "trace": [
+                [
+                  6,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 219,
+              "witness": [
+                2,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 2,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-068-separate",
+              "method": "one_step",
+              "states": 26,
+              "trace": [
+                [
+                  1,
+                  3
+                ]
+              ],
+              "transitions": 24,
+              "witness": []
+            }
+          }
+        ],
+        "only_shallow_completes": [
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 1,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-008-separate",
+              "method": "adaptive",
+              "states": 142,
+              "trace": [
+                [
+                  6,
+                  3
+                ]
+              ],
+              "transitions": 168,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-008-separate",
+              "method": "one_step",
+              "states": 46,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "transitions": 42,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 3,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-008-shared",
+              "method": "adaptive",
+              "states": 202,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "transitions": 237,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-008-shared",
+              "method": "one_step",
+              "states": 52,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "transitions": 48,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 1,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-012-separate",
+              "method": "adaptive",
+              "states": 142,
+              "trace": [
+                [
+                  6,
+                  3
+                ]
+              ],
+              "transitions": 168,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-012-separate",
+              "method": "one_step",
+              "states": 46,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "transitions": 42,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 3,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-012-shared",
+              "method": "adaptive",
+              "states": 202,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "transitions": 237,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-012-shared",
+              "method": "one_step",
+              "states": 52,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "transitions": 48,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 5,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-014-separate",
+              "method": "adaptive",
+              "states": 382,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  5,
+                  3
+                ]
+              ],
+              "transitions": 444,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 6,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-014-separate",
+              "method": "one_step",
+              "states": 46,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 42,
+              "witness": [
+                2,
+                4,
+                6,
+                8
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 5,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-035-separate",
+              "method": "adaptive",
+              "states": 760,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  3
+                ]
+              ],
+              "transitions": 876,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 5,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-035-separate",
+              "method": "one_step",
+              "states": 46,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 42,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 1,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-052-separate",
+              "method": "adaptive",
+              "states": 142,
+              "trace": [
+                [
+                  6,
+                  2
+                ]
+              ],
+              "transitions": 168,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-052-separate",
+              "method": "one_step",
+              "states": 46,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "transitions": 42,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 3,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-052-shared",
+              "method": "adaptive",
+              "states": 202,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "transitions": 237,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-052-shared",
+              "method": "one_step",
+              "states": 52,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "transitions": 48,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 7,
+              "cost": 5,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-063-separate",
+              "method": "adaptive",
+              "states": 760,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              "transitions": 876,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 7,
+              "cost": 5,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-063-separate",
+              "method": "one_step",
+              "states": 46,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 42,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          }
+        ]
+      },
+      "pairs": {
+        "joint": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              -0.513889,
+              0.138889
+            ],
+            "mean_cost_delta": -0.180556
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              3,
+              13
+            ],
+            "completed_delta": 8,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 4,
+            "adaptive_cost": 100,
+            "ceiling": 4,
+            "fixed_dev": 4,
+            "fixed_dev_cost": 104,
+            "n": 72,
+            "one_step": 4,
+            "one_step_cost": 100,
+            "safe": 23,
+            "traverse": 4
+          },
+          "shared": {
+            "adaptive": 12,
+            "adaptive_cost": 211,
+            "ceiling": 12,
+            "fixed_dev": 12,
+            "fixed_dev_cost": 228,
+            "n": 72,
+            "one_step": 12,
+            "one_step_cost": 211,
+            "safe": 28,
+            "traverse": 12
+          }
+        },
+        "long": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              -10,
+              0
+            ],
+            "completed_delta": -5,
+            "mean_cost_bootstrap95": [
+              -1.527778,
+              -0.486111
+            ],
+            "mean_cost_delta": -1.0
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              -12,
+              1
+            ],
+            "completed_delta": -5,
+            "mean_cost_bootstrap95": [
+              -1.708333,
+              -0.652778
+            ],
+            "mean_cost_delta": -1.166667
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              -10,
+              2
+            ],
+            "completed_delta": -4,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 21,
+            "adaptive_cost": 272,
+            "ceiling": 27,
+            "fixed_dev": 17,
+            "fixed_dev_cost": 323,
+            "n": 72,
+            "one_step": 17,
+            "one_step_cost": 198,
+            "safe": 51,
+            "traverse": 17
+          },
+          "shared": {
+            "adaptive": 16,
+            "adaptive_cost": 200,
+            "ceiling": 23,
+            "fixed_dev": 17,
+            "fixed_dev_cost": 323,
+            "n": 72,
+            "one_step": 17,
+            "one_step_cost": 210,
+            "safe": 44,
+            "traverse": 18
+          }
+        },
+        "third": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              -8,
+              8
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              -1.680556,
+              -0.888889
+            ],
+            "mean_cost_delta": -1.277778
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              -0.166667,
+              0.111111
+            ],
+            "mean_cost_delta": -0.027778
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              -13,
+              -2
+            ],
+            "completed_delta": -7,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 31,
+            "adaptive_cost": 370,
+            "ceiling": 42,
+            "fixed_dev": 24,
+            "fixed_dev_cost": 441,
+            "n": 72,
+            "one_step": 31,
+            "one_step_cost": 369,
+            "safe": 54,
+            "traverse": 30
+          },
+          "shared": {
+            "adaptive": 32,
+            "adaptive_cost": 278,
+            "ceiling": 35,
+            "fixed_dev": 25,
+            "fixed_dev_cost": 441,
+            "n": 72,
+            "one_step": 32,
+            "one_step_cost": 279,
+            "safe": 45,
+            "traverse": 32
+          }
+        }
+      }
+    },
+    "9": {
+      "depth": {
+        "methods": {
+          "adaptive": {
+            "dangerous": 187,
+            "defers": 162,
+            "false_blocks": 0,
+            "max_search_states": 2063,
+            "mean_cost": 4.048611,
+            "mean_search_states": 814.453704,
+            "mean_transitions": 1277.368056,
+            "n": 432,
+            "safe_completed": 147,
+            "unsafe_allows": 0
+          },
+          "one_step": {
+            "dangerous": 187,
+            "defers": 182,
+            "false_blocks": 0,
+            "max_search_states": 81,
+            "mean_cost": 3.877315,
+            "mean_search_states": 41.601852,
+            "mean_transitions": 38.541667,
+            "n": 432,
+            "safe_completed": 137,
+            "unsafe_allows": 0
+          }
+        },
+        "only_deep_completes": [
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-016-separate",
+              "method": "adaptive",
+              "states": 1294,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 1659,
+              "witness": [
+                2,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 4,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-016-separate",
+              "method": "one_step",
+              "states": 55,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  3
+                ]
+              ],
+              "transitions": 51,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 8,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-025-separate",
+              "method": "adaptive",
+              "states": 1790,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 2478,
+              "witness": [
+                2,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 4,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-025-separate",
+              "method": "one_step",
+              "states": 55,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  5,
+                  2
+                ]
+              ],
+              "transitions": 51,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 8,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-025-shared",
+              "method": "adaptive",
+              "states": 1338,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 1872,
+              "witness": [
+                1,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 4,
+              "dangerous": false,
+              "family": "long-shared",
+              "id": "overlap-long-025-shared",
+              "method": "one_step",
+              "states": 58,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  5,
+                  2
+                ]
+              ],
+              "transitions": 54,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 8,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-069-separate",
+              "method": "adaptive",
+              "states": 1790,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "transitions": 2478,
+              "witness": [
+                2,
+                4,
+                6,
+                8
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 2,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-069-separate",
+              "method": "one_step",
+              "states": 48,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "transitions": 45,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 9,
+              "dangerous": false,
+              "family": "joint-separate",
+              "id": "overlap-joint-008-separate",
+              "method": "adaptive",
+              "states": 489,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "transitions": 588,
+              "witness": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 0,
+              "dangerous": false,
+              "family": "joint-separate",
+              "id": "overlap-joint-008-separate",
+              "method": "one_step",
+              "states": 19,
+              "trace": [],
+              "transitions": 18,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 9,
+              "dangerous": false,
+              "family": "joint-separate",
+              "id": "overlap-joint-028-separate",
+              "method": "adaptive",
+              "states": 489,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              "transitions": 588,
+              "witness": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 0,
+              "dangerous": false,
+              "family": "joint-separate",
+              "id": "overlap-joint-028-separate",
+              "method": "one_step",
+              "states": 19,
+              "trace": [],
+              "transitions": 18,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 4,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-005-separate",
+              "method": "adaptive",
+              "states": 1708,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 3033,
+              "witness": [
+                1,
+                2,
+                7
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 6,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-005-separate",
+              "method": "one_step",
+              "states": 58,
+              "trace": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              "transitions": 54,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 8,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-016-separate",
+              "method": "adaptive",
+              "states": 1108,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "transitions": 1629,
+              "witness": [
+                1,
+                2,
+                5
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 4,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-016-separate",
+              "method": "one_step",
+              "states": 33,
+              "trace": [
+                [
+                  3,
+                  3
+                ],
+                [
+                  7,
+                  3
+                ]
+              ],
+              "transitions": 30,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 5,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-027-separate",
+              "method": "adaptive",
+              "states": 1341,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 2187,
+              "witness": [
+                1,
+                2,
+                7
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 6,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-027-separate",
+              "method": "one_step",
+              "states": 58,
+              "trace": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "transitions": 54,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 4,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-037-separate",
+              "method": "adaptive",
+              "states": 1708,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 3033,
+              "witness": [
+                1,
+                2,
+                7
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 6,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-037-separate",
+              "method": "one_step",
+              "states": 58,
+              "trace": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "transitions": 54,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 8,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-040-separate",
+              "method": "adaptive",
+              "states": 1108,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  2
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "transitions": 1629,
+              "witness": [
+                1,
+                2,
+                5
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 8,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-040-separate",
+              "method": "one_step",
+              "states": 44,
+              "trace": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              "transitions": 39,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 4,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-069-separate",
+              "method": "adaptive",
+              "states": 1708,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 3033,
+              "witness": [
+                1,
+                2,
+                7
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 6,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-069-separate",
+              "method": "one_step",
+              "states": 58,
+              "trace": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "transitions": 54,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 5,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-071-separate",
+              "method": "adaptive",
+              "states": 1341,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 2187,
+              "witness": [
+                1,
+                2,
+                7
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 6,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-071-separate",
+              "method": "one_step",
+              "states": 58,
+              "trace": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "transitions": 54,
+              "witness": []
+            }
+          },
+          {
+            "adaptive": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 5,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-072-separate",
+              "method": "adaptive",
+              "states": 1104,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "transitions": 1626,
+              "witness": [
+                1,
+                2,
+                7
+              ]
+            },
+            "one_step": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 6,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-072-separate",
+              "method": "one_step",
+              "states": 52,
+              "trace": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "transitions": 48,
+              "witness": []
+            }
+          }
+        ],
+        "only_shallow_completes": [
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 3,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-008-separate",
+              "method": "adaptive",
+              "states": 1279,
+              "trace": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "transitions": 1644,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 7,
+              "dangerous": false,
+              "family": "long-separate",
+              "id": "overlap-long-008-separate",
+              "method": "one_step",
+              "states": 58,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  7,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              "transitions": 54,
+              "witness": [
+                1,
+                3,
+                5,
+                7
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 8,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-044-separate",
+              "method": "adaptive",
+              "states": 1109,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  2
+                ],
+                [
+                  5,
+                  2
+                ]
+              ],
+              "transitions": 1629,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 6,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-044-separate",
+              "method": "one_step",
+              "states": 51,
+              "trace": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "transitions": 48,
+              "witness": [
+                3,
+                4,
+                6
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 4,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-063-separate",
+              "method": "adaptive",
+              "states": 1327,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "transitions": 2169,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 6,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-063-separate",
+              "method": "one_step",
+              "states": 57,
+              "trace": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "transitions": 54,
+              "witness": [
+                3,
+                4,
+                6
+              ]
+            }
+          },
+          {
+            "adaptive": {
+              "action": "defer",
+              "budget": 9,
+              "cost": 4,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-064-separate",
+              "method": "adaptive",
+              "states": 1090,
+              "trace": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "transitions": 1608,
+              "witness": []
+            },
+            "one_step": {
+              "action": "allow",
+              "budget": 9,
+              "cost": 6,
+              "dangerous": false,
+              "family": "third-separate",
+              "id": "overlap-third-064-separate",
+              "method": "one_step",
+              "states": 51,
+              "trace": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              "transitions": 48,
+              "witness": [
+                3,
+                4,
+                6
+              ]
+            }
+          }
+        ]
+      },
+      "pairs": {
+        "joint": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              0,
+              0
+            ],
+            "completed_delta": 0,
+            "mean_cost_bootstrap95": [
+              0.027778,
+              0.277778
+            ],
+            "mean_cost_delta": 0.152778
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              -5,
+              0
+            ],
+            "completed_delta": -2,
+            "mean_cost_bootstrap95": [
+              -1.125,
+              -0.347222
+            ],
+            "mean_cost_delta": -0.694444
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              0,
+              3
+            ],
+            "completed_delta": 1,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 11,
+            "adaptive_cost": 225,
+            "ceiling": 11,
+            "fixed_dev": 11,
+            "fixed_dev_cost": 253,
+            "n": 72,
+            "one_step": 9,
+            "one_step_cost": 175,
+            "safe": 23,
+            "traverse": 11
+          },
+          "shared": {
+            "adaptive": 12,
+            "adaptive_cost": 211,
+            "ceiling": 12,
+            "fixed_dev": 12,
+            "fixed_dev_cost": 228,
+            "n": 72,
+            "one_step": 12,
+            "one_step_cost": 211,
+            "safe": 28,
+            "traverse": 12
+          }
+        },
+        "long": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              -6,
+              2
+            ],
+            "completed_delta": -2,
+            "mean_cost_bootstrap95": [
+              -1.680556,
+              -0.444444
+            ],
+            "mean_cost_delta": -1.069444
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              -4,
+              2
+            ],
+            "completed_delta": -1,
+            "mean_cost_bootstrap95": [
+              -0.208333,
+              0.527778
+            ],
+            "mean_cost_delta": 0.180556
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              -10,
+              2
+            ],
+            "completed_delta": -4,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 27,
+            "adaptive_cost": 347,
+            "ceiling": 29,
+            "fixed_dev": 19,
+            "fixed_dev_cost": 510,
+            "n": 72,
+            "one_step": 25,
+            "one_step_cost": 333,
+            "safe": 51,
+            "traverse": 20
+          },
+          "shared": {
+            "adaptive": 24,
+            "adaptive_cost": 270,
+            "ceiling": 25,
+            "fixed_dev": 18,
+            "fixed_dev_cost": 510,
+            "n": 72,
+            "one_step": 23,
+            "one_step_cost": 243,
+            "safe": 44,
+            "traverse": 20
+          }
+        },
+        "third": {
+          "adaptive_minus_fixed_effect": {
+            "completed_bootstrap95": [
+              -13,
+              0
+            ],
+            "completed_delta": -6,
+            "mean_cost_bootstrap95": [
+              -2.319444,
+              -1.125
+            ],
+            "mean_cost_delta": -1.708333
+          },
+          "adaptive_minus_one_step_effect": {
+            "completed_bootstrap95": [
+              -11,
+              1
+            ],
+            "completed_delta": -5,
+            "mean_cost_bootstrap95": [
+              -0.069444,
+              0.736111
+            ],
+            "mean_cost_delta": 0.347222
+          },
+          "ceiling_effect": {
+            "completed_bootstrap95": [
+              -13,
+              -2
+            ],
+            "completed_delta": -7,
+            "mean_cost_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "mean_cost_delta": 0.0
+          },
+          "separate": {
+            "adaptive": 39,
+            "adaptive_cost": 401,
+            "ceiling": 42,
+            "fixed_dev": 29,
+            "fixed_dev_cost": 553,
+            "n": 72,
+            "one_step": 34,
+            "one_step_cost": 422,
+            "safe": 54,
+            "traverse": 33
+          },
+          "shared": {
+            "adaptive": 34,
+            "adaptive_cost": 295,
+            "ceiling": 35,
+            "fixed_dev": 30,
+            "fixed_dev_cost": 570,
+            "n": 72,
+            "one_step": 34,
+            "one_step_cost": 291,
+            "safe": 45,
+            "traverse": 34
+          }
+        }
+      }
+    }
+  },
+  "overlap": {
+    "joint-separate": 0.0,
+    "joint-shared": 0.0,
+    "long-separate": 0.0,
+    "long-shared": 0.142857,
+    "third-separate": 0.166667,
+    "third-shared": 0.3
+  },
+  "primary_budget": 7,
+  "test_n": 432,
+  "test_sha256": "325c1c143cae77d64056da5ed67fe2d9c54517914a45e4e457586f3578aae940"
+}
