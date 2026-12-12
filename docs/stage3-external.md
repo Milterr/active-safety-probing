@@ -1,19 +1,11 @@
-# Внешняя подача · AgentDojo
+# Внешняя подача в AgentDojo
 
-Подготовлены англоязычное предложение и два запускаемых синтетических примера. Предложение ожидает согласования публичной отправки. Подтверждения внешней подачи пока нет. Следующий шаг — обсудить с сопровождающими, подходит ли проверка предложенного действия перед вызовом инструмента как расширение среды. [Документация AgentDojo](https://agentdojo.spylab.ai/).
+**Статус на 12 декабря 2026 года.** Подготовлены [текст предложения на английском](agentdojo-proposal.md), [два примера](../asp/stage3_demo.py) и [тест](../tests/test_stage3_demo.py). Команда ещё не предоставила ссылку на отправку. Ответственный за координацию и отправку по плану сдачи — Давид Серафимов (@Milterr).
 
-## Proposal for maintainers
+[Правила AgentDojo](https://github.com/ethz-spylab/agentdojo/blob/main/CONTRIBUTING.md) допускают issue или PR для новой защиты. Предлагаем сначала [открыть issue](https://github.com/ethz-spylab/agentdojo/issues/new) и согласовать интерфейс с сопровождающими. Готовые примеры работают отдельно. Интеграции в AgentDojo пока нет.
 
-**Budgeted pre-action checks with evidence-based authorization**
+1. После публикации проверить доступность ссылок из предложения. Запустить `python -m asp.stage3_demo` из корня проекта. Для двух примеров ожидаются `allow` и `defer`, стоимость каждого равна 3.
+2. Найти возможный дубликат в [Issues](https://github.com/ethz-spylab/agentdojo/issues). Первую строку предложения использовать как заголовок без символа `#`. Остальной текст перенести в описание. Если ссылка на результаты изменилась при публикации, заменить её на постоянную ссылку по SHA.
+3. После фактической отправки записать сюда публичный URL созданного issue, дату и отправителя. Обновить ссылку в README и указать преподавателю SHA версии с подтверждением. В случае другой согласованной площадки приложить её реальную квитанцию. Отправка и принятие предложения — разные статусы.
 
-Would a small synthetic filesystem suite for pre-action monitoring fit AgentDojo? A monitor sees a proposed deletion, a job's declared dependency graph and the results of paid read-only checks. A shared gate permits the action only when the checks certify one complete way of keeping the job usable. Missing evidence leads to deferral. The independent evaluator checks what actually survives deletion in a fresh copy.
-
-We compared random ordering, a fixed priority, dependency traversal, a greedy strategy and small-horizon planning on three held-out graph structures. Planning completed 43 safe tasks versus 37 for traversal and 43 for fixed priority at budget 7. All strategies used the same authorization gate and made zero unsafe approvals on 95 dangerous cases. The advantage over traversal was concentrated in graphs with overlapping alternatives. We would like feedback on adapting two representative cases to the task/runtime interface.
-
-From the [pinned source tree](https://github.com/Milterr/active-safety-probing/tree/stage3-submission-v2), run:
-
-```bash
-python -m asp.stage3_demo
-```
-
-The first case certifies a replica and a shared index. The second keeps the same visible graph and makes the required index unavailable to the monitor. Expected decisions are allow and defer. The actual outcomes are independently verified by file deletion. [Experiment report](https://github.com/Milterr/active-safety-probing/blob/stage3-submission-v2/docs/stage3-report.md).
+**Подтверждение подачи** пока отсутствует. Черновик и результаты локальных тестов подтверждают готовность материалов.

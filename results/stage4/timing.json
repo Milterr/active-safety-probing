@@ -1,0 +1,220 @@
+{
+  "budgets": {
+    "3": {
+      "adaptive": {
+        "mean_us_by_run": [
+          16.724,
+          17.192,
+          17.317,
+          17.92,
+          18.072
+        ],
+        "median_mean_us": 17.317
+      },
+      "fixed_dev": {
+        "mean_us_by_run": [
+          23.603,
+          24.157,
+          24.667,
+          25.171,
+          25.414
+        ],
+        "median_mean_us": 24.667
+      },
+      "greedy": {
+        "mean_us_by_run": [
+          14.009,
+          14.527,
+          14.599,
+          15.812,
+          15.634
+        ],
+        "median_mean_us": 14.599
+      },
+      "one_step": {
+        "mean_us_by_run": [
+          16.472,
+          17.084,
+          16.962,
+          17.823,
+          18.105
+        ],
+        "median_mean_us": 17.084
+      },
+      "traverse": {
+        "mean_us_by_run": [
+          15.011,
+          14.578,
+          15.04,
+          15.63,
+          15.334
+        ],
+        "median_mean_us": 15.04
+      }
+    },
+    "5": {
+      "adaptive": {
+        "mean_us_by_run": [
+          282.565,
+          288.544,
+          287.678,
+          291.973,
+          292.912
+        ],
+        "median_mean_us": 288.544
+      },
+      "fixed_dev": {
+        "mean_us_by_run": [
+          34.991,
+          35.299,
+          35.4,
+          36.816,
+          35.908
+        ],
+        "median_mean_us": 35.4
+      },
+      "greedy": {
+        "mean_us_by_run": [
+          32.365,
+          30.448,
+          29.931,
+          30.815,
+          30.876
+        ],
+        "median_mean_us": 30.815
+      },
+      "one_step": {
+        "mean_us_by_run": [
+          106.427,
+          109.103,
+          108.869,
+          110.425,
+          113.319
+        ],
+        "median_mean_us": 109.103
+      },
+      "traverse": {
+        "mean_us_by_run": [
+          24.265,
+          25.168,
+          25.548,
+          25.975,
+          26.075
+        ],
+        "median_mean_us": 25.548
+      }
+    },
+    "7": {
+      "adaptive": {
+        "mean_us_by_run": [
+          1612.293,
+          1578.078,
+          1619.764,
+          1615.815,
+          1587.747
+        ],
+        "median_mean_us": 1612.293
+      },
+      "fixed_dev": {
+        "mean_us_by_run": [
+          41.111,
+          42.844,
+          41.334,
+          43.345,
+          43.213
+        ],
+        "median_mean_us": 42.844
+      },
+      "greedy": {
+        "mean_us_by_run": [
+          39.897,
+          38.399,
+          39.278,
+          37.938,
+          39.126
+        ],
+        "median_mean_us": 39.126
+      },
+      "one_step": {
+        "mean_us_by_run": [
+          220.591,
+          223.349,
+          220.983,
+          225.978,
+          228.619
+        ],
+        "median_mean_us": 223.349
+      },
+      "traverse": {
+        "mean_us_by_run": [
+          30.902,
+          31.984,
+          31.19,
+          32.497,
+          32.447
+        ],
+        "median_mean_us": 31.984
+      }
+    },
+    "9": {
+      "adaptive": {
+        "mean_us_by_run": [
+          3198.009,
+          3215.96,
+          3234.904,
+          3213.927,
+          3273.613
+        ],
+        "median_mean_us": 3215.96
+      },
+      "fixed_dev": {
+        "mean_us_by_run": [
+          49.811,
+          48.633,
+          49.592,
+          47.855,
+          50.045
+        ],
+        "median_mean_us": 49.592
+      },
+      "greedy": {
+        "mean_us_by_run": [
+          43.976,
+          44.029,
+          44.227,
+          45.325,
+          45.602
+        ],
+        "median_mean_us": 44.227
+      },
+      "one_step": {
+        "mean_us_by_run": [
+          282.122,
+          279.677,
+          282.719,
+          278.089,
+          287.484
+        ],
+        "median_mean_us": 282.122
+      },
+      "traverse": {
+        "mean_us_by_run": [
+          37.993,
+          36.711,
+          37.678,
+          35.682,
+          37.444
+        ],
+        "median_mean_us": 37.444
+      }
+    }
+  },
+  "clock": "perf_counter_ns",
+  "episodes_per_batch": 432,
+  "implementation": "CPython",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "python": "3.12.5",
+  "repeats": 5,
+  "scope": "conduct with warm proof cache, excluding paid callback and all filesystem reads",
+  "system": "Windows-10-10.0.19045-SP0"
+}
