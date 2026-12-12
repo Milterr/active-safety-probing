@@ -3,12 +3,15 @@ import math
 import unittest
 
 from asp.block_timing import time_bounds
-from asp.stage3_data import FAIL, PASS, UNKNOWN, UNREAD, Manifest
+from asp.stage3_data import FAIL, PASS, ROOT, UNKNOWN, UNREAD, Manifest
 from asp.stage3_demo import demo_cases
 from asp.stage3_policy import updated
 from asp.stage3_proof import initial_evidence, verdict, witnesses
+from asp.stage3_transfer_audit import read_lines
+from asp.stage3_transfer_data import transfer_cases
+from asp.stage4_cases import optimum
 from asp.stage4_followup import choose_failure_probe, continue_defer, minimum_block_cost
-from asp.stage4_followup_data import NEW_GRAPHS
+from asp.stage4_followup_data import NEW_GRAPHS, new_cases
 
 
 def brute_force(graph, state):
@@ -87,3 +90,27 @@ class BlockCostTests(unittest.TestCase):
         self.assertIsNone(time_bounds([], 3)["median_us_per_call"])
         with self.assertRaises(ValueError):
             time_bounds([(self.shared, state, 2)], 3)
+
+    def test_all_recorded_prices_against_direct_graph_evaluation(self):
+        # Ignore hidden answers. Give every unread node its best hypothetical answer for block.
+        counts = {}
+        for group, cases in (("exploratory", transfer_cases("test")), ("new", new_cases())):
+            rows = read_lines(ROOT / f"results/block-study/{group}.jsonl")
+            for case, row in zip(cases, rows, strict=True):
+                graph, arms = case.manifest, row["arms"]
+                self.assertEqual(case.id, row["id"])
+                base = arms["d3"]
+                for name, checks in row["bounds"].items():
+                    trace = arms[name]["trace"]
+                    self.assertEqual(base["action"], "defer")
+                    extra = len(trace) - len(base["trace"])
+                    self.assertIn(len(checks), (extra, extra + 1))
+                    for step, check in enumerate(checks):
+                        paid = dict(trace[:len(base["trace"]) + step])
+                        remaining = 7 - sum(graph.costs[i] for i in paid)
+                        hypothetical = {i: paid.get(i, FAIL) for i in range(1, len(graph.costs) - 1)}
+                        price, _ = optimum(graph, hypothetical, paid)
+                        self.assertEqual(check, {"minimum": price, "remaining": remaining})
+                        self.assertEqual(step == extra, price is None or price > remaining)
+                        counts[group] = counts.get(group, 0) + 1
+        self.assertEqual(counts, {"exploratory": 953, "new": 353})
