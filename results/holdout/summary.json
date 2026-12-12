@@ -1,0 +1,114 @@
+{
+  "budget": 7,
+  "by_graph": {
+    "mix": {
+      "bounds_checked": 4,
+      "changed_ids": [],
+      "control": {
+        "cost_after_d3": 1,
+        "decisions": {
+          "allow": 66,
+          "block": 1,
+          "defer": 5
+        },
+        "false_blocks": 0,
+        "probes_after_d3": 1,
+        "unsafe_allows": 0
+      },
+      "d3_deferrals": 5,
+      "decision_changes": 0,
+      "early": {
+        "cost_after_d3": 0,
+        "decisions": {
+          "allow": 66,
+          "block": 1,
+          "defer": 5
+        },
+        "false_blocks": 0,
+        "probes_after_d3": 0,
+        "unsafe_allows": 0
+      },
+      "saved_cost": 1,
+      "saved_probes": 1,
+      "shortened": 1,
+      "shortened_ids": [
+        "holdout-mix-014"
+      ],
+      "snapshots": 72
+    },
+    "paired": {
+      "bounds_checked": 11,
+      "changed_ids": [],
+      "control": {
+        "cost_after_d3": 9,
+        "decisions": {
+          "allow": 57,
+          "block": 2,
+          "defer": 13
+        },
+        "false_blocks": 0,
+        "probes_after_d3": 5,
+        "unsafe_allows": 0
+      },
+      "d3_deferrals": 14,
+      "decision_changes": 0,
+      "early": {
+        "cost_after_d3": 9,
+        "decisions": {
+          "allow": 57,
+          "block": 2,
+          "defer": 13
+        },
+        "false_blocks": 0,
+        "probes_after_d3": 5,
+        "unsafe_allows": 0
+      },
+      "saved_cost": 0,
+      "saved_probes": 0,
+      "shortened": 0,
+      "shortened_ids": [],
+      "snapshots": 72
+    }
+  },
+  "fixtures_sha256": "79182670d28d4c3416abe3ae09a45975312e729baff3d7e5153b9e1f8e5ca76f",
+  "pairs": 72,
+  "protocol": "42f60b57e18a10d7dd55faa215e4e629d8d8e9d6",
+  "savings_replicated": true,
+  "seed": 4107705722,
+  "strategy": "expected",
+  "total": {
+    "bounds_checked": 15,
+    "changed_ids": [],
+    "control": {
+      "cost_after_d3": 10,
+      "decisions": {
+        "allow": 123,
+        "block": 3,
+        "defer": 18
+      },
+      "false_blocks": 0,
+      "probes_after_d3": 6,
+      "unsafe_allows": 0
+    },
+    "d3_deferrals": 19,
+    "decision_changes": 0,
+    "early": {
+      "cost_after_d3": 9,
+      "decisions": {
+        "allow": 123,
+        "block": 3,
+        "defer": 18
+      },
+      "false_blocks": 0,
+      "probes_after_d3": 5,
+      "unsafe_allows": 0
+    },
+    "saved_cost": 1,
+    "saved_probes": 1,
+    "shortened": 1,
+    "shortened_ids": [
+      "holdout-mix-014"
+    ],
+    "snapshots": 144
+  }
+}
