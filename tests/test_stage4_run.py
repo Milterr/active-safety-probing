@@ -16,8 +16,9 @@ class FiveStrategies(unittest.TestCase):
         self.assertEqual({d["group"] for d in details}, {"unavailable"})
         for method in METHODS:
             paid = [r for r in rows if r["budget"] == 3 and r["method"] == method]
-            self.assertEqual([r["action"] for r in paid], ["allow", "defer"])
-            self.assertEqual(paid[0]["trace"][0][0], paid[1]["trace"][0][0])
+            self.assertEqual([r["action"] for r in paid], ["allow", "block", "defer", "defer"])
+            self.assertEqual(len({r["trace"][0][0] for r in paid}), 1)
+            self.assertEqual(paid[2]["trace"], paid[3]["trace"])
 
     def test_timer_replays_only_requested_receipts(self):
         graph = next(demo_cases()).manifest
