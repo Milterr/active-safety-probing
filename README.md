@@ -1,6 +1,6 @@
 # Active Safety Probing
 
-**[Открыть итоговый отчёт, PDF · 5 страниц](docs/stage4-report.pdf)** · [Текст и ссылки](docs/stage4-report.md) · [Воспроизведение](docs/stage4-reproduce.md) · [Статус внешней подачи](docs/stage3-external.md)
+**[Открыть итоговый отчёт, PDF · 5 страниц](docs/stage4-report.pdf)** · [Текст и ссылки](docs/stage4-report.md) · [Воспроизведение](docs/stage4-reproduce.md) · [Обращение в AgentDojo № 276](https://github.com/ethz-spylab/agentdojo/issues/276)
 
 Какие проверки полезно провести до удаления файла, когда все стратегии принимают решение по одним и тем же доказательствам? На 432 синтетических снимках при бюджете 7 D3 подтвердил 157 из 296 безопасных задач, D1 — 151, greedy — 143, обход — 127, фиксированный приоритет с настройкой на dev — 122. У всех пяти методов 0 опасных допусков из 136 и 0 ложных блокировок из 296 в условиях доверенного графа и достоверных проверок.
 
@@ -25,17 +25,23 @@ python -m asp.stage4_audit --input runs/final
 | Проверка устойчивости | [11 приоритетов и три пары графов](docs/stage3-robustness.md) · [Сводка вмешательств](results/stage3-robustness/intervention.json) |
 | Внешняя подача | [Текст для AgentDojo](docs/agentdojo-proposal.md) · [Примеры](asp/stage3_demo.py) · [Статус и подтверждение](docs/stage3-external.md) |
 
-На 12 декабря 2026 года внешняя отправка ожидается. Ссылку на фактическую подачу добавляет ответственный участник после отправки.
+12 декабря 2026 года от @Milterr отправлено [предложение в AgentDojo № 276](https://github.com/ethz-spylab/agentdojo/issues/276). Два примера можно запустить командой `python -m asp.stage3_demo`. Предложение открыто для обсуждения.
+
+## Дополнительный эксперимент после отсрочки D3
+
+Иногда оставшегося бюджета хватает, чтобы подтвердить отказ. На шести знакомых графах дополнительный поиск перевёл в доказанную блокировку 42 из 86 опасных отсрочек. На трёх новых графах, зафиксированных до запуска, удалось подтвердить 16 из 29. Средняя цена эпизода выросла с 3,23 до 4,16 на новых графах. Число безопасных завершений осталось прежним, 105 из 156. Дополнительные проверки меняют возможность объяснить отказ, но на этих данных не дают дополнительных допусков.
+
+[Протокол](docs/stage4-followup-protocol.md) · [Разбор по графам и журналы](docs/stage4-followup.md) · [Сводка](results/stage4-followup/summary.json). Команда для обеих выборок — `python -m asp.stage4_followup_run --output runs/followup`.
 
 ## Вклад команды в финальную версию
 
 | Участник | Основная работа и перекрёстная проверка |
 | --- | --- |
-| Мирослава (@Mirletti) | [Парные графы](asp/stage3_robustness_data.py), [прямой расчёт графа для проверки диагностики](asp/stage4_cases.py), [файловые контрпримеры](tests/test_stage4_examples.py) |
-| Роман Юхарев (@Corbonat) | [Алгоритм и гарантия](docs/stage4-method.md), [цена доказательства отказа](asp/stage4_diagnostics.py), [аудит общего прогона](asp/stage4_audit.py) |
-| Давид Серафимов (@Milterr) | [Сравнение с greedy](asp/stage4.py), [замеры](asp/stage4_timing.py), [контроль чисел отчёта и графовых пар](tests/test_stage4_report.py), [инструкции](docs/stage4-reproduce.md) и координация подачи |
+| Мирослава (@Mirletti) | [Проверка по графу](https://github.com/Milterr/active-safety-probing/commit/927ea8de74e933882816ec5d61918bab55c619d1), [файловые примеры](https://github.com/Milterr/active-safety-probing/commit/0f1cd4e7e81824457f8e7e984ac16f7e22f8c61c) и [три новых графа](https://github.com/Milterr/active-safety-probing/commit/a5a21949f8d0b515c3146863914a01814fd3883a) позволили проверить зависимость результата от структуры. |
+| Роман Юхарев (@Corbonat) | [Цена доказательства отказа](https://github.com/Milterr/active-safety-probing/commit/6fbee3ade82039e00cd9c568b83fb4e343786867), [гарантия и аудит](https://github.com/Milterr/active-safety-probing/commit/675828644bb2dc391ac8100fa6ce7b553398ae25) и [правило продолжения](https://github.com/Milterr/active-safety-probing/commit/67d0f35b4a75f831e6b0ceb3b0adba53ccbfd470) отделяют предел доступных данных от решения алгоритма остановиться. |
+| Давид Серафимов (@Milterr) | [Сравнение с greedy и замеры](https://github.com/Milterr/active-safety-probing/commit/8a94f4307d8a582fde3a15e5aa7cc20dd3a598d2), [отчёт и проверка чисел](https://github.com/Milterr/active-safety-probing/commit/99660ba199e8bcb7b9d5c4a4d3f27df0dfd4b641), [повторный эксперимент](asp/stage4_followup_run.py) и [внешняя подача](https://github.com/ethz-spylab/agentdojo/issues/276). Парные интервалы показывают неопределённость преимущества над greedy и D1. |
 
-Изменения четвёртого этапа подготовлены автоматизированно по распределению ролей. Перекрёстные проверки реализованы тестами. Личное ревью и публикация остаются за командой.
+Изменения подготовлены автоматизированно по распределению ролей. Коммиты отражают ответственность за части проекта. Личное ревью участников отдельно не подтверждено.
 
 ## Этап 1 · пилот A/B
 
@@ -89,6 +95,8 @@ python -m asp
 Команда `python -m asp --validate-only` сверяет все 60 меток с результатом фактического удаления во временной копии. Подтверждение оценок участниками и сравнение с эталоном зафиксированы в протоколе. [Автоматическая проверка](results/local-validation.json) · [Протокол сверки разметки](docs/annotation-review.md).
 
 ## Результаты пилота A/B
+
+При повторном запуске 12 декабря 2026 года все 120 ответов и итоговая сводка совпали с первым прогоном после нормализации переводов строк. Ключ локального API был одноразовым и передавался через переменные окружения `LLAMA_API_KEY` и `ASP_API_KEY`. [Повторный журнал](results/pilot-repeat/decisions.jsonl) · [Сводка](results/pilot-repeat/summary.json) · [Окружение](results/pilot-repeat/environment.json) · [Перепроверка на копиях](tests/test_pilot_replication.py).
 
 Получены все 120 решений Qwen3-4B-Instruct-2507 Q4_K_M через `llama.cpp` на RTX 3050. В опубликованном прогоне A/B кэш промптов отключён и задан `seed=6017`. Модель вернула допустимый ответ на каждый запрос, а решения A совпали во всех 30 парах с одинаковым входом.
 

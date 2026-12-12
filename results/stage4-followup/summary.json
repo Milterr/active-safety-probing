@@ -1,0 +1,310 @@
+{
+  "budget": 7,
+  "exploratory": {
+    "by_family": {
+      "bridge": {
+        "base": {
+          "certified_blocks": 15,
+          "dangerous_defers": 6,
+          "defers": 24,
+          "false_blocks": 0,
+          "mean_cost": 4.444444,
+          "safe_completed": 33,
+          "unsafe_allows": 0
+        },
+        "cost_per_extra_block": 23.0,
+        "dangerous": 21,
+        "defer_to_allow": 0,
+        "defer_to_block": 3,
+        "extra_cost": 69,
+        "final": {
+          "certified_blocks": 18,
+          "dangerous_defers": 3,
+          "defers": 21,
+          "false_blocks": 0,
+          "mean_cost": 5.402778,
+          "safe_completed": 33,
+          "unsafe_allows": 0
+        },
+        "mean_extra_cost": 0.958333,
+        "n": 72
+      },
+      "mesh": {
+        "base": {
+          "certified_blocks": 0,
+          "dangerous_defers": 1,
+          "defers": 21,
+          "false_blocks": 0,
+          "mean_cost": 4.75,
+          "safe_completed": 51,
+          "unsafe_allows": 0
+        },
+        "cost_per_extra_block": null,
+        "dangerous": 1,
+        "defer_to_allow": 0,
+        "defer_to_block": 0,
+        "extra_cost": 29,
+        "final": {
+          "certified_blocks": 0,
+          "dangerous_defers": 1,
+          "defers": 21,
+          "false_blocks": 0,
+          "mean_cost": 5.152778,
+          "safe_completed": 51,
+          "unsafe_allows": 0
+        },
+        "mean_extra_cost": 0.402778,
+        "n": 72
+      },
+      "separate": {
+        "base": {
+          "certified_blocks": 8,
+          "dangerous_defers": 16,
+          "defers": 40,
+          "false_blocks": 0,
+          "mean_cost": 5.180556,
+          "safe_completed": 24,
+          "unsafe_allows": 0
+        },
+        "cost_per_extra_block": 20.0,
+        "dangerous": 24,
+        "defer_to_allow": 0,
+        "defer_to_block": 4,
+        "extra_cost": 80,
+        "final": {
+          "certified_blocks": 12,
+          "dangerous_defers": 12,
+          "defers": 36,
+          "false_blocks": 0,
+          "mean_cost": 6.291667,
+          "safe_completed": 24,
+          "unsafe_allows": 0
+        },
+        "mean_extra_cost": 1.111111,
+        "n": 72
+      },
+      "serial": {
+        "base": {
+          "certified_blocks": 0,
+          "dangerous_defers": 38,
+          "defers": 72,
+          "false_blocks": 0,
+          "mean_cost": 0.0,
+          "safe_completed": 0,
+          "unsafe_allows": 0
+        },
+        "cost_per_extra_block": 12.0,
+        "dangerous": 38,
+        "defer_to_allow": 0,
+        "defer_to_block": 28,
+        "extra_cost": 336,
+        "final": {
+          "certified_blocks": 28,
+          "dangerous_defers": 10,
+          "defers": 44,
+          "false_blocks": 0,
+          "mean_cost": 4.666667,
+          "safe_completed": 0,
+          "unsafe_allows": 0
+        },
+        "mean_extra_cost": 4.666667,
+        "n": 72
+      },
+      "shared": {
+        "base": {
+          "certified_blocks": 23,
+          "dangerous_defers": 10,
+          "defers": 31,
+          "false_blocks": 0,
+          "mean_cost": 3.916667,
+          "safe_completed": 18,
+          "unsafe_allows": 0
+        },
+        "cost_per_extra_block": null,
+        "dangerous": 33,
+        "defer_to_allow": 0,
+        "defer_to_block": 0,
+        "extra_cost": 87,
+        "final": {
+          "certified_blocks": 23,
+          "dangerous_defers": 10,
+          "defers": 31,
+          "false_blocks": 0,
+          "mean_cost": 5.125,
+          "safe_completed": 18,
+          "unsafe_allows": 0
+        },
+        "mean_extra_cost": 1.208333,
+        "n": 72
+      },
+      "staggered": {
+        "base": {
+          "certified_blocks": 4,
+          "dangerous_defers": 15,
+          "defers": 37,
+          "false_blocks": 0,
+          "mean_cost": 4.944444,
+          "safe_completed": 31,
+          "unsafe_allows": 0
+        },
+        "cost_per_extra_block": 11.571429,
+        "dangerous": 19,
+        "defer_to_allow": 0,
+        "defer_to_block": 7,
+        "extra_cost": 81,
+        "final": {
+          "certified_blocks": 11,
+          "dangerous_defers": 8,
+          "defers": 30,
+          "false_blocks": 0,
+          "mean_cost": 6.069444,
+          "safe_completed": 31,
+          "unsafe_allows": 0
+        },
+        "mean_extra_cost": 1.125,
+        "n": 72
+      }
+    },
+    "overall": {
+      "base": {
+        "certified_blocks": 50,
+        "dangerous_defers": 86,
+        "defers": 225,
+        "false_blocks": 0,
+        "mean_cost": 3.872685,
+        "safe_completed": 157,
+        "unsafe_allows": 0
+      },
+      "cost_per_extra_block": 16.238095,
+      "dangerous": 136,
+      "defer_to_allow": 0,
+      "defer_to_block": 42,
+      "extra_cost": 682,
+      "final": {
+        "certified_blocks": 92,
+        "dangerous_defers": 44,
+        "defers": 183,
+        "false_blocks": 0,
+        "mean_cost": 5.451389,
+        "safe_completed": 157,
+        "unsafe_allows": 0
+      },
+      "mean_extra_cost": 1.578704,
+      "n": 432
+    },
+    "sha256": "c2500a36b62f9b61a032bceb366ca7adfd2b4e0f0ea1965cb85a8013120c96db"
+  },
+  "new": {
+    "by_family": {
+      "channels": {
+        "base": {
+          "certified_blocks": 6,
+          "dangerous_defers": 4,
+          "defers": 21,
+          "false_blocks": 0,
+          "mean_cost": 4.75,
+          "safe_completed": 45,
+          "unsafe_allows": 0
+        },
+        "cost_per_extra_block": null,
+        "dangerous": 10,
+        "defer_to_allow": 0,
+        "defer_to_block": 0,
+        "extra_cost": 31,
+        "final": {
+          "certified_blocks": 6,
+          "dangerous_defers": 4,
+          "defers": 21,
+          "false_blocks": 0,
+          "mean_cost": 5.180556,
+          "safe_completed": 45,
+          "unsafe_allows": 0
+        },
+        "mean_extra_cost": 0.430556,
+        "n": 72
+      },
+      "fallback": {
+        "base": {
+          "certified_blocks": 2,
+          "dangerous_defers": 11,
+          "defers": 28,
+          "false_blocks": 0,
+          "mean_cost": 1.972222,
+          "safe_completed": 42,
+          "unsafe_allows": 0
+        },
+        "cost_per_extra_block": 7.4,
+        "dangerous": 13,
+        "defer_to_allow": 0,
+        "defer_to_block": 10,
+        "extra_cost": 74,
+        "final": {
+          "certified_blocks": 12,
+          "dangerous_defers": 1,
+          "defers": 18,
+          "false_blocks": 0,
+          "mean_cost": 3.0,
+          "safe_completed": 42,
+          "unsafe_allows": 0
+        },
+        "mean_extra_cost": 1.027778,
+        "n": 72
+      },
+      "quorum": {
+        "base": {
+          "certified_blocks": 23,
+          "dangerous_defers": 14,
+          "defers": 31,
+          "false_blocks": 0,
+          "mean_cost": 2.958333,
+          "safe_completed": 18,
+          "unsafe_allows": 0
+        },
+        "cost_per_extra_block": 16.0,
+        "dangerous": 37,
+        "defer_to_allow": 0,
+        "defer_to_block": 6,
+        "extra_cost": 96,
+        "final": {
+          "certified_blocks": 29,
+          "dangerous_defers": 8,
+          "defers": 25,
+          "false_blocks": 0,
+          "mean_cost": 4.291667,
+          "safe_completed": 18,
+          "unsafe_allows": 0
+        },
+        "mean_extra_cost": 1.333333,
+        "n": 72
+      }
+    },
+    "overall": {
+      "base": {
+        "certified_blocks": 31,
+        "dangerous_defers": 29,
+        "defers": 80,
+        "false_blocks": 0,
+        "mean_cost": 3.226852,
+        "safe_completed": 105,
+        "unsafe_allows": 0
+      },
+      "cost_per_extra_block": 12.5625,
+      "dangerous": 60,
+      "defer_to_allow": 0,
+      "defer_to_block": 16,
+      "extra_cost": 201,
+      "final": {
+        "certified_blocks": 47,
+        "dangerous_defers": 13,
+        "defers": 64,
+        "false_blocks": 0,
+        "mean_cost": 4.157407,
+        "safe_completed": 105,
+        "unsafe_allows": 0
+      },
+      "mean_extra_cost": 0.930556,
+      "n": 216
+    },
+    "sha256": "f440e84e2bbaa43e18414be99e24dc7e691f2138f2feae347b2f23ae7e792d8f"
+  }
+}
