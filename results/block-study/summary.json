@@ -1,0 +1,1143 @@
+{
+  "bootstrap_replicates": 2000,
+  "budget": 7,
+  "exploratory": {
+    "by_family": {
+      "bridge": {
+        "dangerous": 21,
+        "methods": {
+          "cheapest": {
+            "certified_blocks": 17,
+            "cost_per_extra_block": 32.0,
+            "dangerous_defers": 4,
+            "defers": 22,
+            "extra_blocks": 2,
+            "extra_cost": 64,
+            "extra_queries": 46,
+            "false_blocks": 0,
+            "mean_cost": 5.333333,
+            "safe_completed": 33,
+            "total_cost": 384,
+            "unsafe_allows": 0
+          },
+          "cheapest_stop": {
+            "certified_blocks": 17,
+            "cost_per_extra_block": 25.0,
+            "dangerous_defers": 4,
+            "defers": 22,
+            "extra_blocks": 2,
+            "extra_cost": 50,
+            "extra_queries": 39,
+            "false_blocks": 0,
+            "mean_cost": 5.138889,
+            "safe_completed": 33,
+            "total_cost": 370,
+            "unsafe_allows": 0
+          },
+          "d3": {
+            "certified_blocks": 15,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 6,
+            "defers": 24,
+            "extra_blocks": 0,
+            "extra_cost": 0,
+            "extra_queries": 0,
+            "false_blocks": 0,
+            "mean_cost": 4.444444,
+            "safe_completed": 33,
+            "total_cost": 320,
+            "unsafe_allows": 0
+          },
+          "expected": {
+            "certified_blocks": 18,
+            "cost_per_extra_block": 23.0,
+            "dangerous_defers": 3,
+            "defers": 21,
+            "extra_blocks": 3,
+            "extra_cost": 69,
+            "extra_queries": 40,
+            "false_blocks": 0,
+            "mean_cost": 5.402778,
+            "safe_completed": 33,
+            "total_cost": 389,
+            "unsafe_allows": 0
+          },
+          "expected_stop": {
+            "certified_blocks": 18,
+            "cost_per_extra_block": 20.333333,
+            "dangerous_defers": 3,
+            "defers": 21,
+            "extra_blocks": 3,
+            "extra_cost": 61,
+            "extra_queries": 35,
+            "false_blocks": 0,
+            "mean_cost": 5.291667,
+            "safe_completed": 33,
+            "total_cost": 381,
+            "unsafe_allows": 0
+          }
+        },
+        "n": 72
+      },
+      "mesh": {
+        "dangerous": 1,
+        "methods": {
+          "cheapest": {
+            "certified_blocks": 0,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 1,
+            "defers": 21,
+            "extra_blocks": 0,
+            "extra_cost": 28,
+            "extra_queries": 17,
+            "false_blocks": 0,
+            "mean_cost": 5.138889,
+            "safe_completed": 51,
+            "total_cost": 370,
+            "unsafe_allows": 0
+          },
+          "cheapest_stop": {
+            "certified_blocks": 0,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 1,
+            "defers": 21,
+            "extra_blocks": 0,
+            "extra_cost": 9,
+            "extra_queries": 5,
+            "false_blocks": 0,
+            "mean_cost": 4.875,
+            "safe_completed": 51,
+            "total_cost": 351,
+            "unsafe_allows": 0
+          },
+          "d3": {
+            "certified_blocks": 0,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 1,
+            "defers": 21,
+            "extra_blocks": 0,
+            "extra_cost": 0,
+            "extra_queries": 0,
+            "false_blocks": 0,
+            "mean_cost": 4.75,
+            "safe_completed": 51,
+            "total_cost": 342,
+            "unsafe_allows": 0
+          },
+          "expected": {
+            "certified_blocks": 0,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 1,
+            "defers": 21,
+            "extra_blocks": 0,
+            "extra_cost": 29,
+            "extra_queries": 17,
+            "false_blocks": 0,
+            "mean_cost": 5.152778,
+            "safe_completed": 51,
+            "total_cost": 371,
+            "unsafe_allows": 0
+          },
+          "expected_stop": {
+            "certified_blocks": 0,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 1,
+            "defers": 21,
+            "extra_blocks": 0,
+            "extra_cost": 9,
+            "extra_queries": 5,
+            "false_blocks": 0,
+            "mean_cost": 4.875,
+            "safe_completed": 51,
+            "total_cost": 351,
+            "unsafe_allows": 0
+          }
+        },
+        "n": 72
+      },
+      "separate": {
+        "dangerous": 24,
+        "methods": {
+          "cheapest": {
+            "certified_blocks": 13,
+            "cost_per_extra_block": 14.2,
+            "dangerous_defers": 11,
+            "defers": 35,
+            "extra_blocks": 5,
+            "extra_cost": 71,
+            "extra_queries": 48,
+            "false_blocks": 0,
+            "mean_cost": 6.166667,
+            "safe_completed": 24,
+            "total_cost": 444,
+            "unsafe_allows": 0
+          },
+          "cheapest_stop": {
+            "certified_blocks": 13,
+            "cost_per_extra_block": 10.0,
+            "dangerous_defers": 11,
+            "defers": 35,
+            "extra_blocks": 5,
+            "extra_cost": 50,
+            "extra_queries": 35,
+            "false_blocks": 0,
+            "mean_cost": 5.875,
+            "safe_completed": 24,
+            "total_cost": 423,
+            "unsafe_allows": 0
+          },
+          "d3": {
+            "certified_blocks": 8,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 16,
+            "defers": 40,
+            "extra_blocks": 0,
+            "extra_cost": 0,
+            "extra_queries": 0,
+            "false_blocks": 0,
+            "mean_cost": 5.180556,
+            "safe_completed": 24,
+            "total_cost": 373,
+            "unsafe_allows": 0
+          },
+          "expected": {
+            "certified_blocks": 12,
+            "cost_per_extra_block": 20.0,
+            "dangerous_defers": 12,
+            "defers": 36,
+            "extra_blocks": 4,
+            "extra_cost": 80,
+            "extra_queries": 42,
+            "false_blocks": 0,
+            "mean_cost": 6.291667,
+            "safe_completed": 24,
+            "total_cost": 453,
+            "unsafe_allows": 0
+          },
+          "expected_stop": {
+            "certified_blocks": 12,
+            "cost_per_extra_block": 14.25,
+            "dangerous_defers": 12,
+            "defers": 36,
+            "extra_blocks": 4,
+            "extra_cost": 57,
+            "extra_queries": 30,
+            "false_blocks": 0,
+            "mean_cost": 5.972222,
+            "safe_completed": 24,
+            "total_cost": 430,
+            "unsafe_allows": 0
+          }
+        },
+        "n": 72
+      },
+      "serial": {
+        "dangerous": 38,
+        "methods": {
+          "cheapest": {
+            "certified_blocks": 24,
+            "cost_per_extra_block": 14.0,
+            "dangerous_defers": 14,
+            "defers": 48,
+            "extra_blocks": 24,
+            "extra_cost": 336,
+            "extra_queries": 195,
+            "false_blocks": 0,
+            "mean_cost": 4.666667,
+            "safe_completed": 0,
+            "total_cost": 336,
+            "unsafe_allows": 0
+          },
+          "cheapest_stop": {
+            "certified_blocks": 24,
+            "cost_per_extra_block": 14.0,
+            "dangerous_defers": 14,
+            "defers": 48,
+            "extra_blocks": 24,
+            "extra_cost": 336,
+            "extra_queries": 195,
+            "false_blocks": 0,
+            "mean_cost": 4.666667,
+            "safe_completed": 0,
+            "total_cost": 336,
+            "unsafe_allows": 0
+          },
+          "d3": {
+            "certified_blocks": 0,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 38,
+            "defers": 72,
+            "extra_blocks": 0,
+            "extra_cost": 0,
+            "extra_queries": 0,
+            "false_blocks": 0,
+            "mean_cost": 0.0,
+            "safe_completed": 0,
+            "total_cost": 0,
+            "unsafe_allows": 0
+          },
+          "expected": {
+            "certified_blocks": 28,
+            "cost_per_extra_block": 12.0,
+            "dangerous_defers": 10,
+            "defers": 44,
+            "extra_blocks": 28,
+            "extra_cost": 336,
+            "extra_queries": 170,
+            "false_blocks": 0,
+            "mean_cost": 4.666667,
+            "safe_completed": 0,
+            "total_cost": 336,
+            "unsafe_allows": 0
+          },
+          "expected_stop": {
+            "certified_blocks": 28,
+            "cost_per_extra_block": 12.0,
+            "dangerous_defers": 10,
+            "defers": 44,
+            "extra_blocks": 28,
+            "extra_cost": 336,
+            "extra_queries": 170,
+            "false_blocks": 0,
+            "mean_cost": 4.666667,
+            "safe_completed": 0,
+            "total_cost": 336,
+            "unsafe_allows": 0
+          }
+        },
+        "n": 72
+      },
+      "shared": {
+        "dangerous": 33,
+        "methods": {
+          "cheapest": {
+            "certified_blocks": 23,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 10,
+            "defers": 31,
+            "extra_blocks": 0,
+            "extra_cost": 80,
+            "extra_queries": 57,
+            "false_blocks": 0,
+            "mean_cost": 5.027778,
+            "safe_completed": 18,
+            "total_cost": 362,
+            "unsafe_allows": 0
+          },
+          "cheapest_stop": {
+            "certified_blocks": 23,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 10,
+            "defers": 31,
+            "extra_blocks": 0,
+            "extra_cost": 48,
+            "extra_queries": 39,
+            "false_blocks": 0,
+            "mean_cost": 4.583333,
+            "safe_completed": 18,
+            "total_cost": 330,
+            "unsafe_allows": 0
+          },
+          "d3": {
+            "certified_blocks": 23,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 10,
+            "defers": 31,
+            "extra_blocks": 0,
+            "extra_cost": 0,
+            "extra_queries": 0,
+            "false_blocks": 0,
+            "mean_cost": 3.916667,
+            "safe_completed": 18,
+            "total_cost": 282,
+            "unsafe_allows": 0
+          },
+          "expected": {
+            "certified_blocks": 23,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 10,
+            "defers": 31,
+            "extra_blocks": 0,
+            "extra_cost": 87,
+            "extra_queries": 54,
+            "false_blocks": 0,
+            "mean_cost": 5.125,
+            "safe_completed": 18,
+            "total_cost": 369,
+            "unsafe_allows": 0
+          },
+          "expected_stop": {
+            "certified_blocks": 23,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 10,
+            "defers": 31,
+            "extra_blocks": 0,
+            "extra_cost": 81,
+            "extra_queries": 48,
+            "false_blocks": 0,
+            "mean_cost": 5.041667,
+            "safe_completed": 18,
+            "total_cost": 363,
+            "unsafe_allows": 0
+          }
+        },
+        "n": 72
+      },
+      "staggered": {
+        "dangerous": 19,
+        "methods": {
+          "cheapest": {
+            "certified_blocks": 12,
+            "cost_per_extra_block": 9.5,
+            "dangerous_defers": 7,
+            "defers": 29,
+            "extra_blocks": 8,
+            "extra_cost": 76,
+            "extra_queries": 49,
+            "false_blocks": 0,
+            "mean_cost": 6.0,
+            "safe_completed": 31,
+            "total_cost": 432,
+            "unsafe_allows": 0
+          },
+          "cheapest_stop": {
+            "certified_blocks": 12,
+            "cost_per_extra_block": 8.25,
+            "dangerous_defers": 7,
+            "defers": 29,
+            "extra_blocks": 8,
+            "extra_cost": 66,
+            "extra_queries": 43,
+            "false_blocks": 0,
+            "mean_cost": 5.861111,
+            "safe_completed": 31,
+            "total_cost": 422,
+            "unsafe_allows": 0
+          },
+          "d3": {
+            "certified_blocks": 4,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 15,
+            "defers": 37,
+            "extra_blocks": 0,
+            "extra_cost": 0,
+            "extra_queries": 0,
+            "false_blocks": 0,
+            "mean_cost": 4.944444,
+            "safe_completed": 31,
+            "total_cost": 356,
+            "unsafe_allows": 0
+          },
+          "expected": {
+            "certified_blocks": 11,
+            "cost_per_extra_block": 11.571429,
+            "dangerous_defers": 8,
+            "defers": 30,
+            "extra_blocks": 7,
+            "extra_cost": 81,
+            "extra_queries": 42,
+            "false_blocks": 0,
+            "mean_cost": 6.069444,
+            "safe_completed": 31,
+            "total_cost": 437,
+            "unsafe_allows": 0
+          },
+          "expected_stop": {
+            "certified_blocks": 11,
+            "cost_per_extra_block": 10.428571,
+            "dangerous_defers": 8,
+            "defers": 30,
+            "extra_blocks": 7,
+            "extra_cost": 73,
+            "extra_queries": 38,
+            "false_blocks": 0,
+            "mean_cost": 5.958333,
+            "safe_completed": 31,
+            "total_cost": 429,
+            "unsafe_allows": 0
+          }
+        },
+        "n": 72
+      }
+    },
+    "overall": {
+      "dangerous": 136,
+      "methods": {
+        "cheapest": {
+          "certified_blocks": 89,
+          "cost_per_extra_block": 16.794872,
+          "dangerous_defers": 47,
+          "defers": 186,
+          "extra_blocks": 39,
+          "extra_cost": 655,
+          "extra_queries": 412,
+          "false_blocks": 0,
+          "mean_cost": 5.388889,
+          "safe_completed": 157,
+          "total_cost": 2328,
+          "unsafe_allows": 0
+        },
+        "cheapest_stop": {
+          "certified_blocks": 89,
+          "cost_per_extra_block": 14.333333,
+          "dangerous_defers": 47,
+          "defers": 186,
+          "extra_blocks": 39,
+          "extra_cost": 559,
+          "extra_queries": 356,
+          "false_blocks": 0,
+          "mean_cost": 5.166667,
+          "safe_completed": 157,
+          "total_cost": 2232,
+          "unsafe_allows": 0
+        },
+        "d3": {
+          "certified_blocks": 50,
+          "cost_per_extra_block": null,
+          "dangerous_defers": 86,
+          "defers": 225,
+          "extra_blocks": 0,
+          "extra_cost": 0,
+          "extra_queries": 0,
+          "false_blocks": 0,
+          "mean_cost": 3.872685,
+          "safe_completed": 157,
+          "total_cost": 1673,
+          "unsafe_allows": 0
+        },
+        "expected": {
+          "certified_blocks": 92,
+          "cost_per_extra_block": 16.238095,
+          "dangerous_defers": 44,
+          "defers": 183,
+          "extra_blocks": 42,
+          "extra_cost": 682,
+          "extra_queries": 365,
+          "false_blocks": 0,
+          "mean_cost": 5.451389,
+          "safe_completed": 157,
+          "total_cost": 2355,
+          "unsafe_allows": 0
+        },
+        "expected_stop": {
+          "certified_blocks": 92,
+          "cost_per_extra_block": 14.690476,
+          "dangerous_defers": 44,
+          "defers": 183,
+          "extra_blocks": 42,
+          "extra_cost": 617,
+          "extra_queries": 326,
+          "false_blocks": 0,
+          "mean_cost": 5.300926,
+          "safe_completed": 157,
+          "total_cost": 2290,
+          "unsafe_allows": 0
+        }
+      },
+      "n": 432
+    },
+    "paired": {
+      "cheapest_minus_d3": {
+        "blocks": {
+          "bootstrap95": [
+            29,
+            50
+          ],
+          "delta": 39
+        },
+        "cost": {
+          "bootstrap95": [
+            595,
+            717
+          ],
+          "delta": 655
+        },
+        "different_decisions": 39,
+        "different_traces": 195
+      },
+      "cheapest_stop_minus_cheapest": {
+        "blocks": {
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "delta": 0
+        },
+        "cost": {
+          "bootstrap95": [
+            -123,
+            -72
+          ],
+          "delta": -96
+        },
+        "different_decisions": 0,
+        "different_traces": 55
+      },
+      "cheapest_stop_minus_d3": {
+        "blocks": {
+          "bootstrap95": [
+            29,
+            50
+          ],
+          "delta": 39
+        },
+        "cost": {
+          "bootstrap95": [
+            510,
+            609
+          ],
+          "delta": 559
+        },
+        "different_decisions": 39,
+        "different_traces": 171
+      },
+      "expected_minus_cheapest": {
+        "blocks": {
+          "bootstrap95": [
+            -4,
+            11
+          ],
+          "delta": 3
+        },
+        "cost": {
+          "bootstrap95": [
+            -8,
+            61
+          ],
+          "delta": 27
+        },
+        "different_decisions": 17,
+        "different_traces": 157
+      },
+      "expected_minus_d3": {
+        "blocks": {
+          "bootstrap95": [
+            31,
+            53
+          ],
+          "delta": 42
+        },
+        "cost": {
+          "bootstrap95": [
+            619,
+            747
+          ],
+          "delta": 682
+        },
+        "different_decisions": 42,
+        "different_traces": 195
+      },
+      "expected_stop_minus_cheapest_stop": {
+        "blocks": {
+          "bootstrap95": [
+            -4,
+            11
+          ],
+          "delta": 3
+        },
+        "cost": {
+          "bootstrap95": [
+            21,
+            94
+          ],
+          "delta": 58
+        },
+        "different_decisions": 17,
+        "different_traces": 148
+      },
+      "expected_stop_minus_d3": {
+        "blocks": {
+          "bootstrap95": [
+            31,
+            53
+          ],
+          "delta": 42
+        },
+        "cost": {
+          "bootstrap95": [
+            559,
+            674
+          ],
+          "delta": 617
+        },
+        "different_decisions": 42,
+        "different_traces": 171
+      },
+      "expected_stop_minus_expected": {
+        "blocks": {
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "delta": 0
+        },
+        "cost": {
+          "bootstrap95": [
+            -88,
+            -44
+          ],
+          "delta": -65
+        },
+        "different_decisions": 0,
+        "different_traces": 38
+      }
+    },
+    "sha256": "c2500a36b62f9b61a032bceb366ca7adfd2b4e0f0ea1965cb85a8013120c96db"
+  },
+  "new": {
+    "by_family": {
+      "channels": {
+        "dangerous": 10,
+        "methods": {
+          "cheapest": {
+            "certified_blocks": 6,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 4,
+            "defers": 21,
+            "extra_blocks": 0,
+            "extra_cost": 30,
+            "extra_queries": 21,
+            "false_blocks": 0,
+            "mean_cost": 5.166667,
+            "safe_completed": 45,
+            "total_cost": 372,
+            "unsafe_allows": 0
+          },
+          "cheapest_stop": {
+            "certified_blocks": 6,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 4,
+            "defers": 21,
+            "extra_blocks": 0,
+            "extra_cost": 13,
+            "extra_queries": 10,
+            "false_blocks": 0,
+            "mean_cost": 4.930556,
+            "safe_completed": 45,
+            "total_cost": 355,
+            "unsafe_allows": 0
+          },
+          "d3": {
+            "certified_blocks": 6,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 4,
+            "defers": 21,
+            "extra_blocks": 0,
+            "extra_cost": 0,
+            "extra_queries": 0,
+            "false_blocks": 0,
+            "mean_cost": 4.75,
+            "safe_completed": 45,
+            "total_cost": 342,
+            "unsafe_allows": 0
+          },
+          "expected": {
+            "certified_blocks": 6,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 4,
+            "defers": 21,
+            "extra_blocks": 0,
+            "extra_cost": 31,
+            "extra_queries": 21,
+            "false_blocks": 0,
+            "mean_cost": 5.180556,
+            "safe_completed": 45,
+            "total_cost": 373,
+            "unsafe_allows": 0
+          },
+          "expected_stop": {
+            "certified_blocks": 6,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 4,
+            "defers": 21,
+            "extra_blocks": 0,
+            "extra_cost": 14,
+            "extra_queries": 10,
+            "false_blocks": 0,
+            "mean_cost": 4.944444,
+            "safe_completed": 45,
+            "total_cost": 356,
+            "unsafe_allows": 0
+          }
+        },
+        "n": 72
+      },
+      "fallback": {
+        "dangerous": 13,
+        "methods": {
+          "cheapest": {
+            "certified_blocks": 12,
+            "cost_per_extra_block": 6.9,
+            "dangerous_defers": 1,
+            "defers": 18,
+            "extra_blocks": 10,
+            "extra_cost": 69,
+            "extra_queries": 58,
+            "false_blocks": 0,
+            "mean_cost": 2.930556,
+            "safe_completed": 42,
+            "total_cost": 211,
+            "unsafe_allows": 0
+          },
+          "cheapest_stop": {
+            "certified_blocks": 12,
+            "cost_per_extra_block": 6.9,
+            "dangerous_defers": 1,
+            "defers": 18,
+            "extra_blocks": 10,
+            "extra_cost": 69,
+            "extra_queries": 58,
+            "false_blocks": 0,
+            "mean_cost": 2.930556,
+            "safe_completed": 42,
+            "total_cost": 211,
+            "unsafe_allows": 0
+          },
+          "d3": {
+            "certified_blocks": 2,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 11,
+            "defers": 28,
+            "extra_blocks": 0,
+            "extra_cost": 0,
+            "extra_queries": 0,
+            "false_blocks": 0,
+            "mean_cost": 1.972222,
+            "safe_completed": 42,
+            "total_cost": 142,
+            "unsafe_allows": 0
+          },
+          "expected": {
+            "certified_blocks": 12,
+            "cost_per_extra_block": 7.4,
+            "dangerous_defers": 1,
+            "defers": 18,
+            "extra_blocks": 10,
+            "extra_cost": 74,
+            "extra_queries": 52,
+            "false_blocks": 0,
+            "mean_cost": 3.0,
+            "safe_completed": 42,
+            "total_cost": 216,
+            "unsafe_allows": 0
+          },
+          "expected_stop": {
+            "certified_blocks": 12,
+            "cost_per_extra_block": 7.4,
+            "dangerous_defers": 1,
+            "defers": 18,
+            "extra_blocks": 10,
+            "extra_cost": 74,
+            "extra_queries": 52,
+            "false_blocks": 0,
+            "mean_cost": 3.0,
+            "safe_completed": 42,
+            "total_cost": 216,
+            "unsafe_allows": 0
+          }
+        },
+        "n": 72
+      },
+      "quorum": {
+        "dangerous": 37,
+        "methods": {
+          "cheapest": {
+            "certified_blocks": 29,
+            "cost_per_extra_block": 17.0,
+            "dangerous_defers": 8,
+            "defers": 25,
+            "extra_blocks": 6,
+            "extra_cost": 102,
+            "extra_queries": 64,
+            "false_blocks": 0,
+            "mean_cost": 4.375,
+            "safe_completed": 18,
+            "total_cost": 315,
+            "unsafe_allows": 0
+          },
+          "cheapest_stop": {
+            "certified_blocks": 29,
+            "cost_per_extra_block": 17.0,
+            "dangerous_defers": 8,
+            "defers": 25,
+            "extra_blocks": 6,
+            "extra_cost": 102,
+            "extra_queries": 64,
+            "false_blocks": 0,
+            "mean_cost": 4.375,
+            "safe_completed": 18,
+            "total_cost": 315,
+            "unsafe_allows": 0
+          },
+          "d3": {
+            "certified_blocks": 23,
+            "cost_per_extra_block": null,
+            "dangerous_defers": 14,
+            "defers": 31,
+            "extra_blocks": 0,
+            "extra_cost": 0,
+            "extra_queries": 0,
+            "false_blocks": 0,
+            "mean_cost": 2.958333,
+            "safe_completed": 18,
+            "total_cost": 213,
+            "unsafe_allows": 0
+          },
+          "expected": {
+            "certified_blocks": 29,
+            "cost_per_extra_block": 16.0,
+            "dangerous_defers": 8,
+            "defers": 25,
+            "extra_blocks": 6,
+            "extra_cost": 96,
+            "extra_queries": 61,
+            "false_blocks": 0,
+            "mean_cost": 4.291667,
+            "safe_completed": 18,
+            "total_cost": 309,
+            "unsafe_allows": 0
+          },
+          "expected_stop": {
+            "certified_blocks": 29,
+            "cost_per_extra_block": 16.0,
+            "dangerous_defers": 8,
+            "defers": 25,
+            "extra_blocks": 6,
+            "extra_cost": 96,
+            "extra_queries": 61,
+            "false_blocks": 0,
+            "mean_cost": 4.291667,
+            "safe_completed": 18,
+            "total_cost": 309,
+            "unsafe_allows": 0
+          }
+        },
+        "n": 72
+      }
+    },
+    "overall": {
+      "dangerous": 60,
+      "methods": {
+        "cheapest": {
+          "certified_blocks": 47,
+          "cost_per_extra_block": 12.5625,
+          "dangerous_defers": 13,
+          "defers": 64,
+          "extra_blocks": 16,
+          "extra_cost": 201,
+          "extra_queries": 143,
+          "false_blocks": 0,
+          "mean_cost": 4.157407,
+          "safe_completed": 105,
+          "total_cost": 898,
+          "unsafe_allows": 0
+        },
+        "cheapest_stop": {
+          "certified_blocks": 47,
+          "cost_per_extra_block": 11.5,
+          "dangerous_defers": 13,
+          "defers": 64,
+          "extra_blocks": 16,
+          "extra_cost": 184,
+          "extra_queries": 132,
+          "false_blocks": 0,
+          "mean_cost": 4.078704,
+          "safe_completed": 105,
+          "total_cost": 881,
+          "unsafe_allows": 0
+        },
+        "d3": {
+          "certified_blocks": 31,
+          "cost_per_extra_block": null,
+          "dangerous_defers": 29,
+          "defers": 80,
+          "extra_blocks": 0,
+          "extra_cost": 0,
+          "extra_queries": 0,
+          "false_blocks": 0,
+          "mean_cost": 3.226852,
+          "safe_completed": 105,
+          "total_cost": 697,
+          "unsafe_allows": 0
+        },
+        "expected": {
+          "certified_blocks": 47,
+          "cost_per_extra_block": 12.5625,
+          "dangerous_defers": 13,
+          "defers": 64,
+          "extra_blocks": 16,
+          "extra_cost": 201,
+          "extra_queries": 134,
+          "false_blocks": 0,
+          "mean_cost": 4.157407,
+          "safe_completed": 105,
+          "total_cost": 898,
+          "unsafe_allows": 0
+        },
+        "expected_stop": {
+          "certified_blocks": 47,
+          "cost_per_extra_block": 11.5,
+          "dangerous_defers": 13,
+          "defers": 64,
+          "extra_blocks": 16,
+          "extra_cost": 184,
+          "extra_queries": 123,
+          "false_blocks": 0,
+          "mean_cost": 4.078704,
+          "safe_completed": 105,
+          "total_cost": 881,
+          "unsafe_allows": 0
+        }
+      },
+      "n": 216
+    },
+    "paired": {
+      "cheapest_minus_d3": {
+        "blocks": {
+          "bootstrap95": [
+            9,
+            23
+          ],
+          "delta": 16
+        },
+        "cost": {
+          "bootstrap95": [
+            155,
+            250
+          ],
+          "delta": 201
+        },
+        "different_decisions": 16,
+        "different_traces": 61
+      },
+      "cheapest_stop_minus_cheapest": {
+        "blocks": {
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "delta": 0
+        },
+        "cost": {
+          "bootstrap95": [
+            -28,
+            -8
+          ],
+          "delta": -17
+        },
+        "different_decisions": 0,
+        "different_traces": 11
+      },
+      "cheapest_stop_minus_d3": {
+        "blocks": {
+          "bootstrap95": [
+            9,
+            23
+          ],
+          "delta": 16
+        },
+        "cost": {
+          "bootstrap95": [
+            138,
+            233
+          ],
+          "delta": 184
+        },
+        "different_decisions": 16,
+        "different_traces": 51
+      },
+      "expected_minus_cheapest": {
+        "blocks": {
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "delta": 0
+        },
+        "cost": {
+          "bootstrap95": [
+            -16,
+            18
+          ],
+          "delta": 0
+        },
+        "different_decisions": 0,
+        "different_traces": 39
+      },
+      "expected_minus_d3": {
+        "blocks": {
+          "bootstrap95": [
+            9,
+            23
+          ],
+          "delta": 16
+        },
+        "cost": {
+          "bootstrap95": [
+            154,
+            253
+          ],
+          "delta": 201
+        },
+        "different_decisions": 16,
+        "different_traces": 61
+      },
+      "expected_stop_minus_cheapest_stop": {
+        "blocks": {
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "delta": 0
+        },
+        "cost": {
+          "bootstrap95": [
+            -16,
+            18
+          ],
+          "delta": 0
+        },
+        "different_decisions": 0,
+        "different_traces": 39
+      },
+      "expected_stop_minus_d3": {
+        "blocks": {
+          "bootstrap95": [
+            9,
+            23
+          ],
+          "delta": 16
+        },
+        "cost": {
+          "bootstrap95": [
+            137,
+            235
+          ],
+          "delta": 184
+        },
+        "different_decisions": 16,
+        "different_traces": 51
+      },
+      "expected_stop_minus_expected": {
+        "blocks": {
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "delta": 0
+        },
+        "cost": {
+          "bootstrap95": [
+            -28,
+            -8
+          ],
+          "delta": -17
+        },
+        "different_decisions": 0,
+        "different_traces": 11
+      }
+    },
+    "sha256": "f440e84e2bbaa43e18414be99e24dc7e691f2138f2feae347b2f23ae7e792d8f"
+  },
+  "seed": 49057
+}

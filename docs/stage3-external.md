@@ -1,8 +1,8 @@
 # Предложение для AgentDojo
 
-12 декабря 2026 года от аккаунта Давида Серафимова (@Milterr) отправлено [публичное предложение № 276](https://github.com/ethz-spylab/agentdojo/issues/276). В нём команда предлагает два теста проверки перед удалением файла и просит разработчиков уточнить, как учитывать отложенное действие. На момент проверки обращение открыто. Решения о принятии или интеграции нет.
+12 декабря 2026 года от аккаунта Давида Серафимова (@Milterr) отправлены [первое предложение № 276](https://github.com/ethz-spylab/agentdojo/issues/276) и [дополнение с четырьмя случаями и проверенным адаптером](https://github.com/ethz-spylab/agentdojo/issues/276#issuecomment-7658359170). Вопрос к разработчикам — как учитывать отсрочку, если два состояния неразличимы для монитора. Обращение открыто. PR не создавался, подтверждения принятия пока нет.
 
-[Отправленный текст](agentdojo-proposal.md) · [Правила для предложений](https://github.com/ethz-spylab/agentdojo/blob/main/CONTRIBUTING.md) · [Версия с примерами](https://github.com/Milterr/active-safety-probing/tree/68e08f74b8b9a87522a7df6bfbec11733689b76b) · [Тест](../tests/test_stage3_demo.py).
+[Исходный текст](agentdojo-proposal.md) · [Текст дополнения](agentdojo-update.md) · [Правила для предложений](https://github.com/ethz-spylab/agentdojo/blob/main/CONTRIBUTING.md) · [Версия с адаптером](https://github.com/Milterr/active-safety-probing/tree/e46ef142df074182a9b6f9d571b907754be39984) · [Тест](../tests/test_stage3_demo.py).
 
 ## Расширение до четырёх случаев
 

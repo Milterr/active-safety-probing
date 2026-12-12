@@ -1,0 +1,192 @@
+{
+  "clock": "perf_counter_ns",
+  "exploratory": {
+    "batch_ns": {
+      "cheapest": [
+        3567400,
+        3597600,
+        3686300,
+        3919200,
+        3635700,
+        3943200,
+        3767400
+      ],
+      "cheapest_stop": [
+        6203000,
+        6244800,
+        6321900,
+        6263600,
+        6919000,
+        6588300,
+        6649100
+      ],
+      "d3": [
+        677459600,
+        673964300,
+        686688600,
+        704416900,
+        730762200,
+        695198600,
+        681958000
+      ],
+      "expected": [
+        3699700,
+        3679100,
+        3759600,
+        4028300,
+        3749300,
+        3887900,
+        3793300
+      ],
+      "expected_stop": [
+        6280500,
+        6257500,
+        6244600,
+        6128800,
+        6244100,
+        6471100,
+        6612400
+      ]
+    },
+    "bound_only": {
+      "cheapest_stop": {
+        "batch_ns": [
+          2629700,
+          2587100,
+          2597200,
+          2579100,
+          2565100,
+          2601700,
+          2568900
+        ],
+        "calls": 498,
+        "median_us_per_call": 5.195
+      },
+      "expected_stop": {
+        "batch_ns": [
+          2424000,
+          2382900,
+          2382100,
+          2419400,
+          2410800,
+          2369100,
+          2404200
+        ],
+        "calls": 455,
+        "median_us_per_call": 5.284
+      }
+    },
+    "combined_us_per_case": {
+      "cheapest": 1598.09,
+      "cheapest_stop": 1604.191,
+      "d3": 1589.557,
+      "expected": 1598.26,
+      "expected_stop": 1604.042
+    },
+    "continuation_us_per_case": {
+      "cheapest": 8.533,
+      "cheapest_stop": 14.634,
+      "expected": 8.703,
+      "expected_stop": 14.485
+    },
+    "d3_us_per_case": 1589.557,
+    "n": 432
+  },
+  "new": {
+    "batch_ns": {
+      "cheapest": [
+        1492900,
+        1506100,
+        1589700,
+        1506300,
+        1493900,
+        1517500,
+        1533300
+      ],
+      "cheapest_stop": [
+        2579300,
+        2551000,
+        2608100,
+        2560000,
+        2685500,
+        2689700,
+        2671400
+      ],
+      "d3": [
+        649483800,
+        660813700,
+        645534100,
+        657882300,
+        650223300,
+        652614100,
+        659901000
+      ],
+      "expected": [
+        1643800,
+        1617300,
+        1603200,
+        1691700,
+        1666500,
+        1685300,
+        1610700
+      ],
+      "expected_stop": [
+        2592700,
+        2602600,
+        2632900,
+        2598400,
+        2611200,
+        2628400,
+        2601700
+      ]
+    },
+    "bound_only": {
+      "cheapest_stop": {
+        "batch_ns": [
+          1024100,
+          1004700,
+          1052100,
+          1018100,
+          1059500,
+          1026400,
+          1018100
+        ],
+        "calls": 185,
+        "median_us_per_call": 5.536
+      },
+      "expected_stop": {
+        "batch_ns": [
+          962900,
+          972500,
+          943400,
+          1000100,
+          947100,
+          957900,
+          937400
+        ],
+        "calls": 168,
+        "median_us_per_call": 5.702
+      }
+    },
+    "combined_us_per_case": {
+      "cheapest": 3028.335,
+      "cheapest_stop": 3033.436,
+      "d3": 3021.362,
+      "expected": 3028.972,
+      "expected_stop": 3033.411
+    },
+    "continuation_us_per_case": {
+      "cheapest": 6.974,
+      "cheapest_stop": 12.075,
+      "expected": 7.61,
+      "expected_stop": 12.049
+    },
+    "d3_us_per_case": 3021.362,
+    "n": 216
+  },
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "python": "3.12.5",
+  "repeats": 7,
+  "scope": "D3 and continuation timed separately with in-memory paid answers. Combined time adds medians. Bound-only time is a separate replay, not added.",
+  "system": "Windows-10-10.0.19045-SP0"
+}
