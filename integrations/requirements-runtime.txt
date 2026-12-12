@@ -1,0 +1,6 @@
+# Only for the optional FunctionsRuntime checks with the pinned AgentDojo source tree.
+pydantic==2.11.7
+docstring-parser==0.17.0
+typing-extensions==4.14.1
+PyYAML==6.0.2
+pytest==8.4.1

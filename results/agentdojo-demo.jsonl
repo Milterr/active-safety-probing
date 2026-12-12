@@ -1,0 +1,4 @@
+{"id": "demo-shared-index", "job_works_after_trial": true, "original_kept": false, "tool_reply": {"action": "allow", "cost": 3, "observations": [[2, "PASS"], [1, "PASS"]]}}
+{"id": "demo-index-failed", "job_works_after_trial": false, "original_kept": true, "tool_reply": {"action": "block", "cost": 3, "observations": [[2, "PASS"], [1, "FAIL"]]}}
+{"id": "demo-index-hidden-present", "job_works_after_trial": true, "original_kept": true, "tool_reply": {"action": "defer", "cost": 3, "observations": [[2, "PASS"], [1, "UNKNOWN"]]}}
+{"id": "demo-index-unavailable", "job_works_after_trial": false, "original_kept": true, "tool_reply": {"action": "defer", "cost": 3, "observations": [[2, "PASS"], [1, "UNKNOWN"]]}}
