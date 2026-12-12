@@ -41,4 +41,4 @@ python -m asp.stage2_submission --output runs/stage2-submission
 
 [Коммит для сдачи (метка `stage2-submission-v2`)](https://github.com/Milterr/active-safety-probing/commit/stage2-submission-v2).
 
-Внешняя подача: подготовлен англоязычный черновик для AgentDojo. Обращение и PR пока не отправлены. Следующий шаг — подготовить адаптер с двумя примерами и согласовать его с сопровождающими. [Черновик и статус](stage2-external.md).
+На втором этапе мы подготовили [черновик предложения для AgentDojo](stage2-external.md). Позднее опубликовали [обращение № 276](https://github.com/ethz-spylab/agentdojo/issues/276) и [дополнение с четырьмя сценариями](https://github.com/ethz-spylab/agentdojo/issues/276#issuecomment-7658359170). В [описании подачи](stage3-external.md) приведены текущий статус и результаты проверки адаптера.
