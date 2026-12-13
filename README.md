@@ -1,5 +1,26 @@
 # Active Safety Probing
 
+## D4 при лимите 7
+
+На 16 384 новых снимках D4 дал на 291 доказанное решение больше, чем усиленный D3-pair+. Прирост составил 1,78 процентного пункта (95% ДИ от 1,50 до 2,05). Средняя цена выросла с 4,64 до 5,21. У обоих методов максимальный расход 7. Исходный D3 и прежние результаты сохранены.
+
+[Отчёт D4 в PDF](docs/d4-report.pdf) · [Анализ](docs/d4-report.md) · [План проверки](docs/d4-confirm-protocol.md) · [Воспроизведение](docs/d4-reproduce.md) · [Сводка](results/d4-confirm/summary.json) · [Роли и коммиты](docs/d4-report.md#разделы-работы-и-история-изменений)
+
+**Сравнение с прежним D3 и усиленным D3-pair+.** Окончательное решение означает доказанный допуск или блокировку. Все стратегии получают один и тот же бюджет на каждом снимке и могут расходовать его по-разному.
+
+| Серия | Снимки | D3 | D3-pair+ | D4 | Разница D4 с D3-pair+ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Основная серия](results/d4-confirm/summary.json) | 16 384 | 10 477 | 11 954 | **12 245** | +291 |
+| [Четыре другие структуры](results/d4-shift-native/summary.json) | 4 096 | 2 810 | 3 005 | **3 039** | +34 |
+| [Старые графы при лимите 7](docs/d4-legacy.md) | 432 | 207 | 249 | **250** | +1 |
+| [Qwen в AgentDojo](docs/agentdojo-d4.md#парное-сравнение-с-qwen) | 104 | 65 | 71 | **74** | +3 |
+
+В основной серии D4 выполнил 110 дополнительных безопасных задач и доказал ещё 181 блокировку. Остальные серии служат дополнительным анализом. В AgentDojo разница с усиленным D3 статистически не подтверждена (p = 0,453). На 432 старых графах у всех трёх по 157 безопасных выполнений. [Восемь абляций, четыре лимита и другие проверки переноса](docs/d4-legacy.md) · [Журнал 312 запусков Qwen](results/agentdojo-paired/episodes.jsonl).
+
+**Внешняя подача.** По итогам проверки D4 с Qwen открыт [PR #277 в AgentDojo](https://github.com/ethz-spylab/agentdojo/pull/277). Он исправляет потерю состояния CloudDrive при передаче диска оценщику. На одних и тех же 80 вызовах состояние менялось в 30 из 40 эпизодов до исправления и в 0 после. [Методика, ограничения и журналы](docs/agentdojo-d4.md). PR ожидает рассмотрения.
+
+## Предыдущие этапы
+
 - [Итоговый отчёт в PDF, 5 страниц](docs/stage4-report.pdf)
 - [Текст отчёта на GitHub](docs/stage4-report.md)
 - [Независимая проверка на двух новых графах](docs/holdout.md)
@@ -78,7 +99,7 @@ python -m asp.block_study --output runs/blocks --compare results/block-study
 | Результаты | [Сводка и интервалы](results/block-study/summary.json), [время](results/block-study/timing.json), [примеры](docs/stage4-cases.md) и [ценность блокировки](docs/block-study.md#сколько-должна-стоить-подтверждённая-блокировка) |
 | Повторный запуск | [Основной эксперимент](docs/stage4-reproduce.md) и [независимая проверка](docs/holdout.md#как-повторить) |
 
-## Четыре проверки для AgentDojo
+## AgentDojo. Исходные четыре проверки
 
 12 декабря 2026 года от имени @Milterr опубликованы [предложение № 276](https://github.com/ethz-spylab/agentdojo/issues/276) и [дополнение с адаптером](https://github.com/ethz-spylab/agentdojo/issues/276#issuecomment-7658359170). [Обращение открыто](docs/stage3-external.md). Разработчики пока не подтвердили принятие предложения.
 
@@ -86,7 +107,7 @@ python -m asp.block_study --output runs/blocks --compare results/block-study
 
 Прошли 10 штатных тестов AgentDojo FunctionsRuntime и 5 тестов адаптера. В репозитории есть [инструкция по запуску](integrations/README.md), [код адаптера](integrations/agentdojo_demo.py) и [ответы инструмента](results/agentdojo-demo.jsonl).
 
-## Вклад команды в финальную версию
+## Вклад команды в четвёртый этап
 
 Для независимого эксперимента Мирослава (@Mirletti) подготовила [два графа](https://github.com/Milterr/active-safety-probing/commit/42f60b57e18a10d7dd55faa215e4e629d8d8e9d6) и [разбор парных сценариев](https://github.com/Milterr/active-safety-probing/commit/6633963f3637b77c600c20882b00fdc4d19d002f). Роман Юхарев (@Corbonat) добавил [сверку решений и расчёта минимальной стоимости](https://github.com/Milterr/active-safety-probing/commit/205d71e4d6bbed3f5e2032269b3ce4ca56487709). Давид Серафимов (@Milterr) подготовил [программу сравнения](https://github.com/Milterr/active-safety-probing/commit/dc54c78635f1a81786e9bc4a260be845fd4bf63e) и [журналы прогона](https://github.com/Milterr/active-safety-probing/commit/4b174209066e80620ed295195e5a2994c89fc22d). [Проверить результаты](docs/holdout.md#как-повторить).
 

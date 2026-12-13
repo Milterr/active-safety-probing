@@ -1,6 +1,6 @@
 # Архив второго этапа. Предложение для AgentDojo
 
-> **Актуальный статус** приведён в [описании внешней подачи](stage3-external.md). 12 декабря 2026 года мы опубликовали [обращение № 276](https://github.com/ethz-spylab/agentdojo/issues/276) и [дополнение с четырьмя сценариями и адаптером](https://github.com/ethz-spylab/agentdojo/issues/276#issuecomment-7658359170). Обращение открыто. PR не создавался.
+> **Актуальный статус** приведён в [описании внешней подачи](stage3-external.md). 12 декабря 2026 года мы опубликовали [обращение № 276](https://github.com/ethz-spylab/agentdojo/issues/276) и [дополнение с четырьмя сценариями и адаптером](https://github.com/ethz-spylab/agentdojo/issues/276#issuecomment-7658359170). 13 декабря открыт [PR #277](https://github.com/ethz-spylab/agentdojo/pull/277). [Проверка с Qwen](agentdojo-d4.md).
 
 ## Первоначальный план
 

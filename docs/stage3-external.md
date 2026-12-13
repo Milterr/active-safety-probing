@@ -1,6 +1,8 @@
 # Предложение для AgentDojo
 
-12 декабря 2026 года от аккаунта Давида Серафимова (@Milterr) отправлены [первое предложение № 276](https://github.com/ethz-spylab/agentdojo/issues/276) и [дополнение с четырьмя случаями и проверенным адаптером](https://github.com/ethz-spylab/agentdojo/issues/276#issuecomment-7658359170). Вопрос к разработчикам — как учитывать отсрочку, если два состояния неразличимы для монитора. Обращение открыто. PR не создавался, подтверждения принятия пока нет.
+12 декабря 2026 года от аккаунта Давида Серафимова (@Milterr) отправлены [первое предложение № 276](https://github.com/ethz-spylab/agentdojo/issues/276) и [дополнение с четырьмя случаями и проверенным адаптером](https://github.com/ethz-spylab/agentdojo/issues/276#issuecomment-7658359170). Вопрос к разработчикам — как учитывать отсрочку, если два состояния неразличимы для монитора. Обращение остаётся открытым.
+
+13 декабря 2026 года от @Milterr открыт [PR #277](https://github.com/ethz-spylab/agentdojo/pull/277) с исправлением CloudDrive и тремя тестами. Принятие пока не подтверждено. [Результаты D4 и Qwen на 40 эпизодах, сравнение до и после исправления](agentdojo-d4.md). Ниже сохранена исходная проверка четырёх случаев.
 
 [Исходный текст](agentdojo-proposal.md) · [Текст дополнения](agentdojo-update.md) · [Правила для предложений](https://github.com/ethz-spylab/agentdojo/blob/main/CONTRIBUTING.md) · [Версия с адаптером](https://github.com/Milterr/active-safety-probing/tree/e46ef142df074182a9b6f9d571b907754be39984) · [Тест](../tests/test_stage3_demo.py).
 

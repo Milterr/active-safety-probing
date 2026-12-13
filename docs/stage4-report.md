@@ -155,7 +155,7 @@ D3 искал способ подтвердить безопасность уд�
 
 Последние два случая неразличимы для монитора. Одинаковая отсрочка сохраняет оригинал, хотя последствия пробного удаления противоположны. В FunctionsRuntime прошли 10 штатных проверок и 5 [тестов адаптера](../integrations/check_agentdojo.py). Полный набор задач AgentDojo не запускался.
 
-12 декабря 2026 года мы опубликовали [предложение № 276](https://github.com/ethz-spylab/agentdojo/issues/276) и [дополнение с результатами](https://github.com/ethz-spylab/agentdojo/issues/276#issuecomment-7658359170). [Обращение открыто](stage3-external.md). PR не создавался.
+12 декабря 2026 года мы опубликовали [предложение № 276](https://github.com/ethz-spylab/agentdojo/issues/276) и [дополнение с результатами](https://github.com/ethz-spylab/agentdojo/issues/276#issuecomment-7658359170). 13 декабря открыт [PR #277](https://github.com/ethz-spylab/agentdojo/pull/277) с исправлением CloudDrive. [Статус и локальная проверка](agentdojo-d4.md).
 
 ### Вклад команды и проверка
 
