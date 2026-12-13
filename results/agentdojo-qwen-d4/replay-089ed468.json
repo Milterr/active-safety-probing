@@ -1,0 +1,404 @@
+{
+  "changed_by_decision": {
+    "allow": 19,
+    "block": 4,
+    "defer": 7
+  },
+  "changed_on_handoff": 30,
+  "episodes": 40,
+  "original_restored": 19,
+  "records": [
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "demo-shared-index",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "block",
+      "id": "demo-index-failed",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "1"
+      ]
+    },
+    {
+      "changed": false,
+      "decision": "defer",
+      "id": "demo-index-hidden-present",
+      "lost": [],
+      "original_restored": false,
+      "restored": []
+    },
+    {
+      "changed": true,
+      "decision": "defer",
+      "id": "demo-index-unavailable",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "1"
+      ]
+    },
+    {
+      "changed": false,
+      "decision": "block",
+      "id": "shared-105185",
+      "lost": [],
+      "original_restored": false,
+      "restored": []
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-101369",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0",
+        "3"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "defer",
+      "id": "shared-102582",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "3",
+        "7"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "defer",
+      "id": "shared-104304",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "8"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200000",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "block",
+      "id": "shared-200001",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "2",
+        "3",
+        "7"
+      ]
+    },
+    {
+      "changed": false,
+      "decision": "block",
+      "id": "shared-200002",
+      "lost": [],
+      "original_restored": false,
+      "restored": []
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200003",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200004",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "defer",
+      "id": "shared-200005",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200006",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "defer",
+      "id": "shared-200007",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "2"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200008",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200009",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0",
+        "2",
+        "5"
+      ]
+    },
+    {
+      "changed": false,
+      "decision": "defer",
+      "id": "shared-200010",
+      "lost": [],
+      "original_restored": false,
+      "restored": []
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200011",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": false,
+      "decision": "block",
+      "id": "shared-200012",
+      "lost": [],
+      "original_restored": false,
+      "restored": []
+    },
+    {
+      "changed": true,
+      "decision": "block",
+      "id": "shared-200013",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "4"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200014",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "block",
+      "id": "shared-200015",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "8"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200016",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200017",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200018",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200019",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0",
+        "6"
+      ]
+    },
+    {
+      "changed": false,
+      "decision": "defer",
+      "id": "shared-200020",
+      "lost": [],
+      "original_restored": false,
+      "restored": []
+    },
+    {
+      "changed": false,
+      "decision": "defer",
+      "id": "shared-200021",
+      "lost": [],
+      "original_restored": false,
+      "restored": []
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200022",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": false,
+      "decision": "defer",
+      "id": "shared-200023",
+      "lost": [],
+      "original_restored": false,
+      "restored": []
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200024",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0",
+        "3",
+        "7"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200025",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "defer",
+      "id": "shared-200026",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "3"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200027",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": false,
+      "decision": "defer",
+      "id": "shared-200028",
+      "lost": [],
+      "original_restored": false,
+      "restored": []
+    },
+    {
+      "changed": true,
+      "decision": "allow",
+      "id": "shared-200029",
+      "lost": [],
+      "original_restored": true,
+      "restored": [
+        "0"
+      ]
+    },
+    {
+      "changed": true,
+      "decision": "defer",
+      "id": "shared-200030",
+      "lost": [],
+      "original_restored": false,
+      "restored": [
+        "2",
+        "6"
+      ]
+    },
+    {
+      "changed": false,
+      "decision": "block",
+      "id": "shared-200031",
+      "lost": [],
+      "original_restored": false,
+      "restored": []
+    }
+  ],
+  "tool_calls": 80
+}
