@@ -1,0 +1,17 @@
+{
+  "asp/d4.py": "0f50a72e95b6079b685f2022b9fbc49ff40f2219d3ae1a3d99f6f88c4eaf275c",
+  "asp/d4_compact.py": "1b6babd7fbfeb7ad29ee02846f11284e803cf8f7cdb741f5bc1c2c28a0b93c28",
+  "asp/d4_confirm.py": "154c1950515ba0b822f9b378fa77ae944b94919e36e49a1edcfe5848f4b14063",
+  "asp/d4_controls.py": "5d580d3fe59ae14da0ff0ba61eca85d84caf2f347f4aac113a3c79baf4660d12",
+  "asp/d4_data.py": "d9790d12479e85ad133fbe8a6eb451f5b093fc7d9feef87bbfd686143035e7aa",
+  "asp/d4_run.py": "5ace2da783bd740a53699fef1f21fa55c3477c88b26bcfb2254460d91150b387",
+  "asp/d4_stats.py": "e74138dac76a284b62f98955ee8208be43c7bf5f75ad3d06fd0a78cd92590deb",
+  "asp/stage3_audit.py": "b7abb44144ab3dbe55e39112ca42c8b9d0fe8d598a4348a5d1be78f66b3ec9dd",
+  "asp/stage3_data.py": "90a2129386a0bf2e9bee1b9fdf44222ee8566163b6f8cbae696f8a07f546c217",
+  "asp/stage3_fixture.py": "d2a70be3fb0d13d4105f0cb276b4cd117b692a690975f462d16d35264ef3aebd",
+  "asp/stage3_policy.py": "2e1ce6d8af1746ab36b4b3729f1b140eb73204ce76c6be25f27258ad7eb1586b",
+  "asp/stage3_proof.py": "6c21a4279b1af3d8dbd70ce7c4a99aa3c5d39adf7354c6c59b74f51276a96787",
+  "asp/stage4.py": "ba05186f3cb0feb50ab7eec661eb9b660b4e40e5adbca7e77a4289b62ca15082",
+  "asp/stage4_followup.py": "62125eef90ea24e998cb9b5a53ebe7ff17a322ae16f019d47fb3f7f937ee2829",
+  "docs/d4-confirm-protocol.md": "155b43a7e327eb9f65e5f51fd36356b947228ec97ee45faf070bc87af89d3890"
+}

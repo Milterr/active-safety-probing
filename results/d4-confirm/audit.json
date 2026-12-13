@@ -1,0 +1,26 @@
+{
+  "ceilings": {
+    "attainable_allow": 9816,
+    "attainable_block": 2991,
+    "over_limit": 489,
+    "unavailable": 3088
+  },
+  "compared_summary": true,
+  "maximum_cost": {
+    "D3": 7,
+    "D3-equal+": 7,
+    "D3-pair+": 7,
+    "D4": 7,
+    "D4-h3": 7
+  },
+  "n": 16384,
+  "original_d4_trace_matches": 16384,
+  "replayed": 81920,
+  "total_cost": {
+    "D3": 62382,
+    "D3-equal+": 85174,
+    "D3-pair+": 75984,
+    "D4": 85363,
+    "D4-h3": 84789
+  }
+}
