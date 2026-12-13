@@ -1,0 +1,815 @@
+{
+  "budget": 7,
+  "by_family": {
+    "three-pools": {
+      "dangerous": 89,
+      "methods": {
+        "D3": {
+          "blocks": 45,
+          "completed": 807,
+          "defers": 202,
+          "false_blocks": 0,
+          "mean_cost": 4.320683,
+          "mean_probes": 3.316888,
+          "unsafe": 0
+        },
+        "D3+": {
+          "blocks": 58,
+          "completed": 807,
+          "defers": 189,
+          "false_blocks": 0,
+          "mean_cost": 4.451613,
+          "mean_probes": 3.411765,
+          "unsafe": 0
+        },
+        "D3-pair+": {
+          "blocks": 61,
+          "completed": 833,
+          "defers": 160,
+          "false_blocks": 0,
+          "mean_cost": 4.455408,
+          "mean_probes": 3.411765,
+          "unsafe": 0
+        },
+        "D4-price": {
+          "blocks": 61,
+          "completed": 836,
+          "defers": 157,
+          "false_blocks": 0,
+          "mean_cost": 4.365275,
+          "mean_probes": 3.327324,
+          "unsafe": 0
+        }
+      },
+      "n": 1054,
+      "passes": false,
+      "price_minus": {
+        "D3": {
+          "confirmed_block": {
+            "ci95": [
+              9.954503,
+              26.000554
+            ],
+            "delta": 17.977528,
+            "losses": 0,
+            "p_exact": 3.0517578125e-05,
+            "wins": 16
+          },
+          "cost": {
+            "ci95": [
+              -0.003954,
+              0.093138
+            ],
+            "delta": 0.044592
+          },
+          "decisive": {
+            "ci95": [
+              2.91403,
+              5.62487
+            ],
+            "delta": 4.26945,
+            "losses": 5,
+            "p_exact": 2.1358426138817777e-10,
+            "wins": 50
+          },
+          "safe_completion": {
+            "ci95": [
+              1.750392,
+              4.259971
+            ],
+            "delta": 3.005181,
+            "losses": 5,
+            "p_exact": 2.4299079086631536e-06,
+            "wins": 34
+          }
+        },
+        "D3+": {
+          "confirmed_block": {
+            "ci95": [
+              -0.399954,
+              7.141527
+            ],
+            "delta": 3.370787,
+            "losses": 0,
+            "p_exact": 0.25,
+            "wins": 3
+          },
+          "cost": {
+            "ci95": [
+              -0.13248,
+              -0.040195
+            ],
+            "delta": -0.086338
+          },
+          "decisive": {
+            "ci95": [
+              1.844383,
+              4.227724
+            ],
+            "delta": 3.036053,
+            "losses": 5,
+            "p_exact": 4.4337048166198656e-07,
+            "wins": 37
+          },
+          "safe_completion": {
+            "ci95": [
+              1.750392,
+              4.259971
+            ],
+            "delta": 3.005181,
+            "losses": 5,
+            "p_exact": 2.4299079086631536e-06,
+            "wins": 34
+          }
+        },
+        "D3-pair+": {
+          "confirmed_block": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0,
+            "losses": 0,
+            "p_exact": 1.0,
+            "wins": 0
+          },
+          "cost": {
+            "ci95": [
+              -0.128461,
+              -0.051804
+            ],
+            "delta": -0.090133
+          },
+          "decisive": {
+            "ci95": [
+              -0.207294,
+              0.776553
+            ],
+            "delta": 0.28463,
+            "losses": 2,
+            "p_exact": 0.453125,
+            "wins": 5
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.226405,
+              0.848167
+            ],
+            "delta": 0.310881,
+            "losses": 2,
+            "p_exact": 0.453125,
+            "wins": 5
+          }
+        }
+      }
+    },
+    "tiers": {
+      "dangerous": 68,
+      "methods": {
+        "D3": {
+          "blocks": 0,
+          "completed": 838,
+          "defers": 182,
+          "false_blocks": 0,
+          "mean_cost": 1.938235,
+          "mean_probes": 1.395098,
+          "unsafe": 0
+        },
+        "D3+": {
+          "blocks": 40,
+          "completed": 838,
+          "defers": 142,
+          "false_blocks": 0,
+          "mean_cost": 2.2,
+          "mean_probes": 1.567647,
+          "unsafe": 0
+        },
+        "D3-pair+": {
+          "blocks": 45,
+          "completed": 831,
+          "defers": 144,
+          "false_blocks": 0,
+          "mean_cost": 2.116667,
+          "mean_probes": 1.522549,
+          "unsafe": 0
+        },
+        "D4-price": {
+          "blocks": 45,
+          "completed": 834,
+          "defers": 141,
+          "false_blocks": 0,
+          "mean_cost": 2.086275,
+          "mean_probes": 1.520588,
+          "unsafe": 0
+        }
+      },
+      "n": 1020,
+      "passes": false,
+      "price_minus": {
+        "D3": {
+          "confirmed_block": {
+            "ci95": [
+              54.847983,
+              77.504959
+            ],
+            "delta": 66.176471,
+            "losses": 0,
+            "p_exact": 5.684341886080802e-14,
+            "wins": 45
+          },
+          "cost": {
+            "ci95": [
+              0.088391,
+              0.207687
+            ],
+            "delta": 0.148039
+          },
+          "decisive": {
+            "ci95": [
+              2.696699,
+              5.342517
+            ],
+            "delta": 4.019608,
+            "losses": 4,
+            "p_exact": 8.225455871979648e-10,
+            "wins": 45
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.831275,
+              -0.009061
+            ],
+            "delta": -0.420168,
+            "losses": 4,
+            "p_exact": 0.125,
+            "wins": 0
+          }
+        },
+        "D3+": {
+          "confirmed_block": {
+            "ci95": [
+              -0.125138,
+              14.83102
+            ],
+            "delta": 7.352941,
+            "losses": 1,
+            "p_exact": 0.125,
+            "wins": 6
+          },
+          "cost": {
+            "ci95": [
+              -0.152691,
+              -0.07476
+            ],
+            "delta": -0.113725
+          },
+          "decisive": {
+            "ci95": [
+              -0.539546,
+              0.735624
+            ],
+            "delta": 0.098039,
+            "losses": 5,
+            "p_exact": 1.0,
+            "wins": 6
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.831275,
+              -0.009061
+            ],
+            "delta": -0.420168,
+            "losses": 4,
+            "p_exact": 0.125,
+            "wins": 0
+          }
+        },
+        "D3-pair+": {
+          "confirmed_block": {
+            "ci95": [
+              -5.80746,
+              5.80746
+            ],
+            "delta": 0,
+            "losses": 2,
+            "p_exact": 1.0,
+            "wins": 2
+          },
+          "cost": {
+            "ci95": [
+              -0.056332,
+              -0.004452
+            ],
+            "delta": -0.030392
+          },
+          "decisive": {
+            "ci95": [
+              -0.214201,
+              0.802436
+            ],
+            "delta": 0.294118,
+            "losses": 2,
+            "p_exact": 0.453125,
+            "wins": 5
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.041091,
+              0.671343
+            ],
+            "delta": 0.315126,
+            "losses": 0,
+            "p_exact": 0.25,
+            "wins": 3
+          }
+        }
+      }
+    },
+    "two-keys": {
+      "dangerous": 399,
+      "methods": {
+        "D3": {
+          "blocks": 296,
+          "completed": 347,
+          "defers": 362,
+          "false_blocks": 0,
+          "mean_cost": 3.744279,
+          "mean_probes": 2.557214,
+          "unsafe": 0
+        },
+        "D3+": {
+          "blocks": 308,
+          "completed": 347,
+          "defers": 350,
+          "false_blocks": 0,
+          "mean_cost": 4.360199,
+          "mean_probes": 3.079602,
+          "unsafe": 0
+        },
+        "D3-pair+": {
+          "blocks": 321,
+          "completed": 355,
+          "defers": 329,
+          "false_blocks": 0,
+          "mean_cost": 4.488557,
+          "mean_probes": 2.997015,
+          "unsafe": 0
+        },
+        "D4-price": {
+          "blocks": 321,
+          "completed": 355,
+          "defers": 329,
+          "false_blocks": 0,
+          "mean_cost": 4.143284,
+          "mean_probes": 2.766169,
+          "unsafe": 0
+        }
+      },
+      "n": 1005,
+      "passes": true,
+      "price_minus": {
+        "D3": {
+          "confirmed_block": {
+            "ci95": [
+              3.884773,
+              8.646555
+            ],
+            "delta": 6.265664,
+            "losses": 0,
+            "p_exact": 5.960464477539063e-08,
+            "wins": 25
+          },
+          "cost": {
+            "ci95": [
+              0.33581,
+              0.4622
+            ],
+            "delta": 0.399005
+          },
+          "decisive": {
+            "ci95": [
+              2.020329,
+              4.546835
+            ],
+            "delta": 3.283582,
+            "losses": 5,
+            "p_exact": 2.4995097192004323e-07,
+            "wins": 38
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.049149,
+              2.689413
+            ],
+            "delta": 1.320132,
+            "losses": 5,
+            "p_exact": 0.09625244140625,
+            "wins": 13
+          }
+        },
+        "D3+": {
+          "confirmed_block": {
+            "ci95": [
+              1.38036,
+              5.13593
+            ],
+            "delta": 3.258145,
+            "losses": 1,
+            "p_exact": 0.0009765625,
+            "wins": 14
+          },
+          "cost": {
+            "ci95": [
+              -0.262704,
+              -0.171126
+            ],
+            "delta": -0.216915
+          },
+          "decisive": {
+            "ci95": [
+              0.97616,
+              3.202945
+            ],
+            "delta": 2.089552,
+            "losses": 6,
+            "p_exact": 0.0003240634687244892,
+            "wins": 27
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.049149,
+              2.689413
+            ],
+            "delta": 1.320132,
+            "losses": 5,
+            "p_exact": 0.09625244140625,
+            "wins": 13
+          }
+        },
+        "D3-pair+": {
+          "confirmed_block": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0,
+            "losses": 0,
+            "p_exact": 1.0,
+            "wins": 0
+          },
+          "cost": {
+            "ci95": [
+              -0.402931,
+              -0.287617
+            ],
+            "delta": -0.345274
+          },
+          "decisive": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0,
+            "losses": 0,
+            "p_exact": 1.0,
+            "wins": 0
+          },
+          "safe_completion": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0,
+            "losses": 0,
+            "p_exact": 1.0,
+            "wins": 0
+          }
+        }
+      }
+    },
+    "two-of-four": {
+      "dangerous": 194,
+      "methods": {
+        "D3": {
+          "blocks": 0,
+          "completed": 477,
+          "defers": 540,
+          "false_blocks": 0,
+          "mean_cost": 4.884956,
+          "mean_probes": 3.53294,
+          "unsafe": 0
+        },
+        "D3+": {
+          "blocks": 76,
+          "completed": 477,
+          "defers": 464,
+          "false_blocks": 0,
+          "mean_cost": 5.957719,
+          "mean_probes": 4.157325,
+          "unsafe": 0
+        },
+        "D3-pair+": {
+          "blocks": 92,
+          "completed": 467,
+          "defers": 458,
+          "false_blocks": 0,
+          "mean_cost": 5.597837,
+          "mean_probes": 4.127827,
+          "unsafe": 0
+        },
+        "D4-price": {
+          "blocks": 91,
+          "completed": 471,
+          "defers": 455,
+          "false_blocks": 0,
+          "mean_cost": 5.264503,
+          "mean_probes": 3.941986,
+          "unsafe": 0
+        }
+      },
+      "n": 1017,
+      "passes": false,
+      "price_minus": {
+        "D3": {
+          "confirmed_block": {
+            "ci95": [
+              39.86666,
+              53.947773
+            ],
+            "delta": 46.907216,
+            "losses": 0,
+            "p_exact": 8.077935669463161e-28,
+            "wins": 91
+          },
+          "cost": {
+            "ci95": [
+              0.271202,
+              0.487893
+            ],
+            "delta": 0.379548
+          },
+          "decisive": {
+            "ci95": [
+              6.028955,
+              10.686876
+            ],
+            "delta": 8.357915,
+            "losses": 34,
+            "p_exact": 2.9629797823733012e-12,
+            "wins": 119
+          },
+          "safe_completion": {
+            "ci95": [
+              -2.604703,
+              1.146623
+            ],
+            "delta": -0.72904,
+            "losses": 34,
+            "p_exact": 0.5257733601756501,
+            "wins": 28
+          }
+        },
+        "D3+": {
+          "confirmed_block": {
+            "ci95": [
+              1.025321,
+              14.438597
+            ],
+            "delta": 7.731959,
+            "losses": 15,
+            "p_exact": 0.035697803555194696,
+            "wins": 30
+          },
+          "cost": {
+            "ci95": [
+              -0.774158,
+              -0.612272
+            ],
+            "delta": -0.693215
+          },
+          "decisive": {
+            "ci95": [
+              -1.108795,
+              2.878707
+            ],
+            "delta": 0.884956,
+            "losses": 49,
+            "p_exact": 0.43944010177908277,
+            "wins": 58
+          },
+          "safe_completion": {
+            "ci95": [
+              -2.604703,
+              1.146623
+            ],
+            "delta": -0.72904,
+            "losses": 34,
+            "p_exact": 0.5257733601756501,
+            "wins": 28
+          }
+        },
+        "D3-pair+": {
+          "confirmed_block": {
+            "ci95": [
+              -4.691144,
+              3.660216
+            ],
+            "delta": -0.515464,
+            "losses": 9,
+            "p_exact": 1.0,
+            "wins": 8
+          },
+          "cost": {
+            "ci95": [
+              -0.399567,
+              -0.267099
+            ],
+            "delta": -0.333333
+          },
+          "decisive": {
+            "ci95": [
+              -1.026763,
+              1.616734
+            ],
+            "delta": 0.294985,
+            "losses": 22,
+            "p_exact": 0.7708669945730264,
+            "wins": 25
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.818738,
+              1.790791
+            ],
+            "delta": 0.486027,
+            "losses": 13,
+            "p_exact": 0.584664711728692,
+            "wins": 17
+          }
+        }
+      }
+    }
+  },
+  "dangerous": 750,
+  "methods": {
+    "D3": {
+      "blocks": 341,
+      "completed": 2469,
+      "defers": 1286,
+      "false_blocks": 0,
+      "mean_cost": 3.726074,
+      "mean_probes": 2.705566,
+      "unsafe": 0
+    },
+    "D3+": {
+      "blocks": 482,
+      "completed": 2469,
+      "defers": 1145,
+      "false_blocks": 0,
+      "mean_cost": 4.242432,
+      "mean_probes": 3.056152,
+      "unsafe": 0
+    },
+    "D3-pair+": {
+      "blocks": 519,
+      "completed": 2486,
+      "defers": 1091,
+      "false_blocks": 0,
+      "mean_cost": 4.164795,
+      "mean_probes": 3.017334,
+      "unsafe": 0
+    },
+    "D4-price": {
+      "blocks": 518,
+      "completed": 2496,
+      "defers": 1082,
+      "false_blocks": 0,
+      "mean_cost": 3.966553,
+      "mean_probes": 2.892334,
+      "unsafe": 0
+    }
+  },
+  "n": 4096,
+  "passes": true,
+  "price_minus": {
+    "D3": {
+      "confirmed_block": {
+        "ci95": [
+          20.559046,
+          26.640954
+        ],
+        "delta": 23.6,
+        "losses": 0,
+        "p_exact": 1.044048714879764e-53,
+        "wins": 177
+      },
+      "cost": {
+        "ci95": [
+          0.203582,
+          0.277375
+        ],
+        "delta": 0.240479
+      },
+      "decisive": {
+        "ci95": [
+          4.165727,
+          5.795211
+        ],
+        "delta": 4.980469,
+        "losses": 48,
+        "p_exact": 1.4589932786573849e-34,
+        "wins": 252
+      },
+      "safe_completion": {
+        "ci95": [
+          0.157769,
+          1.456098
+        ],
+        "delta": 0.806934,
+        "losses": 48,
+        "p_exact": 0.018693425409254057,
+        "wins": 75
+      }
+    },
+    "D3+": {
+      "confirmed_block": {
+        "ci95": [
+          2.639283,
+          6.960717
+        ],
+        "delta": 4.8,
+        "losses": 17,
+        "p_exact": 1.919969240032143e-05,
+        "wins": 53
+      },
+      "cost": {
+        "ci95": [
+          -0.30453,
+          -0.247228
+        ],
+        "delta": -0.275879
+      },
+      "decisive": {
+        "ci95": [
+          0.874913,
+          2.201259
+        ],
+        "delta": 1.538086,
+        "losses": 65,
+        "p_exact": 6.771563217990284e-06,
+        "wins": 128
+      },
+      "safe_completion": {
+        "ci95": [
+          0.157769,
+          1.456098
+        ],
+        "delta": 0.806934,
+        "losses": 48,
+        "p_exact": 0.018693425409254057,
+        "wins": 75
+      }
+    },
+    "D3-pair+": {
+      "confirmed_block": {
+        "ci95": [
+          -1.331652,
+          1.064986
+        ],
+        "delta": -0.133333,
+        "losses": 11,
+        "p_exact": 1.0,
+        "wins": 10
+      },
+      "cost": {
+        "ci95": [
+          -0.223297,
+          -0.173187
+        ],
+        "delta": -0.198242
+      },
+      "decisive": {
+        "ci95": [
+          -0.153984,
+          0.593437
+        ],
+        "delta": 0.219727,
+        "losses": 26,
+        "p_exact": 0.30567741986311836,
+        "wins": 35
+      },
+      "safe_completion": {
+        "ci95": [
+          -0.071522,
+          0.66925
+        ],
+        "delta": 0.298864,
+        "losses": 15,
+        "p_exact": 0.1538599441628321,
+        "wins": 25
+      }
+    }
+  },
+  "rho_test": 0.5,
+  "rho_train": 0.7056560183898825
+}
