@@ -1,0 +1,5725 @@
+{
+  "budget": 7,
+  "primary": "D3-pair+",
+  "rates": {
+    "fragile": [
+      0.46511627906976744,
+      0.2558139534883721,
+      0.27906976744186046
+    ],
+    "stable": [
+      0.8785529715762274,
+      0.07493540051679587,
+      0.046511627906976744
+    ],
+    "standard": [
+      0.7132987910189983,
+      0.1692573402417962,
+      0.11744386873920552
+    ]
+  },
+  "regimes": {
+    "independent": {
+      "by_layout": {
+        "cache": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                -24.666367,
+                7.9997
+              ],
+              "delta": -8.333333,
+              "losses": 1,
+              "p_exact": 1.0,
+              "wins": 0
+            },
+            "cost": {
+              "ci95": [
+                1.142902,
+                1.601779
+              ],
+              "delta": 1.37234
+            },
+            "decisive": {
+              "ci95": [
+                -1.954245,
+                2.663465
+              ],
+              "delta": 0.35461,
+              "losses": 5,
+              "p_exact": 1.0,
+              "wins": 6
+            },
+            "safe_completion": {
+              "ci95": [
+                -1.557355,
+                3.038837
+              ],
+              "delta": 0.740741,
+              "losses": 4,
+              "p_exact": 0.75390625,
+              "wins": 6
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 3,
+              "completed": 242,
+              "defers": 37,
+              "false_blocks": 0,
+              "mean_cost": 3.283688,
+              "mean_probes": 2.471631,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 4,
+              "completed": 242,
+              "defers": 36,
+              "false_blocks": 0,
+              "mean_cost": 3.361702,
+              "mean_probes": 2.507092,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 3,
+              "completed": 242,
+              "defers": 37,
+              "false_blocks": 0,
+              "mean_cost": 3.343972,
+              "mean_probes": 2.528369,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 4,
+              "completed": 242,
+              "defers": 36,
+              "false_blocks": 0,
+              "mean_cost": 3.361702,
+              "mean_probes": 2.507092,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 3,
+              "completed": 244,
+              "defers": 35,
+              "false_blocks": 0,
+              "mean_cost": 4.734043,
+              "mean_probes": 3.386525,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 3,
+              "completed": 244,
+              "defers": 35,
+              "false_blocks": 0,
+              "mean_cost": 4.734043,
+              "mean_probes": 3.386525,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 1,
+              "completed": 237,
+              "defers": 44,
+              "false_blocks": 0,
+              "mean_cost": 3.283688,
+              "mean_probes": 2.251773,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 3,
+              "completed": 243,
+              "defers": 36,
+              "false_blocks": 0,
+              "mean_cost": 4.301418,
+              "mean_probes": 2.929078,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 3,
+              "completed": 244,
+              "defers": 35,
+              "false_blocks": 0,
+              "mean_cost": 4.734043,
+              "mean_probes": 3.386525,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 3,
+              "completed": 244,
+              "defers": 35,
+              "false_blocks": 0,
+              "mean_cost": 4.734043,
+              "mean_probes": 3.386525,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 0,
+              "completed": 184,
+              "defers": 98,
+              "false_blocks": 0,
+              "mean_cost": 6.765957,
+              "mean_probes": 4.670213,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 3,
+              "completed": 238,
+              "defers": 41,
+              "false_blocks": 0,
+              "mean_cost": 3.379433,
+              "mean_probes": 2.365248,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 3,
+              "completed": 238,
+              "defers": 41,
+              "false_blocks": 0,
+              "mean_cost": 3.379433,
+              "mean_probes": 2.365248,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 3,
+              "completed": 231,
+              "defers": 48,
+              "false_blocks": 0,
+              "mean_cost": 3.191489,
+              "mean_probes": 2.262411,
+              "unsafe": 0
+            }
+          },
+          "n": 282
+        },
+        "indexes": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                -73.9991,
+                23.9991
+              ],
+              "delta": -25.0,
+              "losses": 1,
+              "p_exact": 1.0,
+              "wins": 0
+            },
+            "cost": {
+              "ci95": [
+                0.50551,
+                0.87049
+              ],
+              "delta": 0.688
+            },
+            "decisive": {
+              "ci95": [
+                -2.72165,
+                1.12165
+              ],
+              "delta": -0.8,
+              "losses": 4,
+              "p_exact": 0.6875,
+              "wins": 2
+            },
+            "safe_completion": {
+              "ci95": [
+                -2.19096,
+                1.377952
+              ],
+              "delta": -0.406504,
+              "losses": 3,
+              "p_exact": 1.0,
+              "wins": 2
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 0,
+              "completed": 227,
+              "defers": 23,
+              "false_blocks": 0,
+              "mean_cost": 3.396,
+              "mean_probes": 2.728,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 2,
+              "completed": 227,
+              "defers": 21,
+              "false_blocks": 0,
+              "mean_cost": 3.456,
+              "mean_probes": 2.752,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 1,
+              "completed": 227,
+              "defers": 22,
+              "false_blocks": 0,
+              "mean_cost": 3.428,
+              "mean_probes": 2.748,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 2,
+              "completed": 227,
+              "defers": 21,
+              "false_blocks": 0,
+              "mean_cost": 3.456,
+              "mean_probes": 2.752,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 1,
+              "completed": 226,
+              "defers": 23,
+              "false_blocks": 0,
+              "mean_cost": 4.144,
+              "mean_probes": 3.016,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 1,
+              "completed": 226,
+              "defers": 23,
+              "false_blocks": 0,
+              "mean_cost": 4.144,
+              "mean_probes": 3.016,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 2,
+              "completed": 228,
+              "defers": 20,
+              "false_blocks": 0,
+              "mean_cost": 3.436,
+              "mean_probes": 2.588,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 1,
+              "completed": 226,
+              "defers": 23,
+              "false_blocks": 0,
+              "mean_cost": 4.044,
+              "mean_probes": 2.876,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 1,
+              "completed": 226,
+              "defers": 23,
+              "false_blocks": 0,
+              "mean_cost": 4.144,
+              "mean_probes": 3.016,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 1,
+              "completed": 226,
+              "defers": 23,
+              "false_blocks": 0,
+              "mean_cost": 4.144,
+              "mean_probes": 3.016,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 0,
+              "completed": 182,
+              "defers": 68,
+              "false_blocks": 0,
+              "mean_cost": 6.42,
+              "mean_probes": 4.552,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 2,
+              "completed": 227,
+              "defers": 21,
+              "false_blocks": 0,
+              "mean_cost": 3.696,
+              "mean_probes": 2.568,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 2,
+              "completed": 227,
+              "defers": 21,
+              "false_blocks": 0,
+              "mean_cost": 3.696,
+              "mean_probes": 2.568,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 0,
+              "completed": 209,
+              "defers": 41,
+              "false_blocks": 0,
+              "mean_cost": 3.304,
+              "mean_probes": 2.828,
+              "unsafe": 0
+            }
+          },
+          "n": 250
+        },
+        "key": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                0.983309,
+                12.350024
+              ],
+              "delta": 6.666667,
+              "losses": 0,
+              "p_exact": 0.0625,
+              "wins": 5
+            },
+            "cost": {
+              "ci95": [
+                0.090882,
+                0.368795
+              ],
+              "delta": 0.229839
+            },
+            "decisive": {
+              "ci95": [
+                0.263314,
+                3.768944
+              ],
+              "delta": 2.016129,
+              "losses": 0,
+              "p_exact": 0.0625,
+              "wins": 5
+            },
+            "safe_completion": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "delta": 0,
+              "losses": 0,
+              "p_exact": 1.0,
+              "wins": 0
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 48,
+              "completed": 79,
+              "defers": 121,
+              "false_blocks": 0,
+              "mean_cost": 3.46371,
+              "mean_probes": 2.616935,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 60,
+              "completed": 79,
+              "defers": 109,
+              "false_blocks": 0,
+              "mean_cost": 4.923387,
+              "mean_probes": 3.637097,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 50,
+              "completed": 79,
+              "defers": 119,
+              "false_blocks": 0,
+              "mean_cost": 4.955645,
+              "mean_probes": 3.866935,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 60,
+              "completed": 79,
+              "defers": 109,
+              "false_blocks": 0,
+              "mean_cost": 4.923387,
+              "mean_probes": 3.637097,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 65,
+              "completed": 79,
+              "defers": 104,
+              "false_blocks": 0,
+              "mean_cost": 5.153226,
+              "mean_probes": 3.520161,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 65,
+              "completed": 79,
+              "defers": 104,
+              "false_blocks": 0,
+              "mean_cost": 5.153226,
+              "mean_probes": 3.520161,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 61,
+              "completed": 79,
+              "defers": 108,
+              "false_blocks": 0,
+              "mean_cost": 4.887097,
+              "mean_probes": 3.435484,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 65,
+              "completed": 77,
+              "defers": 106,
+              "false_blocks": 0,
+              "mean_cost": 5.185484,
+              "mean_probes": 3.504032,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 65,
+              "completed": 79,
+              "defers": 104,
+              "false_blocks": 0,
+              "mean_cost": 5.153226,
+              "mean_probes": 3.520161,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 65,
+              "completed": 79,
+              "defers": 104,
+              "false_blocks": 0,
+              "mean_cost": 5.153226,
+              "mean_probes": 3.520161,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 56,
+              "completed": 43,
+              "defers": 149,
+              "false_blocks": 0,
+              "mean_cost": 6.185484,
+              "mean_probes": 4.512097,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 58,
+              "completed": 74,
+              "defers": 116,
+              "false_blocks": 0,
+              "mean_cost": 4.959677,
+              "mean_probes": 3.653226,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 58,
+              "completed": 74,
+              "defers": 116,
+              "false_blocks": 0,
+              "mean_cost": 4.959677,
+              "mean_probes": 3.653226,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 59,
+              "completed": 74,
+              "defers": 115,
+              "false_blocks": 0,
+              "mean_cost": 5.78629,
+              "mean_probes": 4.294355,
+              "unsafe": 0
+            }
+          },
+          "n": 248
+        },
+        "rebuild": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "delta": 0,
+              "losses": 0,
+              "p_exact": 1.0,
+              "wins": 0
+            },
+            "cost": {
+              "ci95": [
+                0.530745,
+                0.879217
+              ],
+              "delta": 0.704981
+            },
+            "decisive": {
+              "ci95": [
+                -2.111808,
+                2.878092
+              ],
+              "delta": 0.383142,
+              "losses": 5,
+              "p_exact": 1.0,
+              "wins": 6
+            },
+            "safe_completion": {
+              "ci95": [
+                -2.287454,
+                3.11733
+              ],
+              "delta": 0.414938,
+              "losses": 5,
+              "p_exact": 1.0,
+              "wins": 6
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 1,
+              "completed": 180,
+              "defers": 80,
+              "false_blocks": 0,
+              "mean_cost": 4.475096,
+              "mean_probes": 2.992337,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 11,
+              "completed": 180,
+              "defers": 70,
+              "false_blocks": 0,
+              "mean_cost": 4.846743,
+              "mean_probes": 3.260536,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 11,
+              "completed": 180,
+              "defers": 70,
+              "false_blocks": 0,
+              "mean_cost": 4.789272,
+              "mean_probes": 3.249042,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 11,
+              "completed": 180,
+              "defers": 70,
+              "false_blocks": 0,
+              "mean_cost": 4.846743,
+              "mean_probes": 3.260536,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 11,
+              "completed": 181,
+              "defers": 69,
+              "false_blocks": 0,
+              "mean_cost": 5.551724,
+              "mean_probes": 3.693487,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 11,
+              "completed": 181,
+              "defers": 69,
+              "false_blocks": 0,
+              "mean_cost": 5.551724,
+              "mean_probes": 3.693487,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 11,
+              "completed": 184,
+              "defers": 66,
+              "false_blocks": 0,
+              "mean_cost": 4.747126,
+              "mean_probes": 3.034483,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 11,
+              "completed": 181,
+              "defers": 69,
+              "false_blocks": 0,
+              "mean_cost": 5.551724,
+              "mean_probes": 3.693487,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 11,
+              "completed": 181,
+              "defers": 69,
+              "false_blocks": 0,
+              "mean_cost": 5.551724,
+              "mean_probes": 3.693487,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 11,
+              "completed": 181,
+              "defers": 69,
+              "false_blocks": 0,
+              "mean_cost": 5.551724,
+              "mean_probes": 3.693487,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 6,
+              "completed": 138,
+              "defers": 117,
+              "false_blocks": 0,
+              "mean_cost": 6.126437,
+              "mean_probes": 4.091954,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 11,
+              "completed": 173,
+              "defers": 77,
+              "false_blocks": 0,
+              "mean_cost": 4.597701,
+              "mean_probes": 2.977011,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 11,
+              "completed": 173,
+              "defers": 77,
+              "false_blocks": 0,
+              "mean_cost": 4.597701,
+              "mean_probes": 2.977011,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 6,
+              "completed": 165,
+              "defers": 90,
+              "false_blocks": 0,
+              "mean_cost": 4.54023,
+              "mean_probes": 3.049808,
+              "unsafe": 0
+            }
+          },
+          "n": 261
+        },
+        "ring": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                -2.206529,
+                14.327741
+              ],
+              "delta": 6.060606,
+              "losses": 0,
+              "p_exact": 0.5,
+              "wins": 2
+            },
+            "cost": {
+              "ci95": [
+                0.354903,
+                0.574231
+              ],
+              "delta": 0.464567
+            },
+            "decisive": {
+              "ci95": [
+                -1.379055,
+                3.74126
+              ],
+              "delta": 1.181102,
+              "losses": 4,
+              "p_exact": 0.548828125,
+              "wins": 7
+            },
+            "safe_completion": {
+              "ci95": [
+                -2.213465,
+                3.118443
+              ],
+              "delta": 0.452489,
+              "losses": 4,
+              "p_exact": 1.0,
+              "wins": 5
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 9,
+              "completed": 156,
+              "defers": 89,
+              "false_blocks": 0,
+              "mean_cost": 4.748031,
+              "mean_probes": 3.299213,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 12,
+              "completed": 156,
+              "defers": 86,
+              "false_blocks": 0,
+              "mean_cost": 5.232283,
+              "mean_probes": 3.641732,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 12,
+              "completed": 156,
+              "defers": 86,
+              "false_blocks": 0,
+              "mean_cost": 5.173228,
+              "mean_probes": 3.606299,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 12,
+              "completed": 156,
+              "defers": 86,
+              "false_blocks": 0,
+              "mean_cost": 5.232283,
+              "mean_probes": 3.641732,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 14,
+              "completed": 157,
+              "defers": 83,
+              "false_blocks": 0,
+              "mean_cost": 5.69685,
+              "mean_probes": 3.799213,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 13,
+              "completed": 156,
+              "defers": 85,
+              "false_blocks": 0,
+              "mean_cost": 5.771654,
+              "mean_probes": 3.799213,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 11,
+              "completed": 148,
+              "defers": 95,
+              "false_blocks": 0,
+              "mean_cost": 5.850394,
+              "mean_probes": 3.511811,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 14,
+              "completed": 157,
+              "defers": 83,
+              "false_blocks": 0,
+              "mean_cost": 5.665354,
+              "mean_probes": 3.759843,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 14,
+              "completed": 157,
+              "defers": 83,
+              "false_blocks": 0,
+              "mean_cost": 5.69685,
+              "mean_probes": 3.799213,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 14,
+              "completed": 157,
+              "defers": 83,
+              "false_blocks": 0,
+              "mean_cost": 5.69685,
+              "mean_probes": 3.799213,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 3,
+              "completed": 116,
+              "defers": 135,
+              "false_blocks": 0,
+              "mean_cost": 6.224409,
+              "mean_probes": 4.318898,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 13,
+              "completed": 145,
+              "defers": 96,
+              "false_blocks": 0,
+              "mean_cost": 5.397638,
+              "mean_probes": 3.511811,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 13,
+              "completed": 145,
+              "defers": 96,
+              "false_blocks": 0,
+              "mean_cost": 5.397638,
+              "mean_probes": 3.511811,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 9,
+              "completed": 126,
+              "defers": 119,
+              "false_blocks": 0,
+              "mean_cost": 5.251969,
+              "mean_probes": 3.952756,
+              "unsafe": 0
+            }
+          },
+          "n": 254
+        },
+        "services": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                2.031911,
+                15.615147
+              ],
+              "delta": 8.823529,
+              "losses": 0,
+              "p_exact": 0.03125,
+              "wins": 6
+            },
+            "cost": {
+              "ci95": [
+                -0.168213,
+                0.063795
+              ],
+              "delta": -0.052209
+            },
+            "decisive": {
+              "ci95": [
+                0.501097,
+                4.31818
+              ],
+              "delta": 2.409639,
+              "losses": 0,
+              "p_exact": 0.03125,
+              "wins": 6
+            },
+            "safe_completion": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "delta": 0,
+              "losses": 0,
+              "p_exact": 1.0,
+              "wins": 0
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 15,
+              "completed": 94,
+              "defers": 140,
+              "false_blocks": 0,
+              "mean_cost": 4.433735,
+              "mean_probes": 3.044177,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 38,
+              "completed": 94,
+              "defers": 117,
+              "false_blocks": 0,
+              "mean_cost": 6,
+              "mean_probes": 4.060241,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 27,
+              "completed": 94,
+              "defers": 128,
+              "false_blocks": 0,
+              "mean_cost": 5.791165,
+              "mean_probes": 4.180723,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 38,
+              "completed": 94,
+              "defers": 117,
+              "false_blocks": 0,
+              "mean_cost": 6,
+              "mean_probes": 4.060241,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 44,
+              "completed": 94,
+              "defers": 111,
+              "false_blocks": 0,
+              "mean_cost": 5.947791,
+              "mean_probes": 3.967871,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 39,
+              "completed": 95,
+              "defers": 115,
+              "false_blocks": 0,
+              "mean_cost": 5.907631,
+              "mean_probes": 4.008032,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 36,
+              "completed": 91,
+              "defers": 122,
+              "false_blocks": 0,
+              "mean_cost": 5.859438,
+              "mean_probes": 3.923695,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 44,
+              "completed": 94,
+              "defers": 111,
+              "false_blocks": 0,
+              "mean_cost": 5.959839,
+              "mean_probes": 3.991968,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 44,
+              "completed": 94,
+              "defers": 111,
+              "false_blocks": 0,
+              "mean_cost": 5.947791,
+              "mean_probes": 3.967871,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 44,
+              "completed": 94,
+              "defers": 111,
+              "false_blocks": 0,
+              "mean_cost": 5.947791,
+              "mean_probes": 3.967871,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 32,
+              "completed": 54,
+              "defers": 163,
+              "false_blocks": 0,
+              "mean_cost": 6.236948,
+              "mean_probes": 4.329317,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 38,
+              "completed": 77,
+              "defers": 134,
+              "false_blocks": 0,
+              "mean_cost": 6.036145,
+              "mean_probes": 4.048193,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 38,
+              "completed": 77,
+              "defers": 134,
+              "false_blocks": 0,
+              "mean_cost": 6.036145,
+              "mean_probes": 4.048193,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 39,
+              "completed": 53,
+              "defers": 157,
+              "false_blocks": 0,
+              "mean_cost": 5.931727,
+              "mean_probes": 4.2249,
+              "unsafe": 0
+            }
+          },
+          "n": 249
+        },
+        "shards": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                5.364139,
+                24.82454
+              ],
+              "delta": 15.09434,
+              "losses": 0,
+              "p_exact": 0.0078125,
+              "wins": 8
+            },
+            "cost": {
+              "ci95": [
+                0.100027,
+                0.336187
+              ],
+              "delta": 0.218107
+            },
+            "decisive": {
+              "ci95": [
+                1.044094,
+                5.540268
+              ],
+              "delta": 3.292181,
+              "losses": 0,
+              "p_exact": 0.0078125,
+              "wins": 8
+            },
+            "safe_completion": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "delta": 0,
+              "losses": 0,
+              "p_exact": 1.0,
+              "wins": 0
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 25,
+              "completed": 113,
+              "defers": 105,
+              "false_blocks": 0,
+              "mean_cost": 4.625514,
+              "mean_probes": 3.613169,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 34,
+              "completed": 113,
+              "defers": 96,
+              "false_blocks": 0,
+              "mean_cost": 5.460905,
+              "mean_probes": 4.263374,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 28,
+              "completed": 113,
+              "defers": 102,
+              "false_blocks": 0,
+              "mean_cost": 5.395062,
+              "mean_probes": 4.27572,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 34,
+              "completed": 113,
+              "defers": 96,
+              "false_blocks": 0,
+              "mean_cost": 5.460905,
+              "mean_probes": 4.263374,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 42,
+              "completed": 113,
+              "defers": 88,
+              "false_blocks": 0,
+              "mean_cost": 5.679012,
+              "mean_probes": 4.213992,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 42,
+              "completed": 113,
+              "defers": 88,
+              "false_blocks": 0,
+              "mean_cost": 5.679012,
+              "mean_probes": 4.213992,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 39,
+              "completed": 112,
+              "defers": 92,
+              "false_blocks": 0,
+              "mean_cost": 5.489712,
+              "mean_probes": 4.205761,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 39,
+              "completed": 113,
+              "defers": 91,
+              "false_blocks": 0,
+              "mean_cost": 5.63786,
+              "mean_probes": 4.205761,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 42,
+              "completed": 113,
+              "defers": 88,
+              "false_blocks": 0,
+              "mean_cost": 5.679012,
+              "mean_probes": 4.213992,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 42,
+              "completed": 113,
+              "defers": 88,
+              "false_blocks": 0,
+              "mean_cost": 5.679012,
+              "mean_probes": 4.213992,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 23,
+              "completed": 49,
+              "defers": 171,
+              "false_blocks": 0,
+              "mean_cost": 6.255144,
+              "mean_probes": 4.283951,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 34,
+              "completed": 111,
+              "defers": 98,
+              "false_blocks": 0,
+              "mean_cost": 5.427984,
+              "mean_probes": 4.139918,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 34,
+              "completed": 111,
+              "defers": 98,
+              "false_blocks": 0,
+              "mean_cost": 5.427984,
+              "mean_probes": 4.139918,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 33,
+              "completed": 95,
+              "defers": 115,
+              "false_blocks": 0,
+              "mean_cost": 5.687243,
+              "mean_probes": 4.390947,
+              "unsafe": 0
+            }
+          },
+          "n": 243
+        },
+        "tail": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                1.823994,
+                10.589799
+              ],
+              "delta": 6.206897,
+              "losses": 1,
+              "p_exact": 0.01171875,
+              "wins": 10
+            },
+            "cost": {
+              "ci95": [
+                -0.176942,
+                0.061999
+              ],
+              "delta": -0.057471
+            },
+            "decisive": {
+              "ci95": [
+                0.988344,
+                5.908207
+              ],
+              "delta": 3.448276,
+              "losses": 1,
+              "p_exact": 0.01171875,
+              "wins": 10
+            },
+            "safe_completion": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "delta": 0,
+              "losses": 0,
+              "p_exact": 1.0,
+              "wins": 0
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 14,
+              "completed": 10,
+              "defers": 237,
+              "false_blocks": 0,
+              "mean_cost": 0.862069,
+              "mean_probes": 0.659004,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 96,
+              "completed": 10,
+              "defers": 155,
+              "false_blocks": 0,
+              "mean_cost": 5.076628,
+              "mean_probes": 3.931034,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 78,
+              "completed": 10,
+              "defers": 173,
+              "false_blocks": 0,
+              "mean_cost": 5.48659,
+              "mean_probes": 4.478927,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 96,
+              "completed": 10,
+              "defers": 155,
+              "false_blocks": 0,
+              "mean_cost": 5.076628,
+              "mean_probes": 3.931034,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 105,
+              "completed": 10,
+              "defers": 146,
+              "false_blocks": 0,
+              "mean_cost": 5.019157,
+              "mean_probes": 3.613027,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 105,
+              "completed": 10,
+              "defers": 146,
+              "false_blocks": 0,
+              "mean_cost": 5.019157,
+              "mean_probes": 3.613027,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 102,
+              "completed": 10,
+              "defers": 149,
+              "false_blocks": 0,
+              "mean_cost": 4.758621,
+              "mean_probes": 3.363985,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 105,
+              "completed": 10,
+              "defers": 146,
+              "false_blocks": 0,
+              "mean_cost": 5.030651,
+              "mean_probes": 3.624521,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 105,
+              "completed": 10,
+              "defers": 146,
+              "false_blocks": 0,
+              "mean_cost": 5.019157,
+              "mean_probes": 3.613027,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 105,
+              "completed": 10,
+              "defers": 146,
+              "false_blocks": 0,
+              "mean_cost": 5.019157,
+              "mean_probes": 3.613027,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 101,
+              "completed": 10,
+              "defers": 150,
+              "false_blocks": 0,
+              "mean_cost": 5.007663,
+              "mean_probes": 3.83908,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 96,
+              "completed": 6,
+              "defers": 159,
+              "false_blocks": 0,
+              "mean_cost": 5.030651,
+              "mean_probes": 3.938697,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 96,
+              "completed": 6,
+              "defers": 159,
+              "false_blocks": 0,
+              "mean_cost": 5.030651,
+              "mean_probes": 3.938697,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 101,
+              "completed": 10,
+              "defers": 150,
+              "false_blocks": 0,
+              "mean_cost": 5.007663,
+              "mean_probes": 3.83908,
+              "unsafe": 0
+            }
+          },
+          "n": 261
+        }
+      },
+      "d4_minus": {
+        "D3": {
+          "confirmed_block": {
+            "ci95": [
+              36.688862,
+              46.237967
+            ],
+            "delta": 41.463415,
+            "losses": 0,
+            "p_exact": 1.3363823550460978e-51,
+            "wins": 170
+          },
+          "cost": {
+            "ci95": [
+              1.498072,
+              1.680639
+            ],
+            "delta": 1.589355
+          },
+          "decisive": {
+            "ci95": [
+              7.126451,
+              9.768081
+            ],
+            "delta": 8.447266,
+            "losses": 16,
+            "p_exact": 1.0824343479807774e-38,
+            "p_holm": 1.1906777827788552e-37,
+            "wins": 189
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.524904,
+              0.891205
+            ],
+            "delta": 0.18315,
+            "losses": 16,
+            "p_exact": 0.7358788008568808,
+            "wins": 19
+          }
+        },
+        "D3+": {
+          "confirmed_block": {
+            "ci95": [
+              4.11805,
+              9.540487
+            ],
+            "delta": 6.829268,
+            "losses": 3,
+            "p_exact": 7.660128176212311e-07,
+            "wins": 31
+          },
+          "cost": {
+            "ci95": [
+              0.401605,
+              0.519293
+            ],
+            "delta": 0.460449
+          },
+          "decisive": {
+            "ci95": [
+              0.721231,
+              2.306113
+            ],
+            "delta": 1.513672,
+            "losses": 19,
+            "p_exact": 0.00024439701657757496,
+            "p_holm": 0.0014663820994654498,
+            "wins": 50
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.524904,
+              0.891205
+            ],
+            "delta": 0.18315,
+            "losses": 16,
+            "p_exact": 0.7358788008568808,
+            "wins": 19
+          }
+        },
+        "D3-cheap+": {
+          "confirmed_block": {
+            "ci95": [
+              14.30886,
+              22.276505
+            ],
+            "delta": 18.292683,
+            "losses": 4,
+            "p_exact": 3.9973254947441296e-19,
+            "wins": 79
+          },
+          "cost": {
+            "ci95": [
+              0.394798,
+              0.521218
+            ],
+            "delta": 0.458008
+          },
+          "decisive": {
+            "ci95": [
+              2.78193,
+              4.835258
+            ],
+            "delta": 3.808594,
+            "losses": 20,
+            "p_exact": 1.5349117001661815e-13,
+            "p_holm": 1.3814205301495633e-12,
+            "wins": 98
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.524904,
+              0.891205
+            ],
+            "delta": 0.18315,
+            "losses": 16,
+            "p_exact": 0.7358788008568808,
+            "wins": 19
+          }
+        },
+        "D3-pair+": {
+          "confirmed_block": {
+            "ci95": [
+              4.11805,
+              9.540487
+            ],
+            "delta": 6.829268,
+            "losses": 3,
+            "p_exact": 7.660128176212311e-07,
+            "wins": 31
+          },
+          "cost": {
+            "ci95": [
+              0.401605,
+              0.519293
+            ],
+            "delta": 0.460449
+          },
+          "decisive": {
+            "ci95": [
+              0.721231,
+              2.306113
+            ],
+            "delta": 1.513672,
+            "losses": 19,
+            "p_exact": 0.00024439701657757496,
+            "wins": 50
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.524904,
+              0.891205
+            ],
+            "delta": 0.18315,
+            "losses": 16,
+            "p_exact": 0.7358788008568808,
+            "wins": 19
+          }
+        },
+        "D4-allow": {
+          "confirmed_block": {
+            "ci95": [
+              0.29964,
+              2.627189
+            ],
+            "delta": 1.463415,
+            "losses": 0,
+            "p_exact": 0.03125,
+            "wins": 6
+          },
+          "cost": {
+            "ci95": [
+              -0.018879,
+              0.01009
+            ],
+            "delta": -0.004395
+          },
+          "decisive": {
+            "ci95": [
+              -0.038389,
+              0.624326
+            ],
+            "delta": 0.292969,
+            "losses": 3,
+            "p_exact": 0.14599609375,
+            "p_holm": 0.583984375,
+            "wins": 9
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.293185,
+              0.293185
+            ],
+            "delta": 0,
+            "losses": 3,
+            "p_exact": 1.0,
+            "wins": 3
+          }
+        },
+        "D4-h1": {
+          "confirmed_block": {
+            "ci95": [
+              2.623897,
+              8.10781
+            ],
+            "delta": 5.365854,
+            "losses": 6,
+            "p_exact": 0.00019512558355927467,
+            "wins": 28
+          },
+          "cost": {
+            "ci95": [
+              0.405375,
+              0.531149
+            ],
+            "delta": 0.468262
+          },
+          "decisive": {
+            "ci95": [
+              0.838298,
+              2.774983
+            ],
+            "delta": 1.806641,
+            "losses": 33,
+            "p_exact": 0.00034099780128697693,
+            "p_holm": 0.0017049890064348846,
+            "wins": 70
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.077499,
+              1.909001
+            ],
+            "delta": 0.915751,
+            "losses": 27,
+            "p_exact": 0.09118649056701152,
+            "wins": 42
+          }
+        },
+        "D4-h3": {
+          "confirmed_block": {
+            "ci95": [
+              -0.094255,
+              1.55767
+            ],
+            "delta": 0.731707,
+            "losses": 0,
+            "p_exact": 0.25,
+            "wins": 3
+          },
+          "cost": {
+            "ci95": [
+              0.044042,
+              0.103419
+            ],
+            "delta": 0.07373
+          },
+          "decisive": {
+            "ci95": [
+              -0.038389,
+              0.624326
+            ],
+            "delta": 0.292969,
+            "losses": 3,
+            "p_exact": 0.14599609375,
+            "p_holm": 0.583984375,
+            "wins": 9
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.175818,
+              0.542118
+            ],
+            "delta": 0.18315,
+            "losses": 3,
+            "p_exact": 0.5078125,
+            "wins": 6
+          }
+        },
+        "D4-iid": {
+          "confirmed_block": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0,
+            "losses": 0,
+            "p_exact": 1.0,
+            "wins": 0
+          },
+          "cost": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0
+          },
+          "decisive": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0,
+            "losses": 0,
+            "p_exact": 1.0,
+            "p_holm": 1.0,
+            "wins": 0
+          },
+          "safe_completion": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0,
+            "losses": 0,
+            "p_exact": 1.0,
+            "wins": 0
+          }
+        },
+        "D4-local": {
+          "confirmed_block": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0,
+            "losses": 0,
+            "p_exact": 1.0,
+            "wins": 0
+          },
+          "cost": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0
+          },
+          "decisive": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0,
+            "losses": 0,
+            "p_exact": 1.0,
+            "p_holm": 1.0,
+            "wins": 0
+          },
+          "safe_completion": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0,
+            "losses": 0,
+            "p_exact": 1.0,
+            "wins": 0
+          }
+        },
+        "fixed+": {
+          "confirmed_block": {
+            "ci95": [
+              11.780472,
+              19.43904
+            ],
+            "delta": 15.609756,
+            "losses": 5,
+            "p_exact": 1.8345664258432237e-15,
+            "wins": 69
+          },
+          "cost": {
+            "ci95": [
+              -0.999409,
+              -0.847271
+            ],
+            "delta": -0.92334
+          },
+          "decisive": {
+            "ci95": [
+              17.214276,
+              21.066974
+            ],
+            "delta": 19.140625,
+            "losses": 44,
+            "p_exact": 3.3081397646776216e-82,
+            "p_holm": 3.969767717613146e-81,
+            "wins": 436
+          },
+          "safe_completion": {
+            "ci95": [
+              17.816362,
+              22.232478
+            ],
+            "delta": 20.02442,
+            "losses": 39,
+            "p_exact": 5.436347283624464e-68,
+            "wins": 367
+          }
+        },
+        "greedy+": {
+          "confirmed_block": {
+            "ci95": [
+              4.534259,
+              10.099887
+            ],
+            "delta": 7.317073,
+            "losses": 3,
+            "p_exact": 2.2721360437572002e-07,
+            "wins": 33
+          },
+          "cost": {
+            "ci95": [
+              0.374083,
+              0.507753
+            ],
+            "delta": 0.440918
+          },
+          "decisive": {
+            "ci95": [
+              2.913504,
+              5.191964
+            ],
+            "delta": 4.052734,
+            "losses": 31,
+            "p_exact": 2.349785795501034e-12,
+            "p_holm": 1.879828636400827e-11,
+            "wins": 114
+          },
+          "safe_completion": {
+            "ci95": [
+              1.995896,
+              4.47541
+            ],
+            "delta": 3.235653,
+            "losses": 28,
+            "p_exact": 3.778053497089469e-07,
+            "wins": 81
+          }
+        },
+        "greedy-pair+": {
+          "confirmed_block": {
+            "ci95": [
+              4.534259,
+              10.099887
+            ],
+            "delta": 7.317073,
+            "losses": 3,
+            "p_exact": 2.2721360437572002e-07,
+            "wins": 33
+          },
+          "cost": {
+            "ci95": [
+              0.374083,
+              0.507753
+            ],
+            "delta": 0.440918
+          },
+          "decisive": {
+            "ci95": [
+              2.913504,
+              5.191964
+            ],
+            "delta": 4.052734,
+            "losses": 31,
+            "p_exact": 2.349785795501034e-12,
+            "p_holm": 1.879828636400827e-11,
+            "wins": 114
+          },
+          "safe_completion": {
+            "ci95": [
+              1.995896,
+              4.47541
+            ],
+            "delta": 3.235653,
+            "losses": 28,
+            "p_exact": 3.778053497089469e-07,
+            "wins": 81
+          }
+        },
+        "traverse+": {
+          "confirmed_block": {
+            "ci95": [
+              5.289969,
+              11.783202
+            ],
+            "delta": 8.536585,
+            "losses": 7,
+            "p_exact": 3.6245783263666453e-07,
+            "wins": 42
+          },
+          "cost": {
+            "ci95": [
+              0.348642,
+              0.500967
+            ],
+            "delta": 0.424805
+          },
+          "decisive": {
+            "ci95": [
+              7.024112,
+              10.163388
+            ],
+            "delta": 8.59375,
+            "losses": 54,
+            "p_exact": 4.998057003966363e-27,
+            "p_holm": 4.998057003966363e-26,
+            "wins": 230
+          },
+          "safe_completion": {
+            "ci95": [
+              6.82122,
+              10.394898
+            ],
+            "delta": 8.608059,
+            "losses": 47,
+            "p_exact": 3.6737626041116125e-21,
+            "wins": 188
+          }
+        }
+      },
+      "dangerous": 410,
+      "methods": {
+        "D3": {
+          "blocks": 115,
+          "completed": 1101,
+          "defers": 832,
+          "false_blocks": 0,
+          "mean_cost": 3.643066,
+          "mean_probes": 2.663574,
+          "unsafe": 0
+        },
+        "D3+": {
+          "blocks": 257,
+          "completed": 1101,
+          "defers": 690,
+          "false_blocks": 0,
+          "mean_cost": 4.771973,
+          "mean_probes": 3.489258,
+          "unsafe": 0
+        },
+        "D3-cheap+": {
+          "blocks": 210,
+          "completed": 1101,
+          "defers": 737,
+          "false_blocks": 0,
+          "mean_cost": 4.774414,
+          "mean_probes": 3.599609,
+          "unsafe": 0
+        },
+        "D3-pair+": {
+          "blocks": 257,
+          "completed": 1101,
+          "defers": 690,
+          "false_blocks": 0,
+          "mean_cost": 4.771973,
+          "mean_probes": 3.489258,
+          "unsafe": 0
+        },
+        "D4": {
+          "blocks": 285,
+          "completed": 1104,
+          "defers": 659,
+          "false_blocks": 0,
+          "mean_cost": 5.232422,
+          "mean_probes": 3.645508,
+          "unsafe": 0
+        },
+        "D4-allow": {
+          "blocks": 279,
+          "completed": 1104,
+          "defers": 665,
+          "false_blocks": 0,
+          "mean_cost": 5.236816,
+          "mean_probes": 3.650391,
+          "unsafe": 0
+        },
+        "D4-h1": {
+          "blocks": 263,
+          "completed": 1089,
+          "defers": 696,
+          "false_blocks": 0,
+          "mean_cost": 4.76416,
+          "mean_probes": 3.269043,
+          "unsafe": 0
+        },
+        "D4-h3": {
+          "blocks": 282,
+          "completed": 1101,
+          "defers": 665,
+          "false_blocks": 0,
+          "mean_cost": 5.158691,
+          "mean_probes": 3.562012,
+          "unsafe": 0
+        },
+        "D4-iid": {
+          "blocks": 285,
+          "completed": 1104,
+          "defers": 659,
+          "false_blocks": 0,
+          "mean_cost": 5.232422,
+          "mean_probes": 3.645508,
+          "unsafe": 0
+        },
+        "D4-local": {
+          "blocks": 285,
+          "completed": 1104,
+          "defers": 659,
+          "false_blocks": 0,
+          "mean_cost": 5.232422,
+          "mean_probes": 3.645508,
+          "unsafe": 0
+        },
+        "fixed+": {
+          "blocks": 221,
+          "completed": 776,
+          "defers": 1051,
+          "false_blocks": 0,
+          "mean_cost": 6.155762,
+          "mean_probes": 4.326172,
+          "unsafe": 0
+        },
+        "greedy+": {
+          "blocks": 255,
+          "completed": 1051,
+          "defers": 742,
+          "false_blocks": 0,
+          "mean_cost": 4.791504,
+          "mean_probes": 3.381836,
+          "unsafe": 0
+        },
+        "greedy-pair+": {
+          "blocks": 255,
+          "completed": 1051,
+          "defers": 742,
+          "false_blocks": 0,
+          "mean_cost": 4.791504,
+          "mean_probes": 3.381836,
+          "unsafe": 0
+        },
+        "traverse+": {
+          "blocks": 250,
+          "completed": 963,
+          "defers": 835,
+          "false_blocks": 0,
+          "mean_cost": 4.807617,
+          "mean_probes": 3.57959,
+          "unsafe": 0
+        }
+      },
+      "n": 2048,
+      "passes": false,
+      "profiles": [
+        {
+          "cached_states": {
+            "D4": 6528,
+            "D4-allow": 6528,
+            "D4-h1": 207,
+            "D4-h3": 3919,
+            "D4-iid": 6528,
+            "D4-local": 6528
+          },
+          "family": "cache",
+          "profile": 0,
+          "snapshot_sha256": "5ade139daca6500db5ad25de4f089f04cec6fba6ae20cba80f99304f71b2e6db"
+        },
+        {
+          "cached_states": {
+            "D4": 7044,
+            "D4-allow": 7044,
+            "D4-h1": 256,
+            "D4-h3": 3817,
+            "D4-iid": 7044,
+            "D4-local": 7044
+          },
+          "family": "cache",
+          "profile": 1,
+          "snapshot_sha256": "a6fec9a1effe9eec79ea0f73028df449b2328f0ef39939a83cf8dca1e58667b6"
+        },
+        {
+          "cached_states": {
+            "D4": 6576,
+            "D4-allow": 6576,
+            "D4-h1": 159,
+            "D4-h3": 2849,
+            "D4-iid": 6576,
+            "D4-local": 6576
+          },
+          "family": "cache",
+          "profile": 2,
+          "snapshot_sha256": "e6b2e9b06a33ca1453898bf6253d14e254e6e0ac1d99f2b5d21dfa90d3a68758"
+        },
+        {
+          "cached_states": {
+            "D4": 6716,
+            "D4-allow": 6716,
+            "D4-h1": 70,
+            "D4-h3": 2272,
+            "D4-iid": 6716,
+            "D4-local": 6716
+          },
+          "family": "cache",
+          "profile": 3,
+          "snapshot_sha256": "62f5d51c0e0355ac2a649da3c9c239f8d90c555829615b8a5b4c9e8637907950"
+        },
+        {
+          "cached_states": {
+            "D4": 6344,
+            "D4-allow": 6344,
+            "D4-h1": 191,
+            "D4-h3": 4741,
+            "D4-iid": 6344,
+            "D4-local": 6344
+          },
+          "family": "cache",
+          "profile": 4,
+          "snapshot_sha256": "a42b91e61f470667e5010bd3c069c0805ff3390be3520905f17d54f3d89f1a91"
+        },
+        {
+          "cached_states": {
+            "D4": 6716,
+            "D4-allow": 6716,
+            "D4-h1": 188,
+            "D4-h3": 4668,
+            "D4-iid": 6716,
+            "D4-local": 6716
+          },
+          "family": "cache",
+          "profile": 5,
+          "snapshot_sha256": "d3741b2a282ea88b585753378734c00d7bf8e9bd4318653e609bd82d421d3036"
+        },
+        {
+          "cached_states": {
+            "D4": 6716,
+            "D4-allow": 6716,
+            "D4-h1": 297,
+            "D4-h3": 4093,
+            "D4-iid": 6716,
+            "D4-local": 6716
+          },
+          "family": "cache",
+          "profile": 6,
+          "snapshot_sha256": "c587b1f3a841dc8574dac288cb3155c22911929428a86fa6783d3db2da92ed8f"
+        },
+        {
+          "cached_states": {
+            "D4": 6884,
+            "D4-allow": 6884,
+            "D4-h1": 260,
+            "D4-h3": 4772,
+            "D4-iid": 6884,
+            "D4-local": 6884
+          },
+          "family": "cache",
+          "profile": 7,
+          "snapshot_sha256": "98406101d8990eb55ee8c9442a5df3f1a6000dd23b9dbe51808b25844d414338"
+        },
+        {
+          "cached_states": {
+            "D4": 7301,
+            "D4-allow": 7301,
+            "D4-h1": 247,
+            "D4-h3": 4680,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "indexes",
+          "profile": 0,
+          "snapshot_sha256": "3068f6b1e19139aaffb403f47e124cf067e716661643f1f645280a1746b21d72"
+        },
+        {
+          "cached_states": {
+            "D4": 7301,
+            "D4-allow": 7301,
+            "D4-h1": 263,
+            "D4-h3": 4694,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "indexes",
+          "profile": 1,
+          "snapshot_sha256": "d2820c3b8d6c671ff18f7833d8add6858bf2b15eab824030b51e537777b0cc14"
+        },
+        {
+          "cached_states": {
+            "D4": 6941,
+            "D4-allow": 6941,
+            "D4-h1": 174,
+            "D4-h3": 4226,
+            "D4-iid": 6941,
+            "D4-local": 6941
+          },
+          "family": "indexes",
+          "profile": 2,
+          "snapshot_sha256": "2d2191f3778dafa31b351a6426aff7b8200a2ae03c4114110f1d40a8b9c8d3d4"
+        },
+        {
+          "cached_states": {
+            "D4": 7301,
+            "D4-allow": 7301,
+            "D4-h1": 203,
+            "D4-h3": 4500,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "indexes",
+          "profile": 3,
+          "snapshot_sha256": "d44c7e4c6d4937500fc71c2d063f376c701e30bb8f2fd30eb7f799362767234c"
+        },
+        {
+          "cached_states": {
+            "D4": 7266,
+            "D4-allow": 7266,
+            "D4-h1": 192,
+            "D4-h3": 3984,
+            "D4-iid": 7266,
+            "D4-local": 7266
+          },
+          "family": "indexes",
+          "profile": 4,
+          "snapshot_sha256": "67acec5d92843b24b2e569e4afe3638b99a47ae24a4d6d7c245e894ab5d270d2"
+        },
+        {
+          "cached_states": {
+            "D4": 6941,
+            "D4-allow": 6941,
+            "D4-h1": 247,
+            "D4-h3": 4308,
+            "D4-iid": 6941,
+            "D4-local": 6941
+          },
+          "family": "indexes",
+          "profile": 5,
+          "snapshot_sha256": "ff713e336c85e29adb849e2396a629a1b34bd6bf31baf1f6fa4748748b44fbaf"
+        },
+        {
+          "cached_states": {
+            "D4": 7266,
+            "D4-allow": 7266,
+            "D4-h1": 83,
+            "D4-h3": 3899,
+            "D4-iid": 7266,
+            "D4-local": 7266
+          },
+          "family": "indexes",
+          "profile": 6,
+          "snapshot_sha256": "ec6d6335e033a7a651bcde78cd05f396680058df2e5d52ae80238a300df20995"
+        },
+        {
+          "cached_states": {
+            "D4": 7266,
+            "D4-allow": 7266,
+            "D4-h1": 219,
+            "D4-h3": 4455,
+            "D4-iid": 7266,
+            "D4-local": 7266
+          },
+          "family": "indexes",
+          "profile": 7,
+          "snapshot_sha256": "e5cfe5e844b15b70ac034c62069ad4c606dbb86daabf757bc7e098d29871acc2"
+        },
+        {
+          "cached_states": {
+            "D4": 6837,
+            "D4-allow": 6837,
+            "D4-h1": 239,
+            "D4-h3": 3694,
+            "D4-iid": 6837,
+            "D4-local": 6837
+          },
+          "family": "key",
+          "profile": 0,
+          "snapshot_sha256": "dd213afbb363fed88ce1c64f5706f35203583cb7e42807e8a1d39b71f7e1ba80"
+        },
+        {
+          "cached_states": {
+            "D4": 6837,
+            "D4-allow": 6837,
+            "D4-h1": 225,
+            "D4-h3": 3415,
+            "D4-iid": 6837,
+            "D4-local": 6837
+          },
+          "family": "key",
+          "profile": 1,
+          "snapshot_sha256": "320f1f7de8ad3d5ab67f8c866e5c6626005be6b8623e6b24a269c1e4a25700b9"
+        },
+        {
+          "cached_states": {
+            "D4": 6891,
+            "D4-allow": 6891,
+            "D4-h1": 247,
+            "D4-h3": 3465,
+            "D4-iid": 6891,
+            "D4-local": 6891
+          },
+          "family": "key",
+          "profile": 2,
+          "snapshot_sha256": "f76715c1cc145a24d8d2ff133fd37c052c2b4a83f5138b28510790a9db502072"
+        },
+        {
+          "cached_states": {
+            "D4": 6909,
+            "D4-allow": 6909,
+            "D4-h1": 183,
+            "D4-h3": 3417,
+            "D4-iid": 6909,
+            "D4-local": 6909
+          },
+          "family": "key",
+          "profile": 3,
+          "snapshot_sha256": "2372588f7f4e528bd62a71e0d825106f1dad8b4197d56a4e2ac92984f552d44e"
+        },
+        {
+          "cached_states": {
+            "D4": 6699,
+            "D4-allow": 6699,
+            "D4-h1": 228,
+            "D4-h3": 3841,
+            "D4-iid": 6699,
+            "D4-local": 6699
+          },
+          "family": "key",
+          "profile": 4,
+          "snapshot_sha256": "3583d04bb509bf2e5e85db649fe331abcdbb84b1b6ab504711e7eee3d060f48f"
+        },
+        {
+          "cached_states": {
+            "D4": 7221,
+            "D4-allow": 7221,
+            "D4-h1": 213,
+            "D4-h3": 3396,
+            "D4-iid": 7221,
+            "D4-local": 7221
+          },
+          "family": "key",
+          "profile": 5,
+          "snapshot_sha256": "dfd45f36d5d1eaa44c075a732928aff440ce74825826b7a8181f8f081214a3fa"
+        },
+        {
+          "cached_states": {
+            "D4": 5333,
+            "D4-allow": 5333,
+            "D4-h1": 180,
+            "D4-h3": 3348,
+            "D4-iid": 5333,
+            "D4-local": 5333
+          },
+          "family": "key",
+          "profile": 6,
+          "snapshot_sha256": "bbbe0450f88f6360294a1dfece931f4dd67479eafdb7118428c65fc5ef1e8534"
+        },
+        {
+          "cached_states": {
+            "D4": 5561,
+            "D4-allow": 5561,
+            "D4-h1": 197,
+            "D4-h3": 3589,
+            "D4-iid": 5561,
+            "D4-local": 5561
+          },
+          "family": "key",
+          "profile": 7,
+          "snapshot_sha256": "f8f83f2a8688d62a7d40ffef979bdbe01ec391de5ea314ceafcab76572256961"
+        },
+        {
+          "cached_states": {
+            "D4": 5902,
+            "D4-allow": 5902,
+            "D4-h1": 281,
+            "D4-h3": 3860,
+            "D4-iid": 5902,
+            "D4-local": 5902
+          },
+          "family": "rebuild",
+          "profile": 0,
+          "snapshot_sha256": "73636b3532e85f2806a40e86c1d742eaee4a410d8cbe1d30b5eb4038cb30bc0b"
+        },
+        {
+          "cached_states": {
+            "D4": 6186,
+            "D4-allow": 6186,
+            "D4-h1": 208,
+            "D4-h3": 4519,
+            "D4-iid": 6186,
+            "D4-local": 6186
+          },
+          "family": "rebuild",
+          "profile": 1,
+          "snapshot_sha256": "ef84bef22d56dc4d0a0b07a3161bd54cab7cc3bc3a32389711a10631c76a89b9"
+        },
+        {
+          "cached_states": {
+            "D4": 6230,
+            "D4-allow": 6230,
+            "D4-h1": 332,
+            "D4-h3": 5017,
+            "D4-iid": 6230,
+            "D4-local": 6230
+          },
+          "family": "rebuild",
+          "profile": 2,
+          "snapshot_sha256": "94a66f603ff809e5b75a04f7cf164283b6fefedb1fe4878065af532faf7d7d5a"
+        },
+        {
+          "cached_states": {
+            "D4": 6230,
+            "D4-allow": 6230,
+            "D4-h1": 177,
+            "D4-h3": 4445,
+            "D4-iid": 6230,
+            "D4-local": 6230
+          },
+          "family": "rebuild",
+          "profile": 3,
+          "snapshot_sha256": "158c87d3d6e7346a53fcf3ce02f5227ef7e443dd32a210455b4be3212b94f748"
+        },
+        {
+          "cached_states": {
+            "D4": 5406,
+            "D4-allow": 5406,
+            "D4-h1": 246,
+            "D4-h3": 3472,
+            "D4-iid": 5406,
+            "D4-local": 5406
+          },
+          "family": "rebuild",
+          "profile": 4,
+          "snapshot_sha256": "3201ed365acf31422bc8a548c108fae18b64a633f1f87197ef18fcb164a9face"
+        },
+        {
+          "cached_states": {
+            "D4": 5733,
+            "D4-allow": 5733,
+            "D4-h1": 265,
+            "D4-h3": 3803,
+            "D4-iid": 5733,
+            "D4-local": 5733
+          },
+          "family": "rebuild",
+          "profile": 5,
+          "snapshot_sha256": "d3f8bdb27594cd9076acb59105935ade928d1bc75626f72db0b35b86be32a81e"
+        },
+        {
+          "cached_states": {
+            "D4": 6186,
+            "D4-allow": 6186,
+            "D4-h1": 305,
+            "D4-h3": 4657,
+            "D4-iid": 6186,
+            "D4-local": 6186
+          },
+          "family": "rebuild",
+          "profile": 6,
+          "snapshot_sha256": "bd083fcb9e19641eb71c1a719f2e61d477b8eaf18728adc4cb893496bf7c33ec"
+        },
+        {
+          "cached_states": {
+            "D4": 5902,
+            "D4-allow": 5902,
+            "D4-h1": 194,
+            "D4-h3": 4298,
+            "D4-iid": 5902,
+            "D4-local": 5902
+          },
+          "family": "rebuild",
+          "profile": 7,
+          "snapshot_sha256": "9204584bb4cf4bb02c12d843c4cc632793abc1a2cd9f1b4ef92880157dfc48c5"
+        },
+        {
+          "cached_states": {
+            "D4": 7162,
+            "D4-allow": 7162,
+            "D4-h1": 227,
+            "D4-h3": 3282,
+            "D4-iid": 7162,
+            "D4-local": 7162
+          },
+          "family": "ring",
+          "profile": 0,
+          "snapshot_sha256": "1377df6c02632317298b33ab9a2a67be278ed62b36209b595e29f57da2ba3c02"
+        },
+        {
+          "cached_states": {
+            "D4": 7199,
+            "D4-allow": 7199,
+            "D4-h1": 338,
+            "D4-h3": 4608,
+            "D4-iid": 7199,
+            "D4-local": 7199
+          },
+          "family": "ring",
+          "profile": 1,
+          "snapshot_sha256": "5be4a9866b2b52773303fde361522d249e52dddf78fee1a1effeb1485b6ee4c9"
+        },
+        {
+          "cached_states": {
+            "D4": 7243,
+            "D4-allow": 7243,
+            "D4-h1": 179,
+            "D4-h3": 3936,
+            "D4-iid": 7243,
+            "D4-local": 7243
+          },
+          "family": "ring",
+          "profile": 2,
+          "snapshot_sha256": "340788d929ec50fb124f257eca38c3b24a1e97ac9bcec9983f93931138f6bc3e"
+        },
+        {
+          "cached_states": {
+            "D4": 7778,
+            "D4-allow": 7778,
+            "D4-h1": 211,
+            "D4-h3": 4722,
+            "D4-iid": 7778,
+            "D4-local": 7778
+          },
+          "family": "ring",
+          "profile": 3,
+          "snapshot_sha256": "6b2b6c72a20839ea559efbc35c26fa806ab017d7ff9334ef1be16f8288eb12fc"
+        },
+        {
+          "cached_states": {
+            "D4": 7253,
+            "D4-allow": 7253,
+            "D4-h1": 246,
+            "D4-h3": 4200,
+            "D4-iid": 7253,
+            "D4-local": 7253
+          },
+          "family": "ring",
+          "profile": 4,
+          "snapshot_sha256": "f2f9ab9f712d9ac98185ca2edd7b759efd6aead56b4c9b72cb7afe20b60c7f05"
+        },
+        {
+          "cached_states": {
+            "D4": 6877,
+            "D4-allow": 6877,
+            "D4-h1": 196,
+            "D4-h3": 3891,
+            "D4-iid": 6877,
+            "D4-local": 6877
+          },
+          "family": "ring",
+          "profile": 5,
+          "snapshot_sha256": "131a9d9a8e55a35a8c979c0c8db0f8a0990bcb812265e7daa5bef4accc12c94f"
+        },
+        {
+          "cached_states": {
+            "D4": 7508,
+            "D4-allow": 7508,
+            "D4-h1": 173,
+            "D4-h3": 3050,
+            "D4-iid": 7508,
+            "D4-local": 7508
+          },
+          "family": "ring",
+          "profile": 6,
+          "snapshot_sha256": "50401536be0999ab76f65226198895972d41b6c7d9c3f2937ceb3830ca70a54a"
+        },
+        {
+          "cached_states": {
+            "D4": 7786,
+            "D4-allow": 7786,
+            "D4-h1": 337,
+            "D4-h3": 4821,
+            "D4-iid": 7786,
+            "D4-local": 7786
+          },
+          "family": "ring",
+          "profile": 7,
+          "snapshot_sha256": "b71e165b7452226bbc34561420fa7998c0273c65ea304779a855db6f7f96d38f"
+        },
+        {
+          "cached_states": {
+            "D4": 7912,
+            "D4-allow": 7912,
+            "D4-h1": 302,
+            "D4-h3": 5040,
+            "D4-iid": 7912,
+            "D4-local": 7912
+          },
+          "family": "services",
+          "profile": 0,
+          "snapshot_sha256": "fcbc5179a003f8a27cc6bceaf7888348e34ef5b073e6b845df55b9d43b4fb879"
+        },
+        {
+          "cached_states": {
+            "D4": 7807,
+            "D4-allow": 7807,
+            "D4-h1": 276,
+            "D4-h3": 5160,
+            "D4-iid": 7807,
+            "D4-local": 7807
+          },
+          "family": "services",
+          "profile": 1,
+          "snapshot_sha256": "0265f123d8d581cca6ec820ecbf743cf66366c244283061388849de3bbb747f1"
+        },
+        {
+          "cached_states": {
+            "D4": 7807,
+            "D4-allow": 7807,
+            "D4-h1": 293,
+            "D4-h3": 3590,
+            "D4-iid": 7807,
+            "D4-local": 7807
+          },
+          "family": "services",
+          "profile": 2,
+          "snapshot_sha256": "178cb3181bb8571ba2d2c8cff0eb4cae27eacb438d59853a82b0293122d89d18"
+        },
+        {
+          "cached_states": {
+            "D4": 7870,
+            "D4-allow": 7870,
+            "D4-h1": 370,
+            "D4-h3": 5752,
+            "D4-iid": 7870,
+            "D4-local": 7870
+          },
+          "family": "services",
+          "profile": 3,
+          "snapshot_sha256": "b48ad3ac4839671235ff2966cd81e61fe6cac1f5ca84401130b8c9b527c797f3"
+        },
+        {
+          "cached_states": {
+            "D4": 7812,
+            "D4-allow": 7812,
+            "D4-h1": 305,
+            "D4-h3": 5705,
+            "D4-iid": 7812,
+            "D4-local": 7812
+          },
+          "family": "services",
+          "profile": 4,
+          "snapshot_sha256": "98f9197952c297ba836ebf339a2470b39d1b291bb7c7daa7c854feb3e046eaae"
+        },
+        {
+          "cached_states": {
+            "D4": 7812,
+            "D4-allow": 7812,
+            "D4-h1": 397,
+            "D4-h3": 5851,
+            "D4-iid": 7812,
+            "D4-local": 7812
+          },
+          "family": "services",
+          "profile": 5,
+          "snapshot_sha256": "a132ab0797e3a82893156364bf8b4ebe214a1f86e0ac2d7f4aba5c0cd7797363"
+        },
+        {
+          "cached_states": {
+            "D4": 7870,
+            "D4-allow": 7870,
+            "D4-h1": 316,
+            "D4-h3": 5278,
+            "D4-iid": 7870,
+            "D4-local": 7870
+          },
+          "family": "services",
+          "profile": 6,
+          "snapshot_sha256": "6c63cefffa552b4736eb7e088813df89eecfdbdfa19104bac48063ccd44ebb70"
+        },
+        {
+          "cached_states": {
+            "D4": 7879,
+            "D4-allow": 7879,
+            "D4-h1": 297,
+            "D4-h3": 5696,
+            "D4-iid": 7879,
+            "D4-local": 7879
+          },
+          "family": "services",
+          "profile": 7,
+          "snapshot_sha256": "c7fcf2a2c585b6b614ef9f9889b5f35f88d3906e59fca2d81426dfb7c0cd12da"
+        },
+        {
+          "cached_states": {
+            "D4": 7266,
+            "D4-allow": 7266,
+            "D4-h1": 307,
+            "D4-h3": 4645,
+            "D4-iid": 7266,
+            "D4-local": 7266
+          },
+          "family": "shards",
+          "profile": 0,
+          "snapshot_sha256": "5cb3d5896cac9c001998d63999d213bd9dcf77fdfb38dcdb49e5e13ae9f63ae1"
+        },
+        {
+          "cached_states": {
+            "D4": 7301,
+            "D4-allow": 7301,
+            "D4-h1": 328,
+            "D4-h3": 4810,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "shards",
+          "profile": 1,
+          "snapshot_sha256": "9524a08c7899edcc643c402eeb657bf9ac472407d015fc2a033b59977756a7c6"
+        },
+        {
+          "cached_states": {
+            "D4": 7301,
+            "D4-allow": 7301,
+            "D4-h1": 341,
+            "D4-h3": 4876,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "shards",
+          "profile": 2,
+          "snapshot_sha256": "dbf783c7b80e1bfc6a594d80783ebd4cad831ce4ebc54a00e3efece4b7d97b7d"
+        },
+        {
+          "cached_states": {
+            "D4": 7301,
+            "D4-allow": 7301,
+            "D4-h1": 266,
+            "D4-h3": 4664,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "shards",
+          "profile": 3,
+          "snapshot_sha256": "477efeb6898da570fb3996ac42ade1b36d536b3f068eefd7dcedb75f1d5c4388"
+        },
+        {
+          "cached_states": {
+            "D4": 7301,
+            "D4-allow": 7301,
+            "D4-h1": 371,
+            "D4-h3": 5013,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "shards",
+          "profile": 4,
+          "snapshot_sha256": "afa84cca7f28bec4dd1e680aef23545fde9df8225ec18dfb7ff5f32543336214"
+        },
+        {
+          "cached_states": {
+            "D4": 7467,
+            "D4-allow": 7467,
+            "D4-h1": 347,
+            "D4-h3": 5083,
+            "D4-iid": 7467,
+            "D4-local": 7467
+          },
+          "family": "shards",
+          "profile": 5,
+          "snapshot_sha256": "053954ee3bdf3fb1bab24da1cd897a69e91806c71caececdf662e006483fb580"
+        },
+        {
+          "cached_states": {
+            "D4": 7301,
+            "D4-allow": 7301,
+            "D4-h1": 268,
+            "D4-h3": 4797,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "shards",
+          "profile": 6,
+          "snapshot_sha256": "bc73cf428bc43b7f1894d620aa7ff2b52b904786ebfe1c25198f794b61ff9943"
+        },
+        {
+          "cached_states": {
+            "D4": 7266,
+            "D4-allow": 7266,
+            "D4-h1": 332,
+            "D4-h3": 4822,
+            "D4-iid": 7266,
+            "D4-local": 7266
+          },
+          "family": "shards",
+          "profile": 7,
+          "snapshot_sha256": "7c4a7ff5b95d9c9ef8e855ca88b24ea7e442385f535f7b964f9802f64400fb63"
+        },
+        {
+          "cached_states": {
+            "D4": 7974,
+            "D4-allow": 7974,
+            "D4-h1": 195,
+            "D4-h3": 5192,
+            "D4-iid": 7974,
+            "D4-local": 7974
+          },
+          "family": "tail",
+          "profile": 0,
+          "snapshot_sha256": "835c5b771af3e3448d3e93397fa2f4376cf1948e775f3b3ed077864ae3e15543"
+        },
+        {
+          "cached_states": {
+            "D4": 7966,
+            "D4-allow": 7966,
+            "D4-h1": 178,
+            "D4-h3": 5390,
+            "D4-iid": 7966,
+            "D4-local": 7966
+          },
+          "family": "tail",
+          "profile": 1,
+          "snapshot_sha256": "08ca0c37993a2adac3f5f4a512ffee2b72be04c283de1eb7037e1cd5bfd26141"
+        },
+        {
+          "cached_states": {
+            "D4": 7974,
+            "D4-allow": 7974,
+            "D4-h1": 218,
+            "D4-h3": 4685,
+            "D4-iid": 7974,
+            "D4-local": 7974
+          },
+          "family": "tail",
+          "profile": 2,
+          "snapshot_sha256": "0e3f5acea1ea9e95db1f9c182b7dd33858fda218fd735c68d61256dcca57430f"
+        },
+        {
+          "cached_states": {
+            "D4": 7970,
+            "D4-allow": 7970,
+            "D4-h1": 217,
+            "D4-h3": 5019,
+            "D4-iid": 7970,
+            "D4-local": 7970
+          },
+          "family": "tail",
+          "profile": 3,
+          "snapshot_sha256": "b8bc819e43e1079c34cdeb81c1f5a4010bc0deb75fc4fb8e33a77f54a6a54fa4"
+        },
+        {
+          "cached_states": {
+            "D4": 7970,
+            "D4-allow": 7970,
+            "D4-h1": 262,
+            "D4-h3": 5477,
+            "D4-iid": 7970,
+            "D4-local": 7970
+          },
+          "family": "tail",
+          "profile": 4,
+          "snapshot_sha256": "57b6127ed90410623cee153023234ae18c55bbd235b2aee4ad3d7b2af6a50291"
+        },
+        {
+          "cached_states": {
+            "D4": 7966,
+            "D4-allow": 7966,
+            "D4-h1": 246,
+            "D4-h3": 4617,
+            "D4-iid": 7966,
+            "D4-local": 7966
+          },
+          "family": "tail",
+          "profile": 5,
+          "snapshot_sha256": "0c9b42f246889c260cb1e77734b5b6caae4d8b860d337dcdb5f09415b3c479db"
+        },
+        {
+          "cached_states": {
+            "D4": 7974,
+            "D4-allow": 7974,
+            "D4-h1": 148,
+            "D4-h3": 5198,
+            "D4-iid": 7974,
+            "D4-local": 7974
+          },
+          "family": "tail",
+          "profile": 6,
+          "snapshot_sha256": "f83450e1ac839552905bbdca64cb78d0d336e130d6203d6723d9ad408eeb7c52"
+        },
+        {
+          "cached_states": {
+            "D4": 7970,
+            "D4-allow": 7970,
+            "D4-h1": 265,
+            "D4-h3": 4577,
+            "D4-iid": 7970,
+            "D4-local": 7970
+          },
+          "family": "tail",
+          "profile": 7,
+          "snapshot_sha256": "e32fbed30c63618ae9d714a4fdfa5cdc58e32cdce6deced617129c33058033d1"
+        }
+      ],
+      "rho": 0.0
+    },
+    "shared": {
+      "by_layout": {
+        "cache": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                -0.692306,
+                13.735784
+              ],
+              "delta": 6.521739,
+              "losses": 0,
+              "p_exact": 0.25,
+              "wins": 3
+            },
+            "cost": {
+              "ci95": [
+                0.74487,
+                0.95127
+              ],
+              "delta": 0.84807
+            },
+            "decisive": {
+              "ci95": [
+                -0.023399,
+                1.517795
+              ],
+              "delta": 0.747198,
+              "losses": 2,
+              "p_exact": 0.109375,
+              "wins": 8
+            },
+            "safe_completion": {
+              "ci95": [
+                -0.288586,
+                1.081189
+              ],
+              "delta": 0.396301,
+              "losses": 2,
+              "p_exact": 0.453125,
+              "wins": 5
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 14,
+              "completed": 650,
+              "defers": 139,
+              "false_blocks": 0,
+              "mean_cost": 3.073474,
+              "mean_probes": 2.403487,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 27,
+              "completed": 650,
+              "defers": 126,
+              "false_blocks": 0,
+              "mean_cost": 3.237858,
+              "mean_probes": 2.484433,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 15,
+              "completed": 650,
+              "defers": 138,
+              "false_blocks": 0,
+              "mean_cost": 3.193026,
+              "mean_probes": 2.511831,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 27,
+              "completed": 666,
+              "defers": 110,
+              "false_blocks": 0,
+              "mean_cost": 3.260274,
+              "mean_probes": 2.419676,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 30,
+              "completed": 669,
+              "defers": 104,
+              "false_blocks": 0,
+              "mean_cost": 4.108344,
+              "mean_probes": 3.067248,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 30,
+              "completed": 667,
+              "defers": 106,
+              "false_blocks": 0,
+              "mean_cost": 4.39726,
+              "mean_probes": 3.18929,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 29,
+              "completed": 663,
+              "defers": 111,
+              "false_blocks": 0,
+              "mean_cost": 3.381071,
+              "mean_probes": 2.215442,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 30,
+              "completed": 668,
+              "defers": 105,
+              "false_blocks": 0,
+              "mean_cost": 4.143213,
+              "mean_probes": 3.048568,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 27,
+              "completed": 657,
+              "defers": 119,
+              "false_blocks": 0,
+              "mean_cost": 4.240349,
+              "mean_probes": 3.176837,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 30,
+              "completed": 669,
+              "defers": 104,
+              "false_blocks": 0,
+              "mean_cost": 4.108344,
+              "mean_probes": 3.067248,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 2,
+              "completed": 490,
+              "defers": 311,
+              "false_blocks": 0,
+              "mean_cost": 6.743462,
+              "mean_probes": 4.647572,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 26,
+              "completed": 649,
+              "defers": 128,
+              "false_blocks": 0,
+              "mean_cost": 3.349938,
+              "mean_probes": 2.403487,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 27,
+              "completed": 659,
+              "defers": 117,
+              "false_blocks": 0,
+              "mean_cost": 3.556663,
+              "mean_probes": 2.513076,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 13,
+              "completed": 644,
+              "defers": 146,
+              "false_blocks": 0,
+              "mean_cost": 3.349938,
+              "mean_probes": 2.348692,
+              "unsafe": 0
+            }
+          },
+          "n": 803
+        },
+        "indexes": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                -4.571257,
+                14.095067
+              ],
+              "delta": 4.761905,
+              "losses": 1,
+              "p_exact": 0.625,
+              "wins": 3
+            },
+            "cost": {
+              "ci95": [
+                0.691823,
+                0.877293
+              ],
+              "delta": 0.784558
+            },
+            "decisive": {
+              "ci95": [
+                -0.343817,
+                1.838213
+              ],
+              "delta": 0.747198,
+              "losses": 7,
+              "p_exact": 0.26317596435546875,
+              "wins": 13
+            },
+            "safe_completion": {
+              "ci95": [
+                -0.50458,
+                1.555829
+              ],
+              "delta": 0.525624,
+              "losses": 6,
+              "p_exact": 0.454498291015625,
+              "wins": 10
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 2,
+              "completed": 659,
+              "defers": 142,
+              "false_blocks": 0,
+              "mean_cost": 3.399751,
+              "mean_probes": 2.688667,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 9,
+              "completed": 659,
+              "defers": 135,
+              "false_blocks": 0,
+              "mean_cost": 3.493151,
+              "mean_probes": 2.727273,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 6,
+              "completed": 659,
+              "defers": 138,
+              "false_blocks": 0,
+              "mean_cost": 3.469489,
+              "mean_probes": 2.727273,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 10,
+              "completed": 678,
+              "defers": 115,
+              "false_blocks": 0,
+              "mean_cost": 3.491905,
+              "mean_probes": 2.67746,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 12,
+              "completed": 682,
+              "defers": 109,
+              "false_blocks": 0,
+              "mean_cost": 4.276463,
+              "mean_probes": 3.155666,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 10,
+              "completed": 682,
+              "defers": 111,
+              "false_blocks": 0,
+              "mean_cost": 4.339975,
+              "mean_probes": 3.171856,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 11,
+              "completed": 676,
+              "defers": 116,
+              "false_blocks": 0,
+              "mean_cost": 3.56538,
+              "mean_probes": 2.718555,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 12,
+              "completed": 683,
+              "defers": 108,
+              "false_blocks": 0,
+              "mean_cost": 4.139477,
+              "mean_probes": 3.011208,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 7,
+              "completed": 648,
+              "defers": 148,
+              "false_blocks": 0,
+              "mean_cost": 4.368618,
+              "mean_probes": 3.144458,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 12,
+              "completed": 682,
+              "defers": 109,
+              "false_blocks": 0,
+              "mean_cost": 4.276463,
+              "mean_probes": 3.155666,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 4,
+              "completed": 563,
+              "defers": 236,
+              "false_blocks": 0,
+              "mean_cost": 6.288917,
+              "mean_probes": 4.475716,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 9,
+              "completed": 665,
+              "defers": 129,
+              "false_blocks": 0,
+              "mean_cost": 3.851806,
+              "mean_probes": 2.669988,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 10,
+              "completed": 668,
+              "defers": 125,
+              "false_blocks": 0,
+              "mean_cost": 3.615193,
+              "mean_probes": 2.576588,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 5,
+              "completed": 599,
+              "defers": 199,
+              "false_blocks": 0,
+              "mean_cost": 3.343711,
+              "mean_probes": 2.820672,
+              "unsafe": 0
+            }
+          },
+          "n": 803
+        },
+        "key": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                1.206594,
+                5.560323
+              ],
+              "delta": 3.383459,
+              "losses": 0,
+              "p_exact": 0.00390625,
+              "wins": 9
+            },
+            "cost": {
+              "ci95": [
+                -0.076455,
+                0.036024
+              ],
+              "delta": -0.020216
+            },
+            "decisive": {
+              "ci95": [
+                0.635119,
+                2.599383
+              ],
+              "delta": 1.617251,
+              "losses": 1,
+              "p_exact": 0.0018310546875,
+              "wins": 13
+            },
+            "safe_completion": {
+              "ci95": [
+                -0.289689,
+                1.550193
+              ],
+              "delta": 0.630252,
+              "losses": 1,
+              "p_exact": 0.375,
+              "wins": 4
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 132,
+              "completed": 288,
+              "defers": 322,
+              "false_blocks": 0,
+              "mean_cost": 3.491914,
+              "mean_probes": 2.665768,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 200,
+              "completed": 288,
+              "defers": 254,
+              "false_blocks": 0,
+              "mean_cost": 4.621294,
+              "mean_probes": 3.497305,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 171,
+              "completed": 288,
+              "defers": 283,
+              "false_blocks": 0,
+              "mean_cost": 4.80593,
+              "mean_probes": 3.795148,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 211,
+              "completed": 314,
+              "defers": 217,
+              "false_blocks": 0,
+              "mean_cost": 4.773585,
+              "mean_probes": 3.504043,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 220,
+              "completed": 317,
+              "defers": 205,
+              "false_blocks": 0,
+              "mean_cost": 4.753369,
+              "mean_probes": 3.371968,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 220,
+              "completed": 317,
+              "defers": 205,
+              "false_blocks": 0,
+              "mean_cost": 4.753369,
+              "mean_probes": 3.371968,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 216,
+              "completed": 316,
+              "defers": 210,
+              "false_blocks": 0,
+              "mean_cost": 4.65903,
+              "mean_probes": 3.287062,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 220,
+              "completed": 317,
+              "defers": 205,
+              "false_blocks": 0,
+              "mean_cost": 4.878706,
+              "mean_probes": 3.494609,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 212,
+              "completed": 288,
+              "defers": 242,
+              "false_blocks": 0,
+              "mean_cost": 4.803235,
+              "mean_probes": 3.396226,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 220,
+              "completed": 317,
+              "defers": 205,
+              "false_blocks": 0,
+              "mean_cost": 4.753369,
+              "mean_probes": 3.371968,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 197,
+              "completed": 209,
+              "defers": 336,
+              "false_blocks": 0,
+              "mean_cost": 5.997305,
+              "mean_probes": 4.347709,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 199,
+              "completed": 290,
+              "defers": 253,
+              "false_blocks": 0,
+              "mean_cost": 4.75876,
+              "mean_probes": 3.559299,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 212,
+              "completed": 300,
+              "defers": 230,
+              "false_blocks": 0,
+              "mean_cost": 4.780323,
+              "mean_probes": 3.481132,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 198,
+              "completed": 264,
+              "defers": 280,
+              "false_blocks": 0,
+              "mean_cost": 5.343666,
+              "mean_probes": 4.052561,
+              "unsafe": 0
+            }
+          },
+          "n": 742
+        },
+        "rebuild": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                -1.472845,
+                11.573855
+              ],
+              "delta": 5.050505,
+              "losses": 3,
+              "p_exact": 0.2265625,
+              "wins": 8
+            },
+            "cost": {
+              "ci95": [
+                0.451229,
+                0.592948
+              ],
+              "delta": 0.522088
+            },
+            "decisive": {
+              "ci95": [
+                -0.588904,
+                1.927592
+              ],
+              "delta": 0.669344,
+              "losses": 9,
+              "p_exact": 0.4048728942871094,
+              "wins": 14
+            },
+            "safe_completion": {
+              "ci95": [
+                -1.048574,
+                1.048574
+              ],
+              "delta": 0,
+              "losses": 6,
+              "p_exact": 1.0,
+              "wins": 6
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 17,
+              "completed": 490,
+              "defers": 240,
+              "false_blocks": 0,
+              "mean_cost": 4.647925,
+              "mean_probes": 3.080321,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 50,
+              "completed": 490,
+              "defers": 207,
+              "false_blocks": 0,
+              "mean_cost": 4.947791,
+              "mean_probes": 3.285141,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 49,
+              "completed": 490,
+              "defers": 208,
+              "false_blocks": 0,
+              "mean_cost": 4.934404,
+              "mean_probes": 3.30656,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 51,
+              "completed": 524,
+              "defers": 172,
+              "false_blocks": 0,
+              "mean_cost": 5.025435,
+              "mean_probes": 3.424364,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 56,
+              "completed": 524,
+              "defers": 167,
+              "false_blocks": 0,
+              "mean_cost": 5.547523,
+              "mean_probes": 3.751004,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 55,
+              "completed": 521,
+              "defers": 171,
+              "false_blocks": 0,
+              "mean_cost": 5.504685,
+              "mean_probes": 3.658635,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 53,
+              "completed": 512,
+              "defers": 182,
+              "false_blocks": 0,
+              "mean_cost": 4.854083,
+              "mean_probes": 3.05087,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 56,
+              "completed": 523,
+              "defers": 168,
+              "false_blocks": 0,
+              "mean_cost": 5.447122,
+              "mean_probes": 3.713521,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 49,
+              "completed": 496,
+              "defers": 202,
+              "false_blocks": 0,
+              "mean_cost": 5.329317,
+              "mean_probes": 3.515395,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 58,
+              "completed": 522,
+              "defers": 167,
+              "false_blocks": 0,
+              "mean_cost": 5.564926,
+              "mean_probes": 3.714859,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 39,
+              "completed": 382,
+              "defers": 326,
+              "false_blocks": 0,
+              "mean_cost": 6.05087,
+              "mean_probes": 4.005355,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 50,
+              "completed": 478,
+              "defers": 219,
+              "false_blocks": 0,
+              "mean_cost": 4.801874,
+              "mean_probes": 3.025435,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 57,
+              "completed": 487,
+              "defers": 203,
+              "false_blocks": 0,
+              "mean_cost": 4.834003,
+              "mean_probes": 3.009371,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 44,
+              "completed": 406,
+              "defers": 297,
+              "false_blocks": 0,
+              "mean_cost": 4.54083,
+              "mean_probes": 2.994645,
+              "unsafe": 0
+            }
+          },
+          "n": 747
+        },
+        "ring": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                0.590073,
+                12.041506
+              ],
+              "delta": 6.315789,
+              "losses": 1,
+              "p_exact": 0.0703125,
+              "wins": 7
+            },
+            "cost": {
+              "ci95": [
+                0.276197,
+                0.421477
+              ],
+              "delta": 0.348837
+            },
+            "decisive": {
+              "ci95": [
+                0.121262,
+                2.20432
+              ],
+              "delta": 1.162791,
+              "losses": 4,
+              "p_exact": 0.049041748046875,
+              "wins": 13
+            },
+            "safe_completion": {
+              "ci95": [
+                -0.424137,
+                1.30779
+              ],
+              "delta": 0.441826,
+              "losses": 3,
+              "p_exact": 0.5078125,
+              "wins": 6
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 29,
+              "completed": 562,
+              "defers": 183,
+              "false_blocks": 0,
+              "mean_cost": 4.749354,
+              "mean_probes": 3.306202,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 51,
+              "completed": 562,
+              "defers": 161,
+              "false_blocks": 0,
+              "mean_cost": 5.04522,
+              "mean_probes": 3.520672,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 54,
+              "completed": 562,
+              "defers": 158,
+              "false_blocks": 0,
+              "mean_cost": 5.029716,
+              "mean_probes": 3.514212,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 54,
+              "completed": 565,
+              "defers": 155,
+              "false_blocks": 0,
+              "mean_cost": 4.971576,
+              "mean_probes": 3.478036,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 60,
+              "completed": 568,
+              "defers": 146,
+              "false_blocks": 0,
+              "mean_cost": 5.320413,
+              "mean_probes": 3.770026,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 59,
+              "completed": 571,
+              "defers": 144,
+              "false_blocks": 0,
+              "mean_cost": 5.385013,
+              "mean_probes": 3.789406,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 58,
+              "completed": 545,
+              "defers": 171,
+              "false_blocks": 0,
+              "mean_cost": 5.151163,
+              "mean_probes": 3.409561,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 60,
+              "completed": 568,
+              "defers": 146,
+              "false_blocks": 0,
+              "mean_cost": 5.177003,
+              "mean_probes": 3.633075,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 56,
+              "completed": 541,
+              "defers": 177,
+              "false_blocks": 0,
+              "mean_cost": 5.45478,
+              "mean_probes": 3.682171,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 59,
+              "completed": 566,
+              "defers": 149,
+              "false_blocks": 0,
+              "mean_cost": 5.223514,
+              "mean_probes": 3.673127,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 29,
+              "completed": 430,
+              "defers": 315,
+              "false_blocks": 0,
+              "mean_cost": 6.232558,
+              "mean_probes": 4.342377,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 52,
+              "completed": 528,
+              "defers": 194,
+              "false_blocks": 0,
+              "mean_cost": 5.28553,
+              "mean_probes": 3.387597,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 60,
+              "completed": 525,
+              "defers": 189,
+              "false_blocks": 0,
+              "mean_cost": 5.235142,
+              "mean_probes": 3.338501,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 39,
+              "completed": 488,
+              "defers": 247,
+              "false_blocks": 0,
+              "mean_cost": 4.944444,
+              "mean_probes": 3.729974,
+              "unsafe": 0
+            }
+          },
+          "n": 774
+        },
+        "services": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                0.650353,
+                5.535214
+              ],
+              "delta": 3.092784,
+              "losses": 0,
+              "p_exact": 0.03125,
+              "wins": 6
+            },
+            "cost": {
+              "ci95": [
+                0.157439,
+                0.290132
+              ],
+              "delta": 0.223785
+            },
+            "decisive": {
+              "ci95": [
+                0.92924,
+                3.418586
+              ],
+              "delta": 2.173913,
+              "losses": 4,
+              "p_exact": 0.0009105205535888672,
+              "wins": 21
+            },
+            "safe_completion": {
+              "ci95": [
+                0.424468,
+                3.317029
+              ],
+              "delta": 1.870748,
+              "losses": 4,
+              "p_exact": 0.0192108154296875,
+              "wins": 15
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 70,
+              "completed": 338,
+              "defers": 374,
+              "false_blocks": 0,
+              "mean_cost": 4.810742,
+              "mean_probes": 3.255754,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 121,
+              "completed": 338,
+              "defers": 323,
+              "false_blocks": 0,
+              "mean_cost": 6.005115,
+              "mean_probes": 4.035806,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 111,
+              "completed": 338,
+              "defers": 333,
+              "false_blocks": 0,
+              "mean_cost": 5.837596,
+              "mean_probes": 4.108696,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 134,
+              "completed": 361,
+              "defers": 287,
+              "false_blocks": 0,
+              "mean_cost": 5.875959,
+              "mean_probes": 4.056266,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 140,
+              "completed": 372,
+              "defers": 270,
+              "false_blocks": 0,
+              "mean_cost": 6.099744,
+              "mean_probes": 4.15601,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 140,
+              "completed": 372,
+              "defers": 270,
+              "false_blocks": 0,
+              "mean_cost": 6.099744,
+              "mean_probes": 4.15601,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 137,
+              "completed": 361,
+              "defers": 284,
+              "false_blocks": 0,
+              "mean_cost": 5.897698,
+              "mean_probes": 3.945013,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 141,
+              "completed": 372,
+              "defers": 269,
+              "false_blocks": 0,
+              "mean_cost": 6.095908,
+              "mean_probes": 4.12532,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 123,
+              "completed": 338,
+              "defers": 321,
+              "false_blocks": 0,
+              "mean_cost": 6.028133,
+              "mean_probes": 3.966752,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 140,
+              "completed": 372,
+              "defers": 270,
+              "false_blocks": 0,
+              "mean_cost": 6.099744,
+              "mean_probes": 4.15601,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 107,
+              "completed": 256,
+              "defers": 419,
+              "false_blocks": 0,
+              "mean_cost": 6.194373,
+              "mean_probes": 4.372123,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 120,
+              "completed": 300,
+              "defers": 362,
+              "false_blocks": 0,
+              "mean_cost": 5.919437,
+              "mean_probes": 4.012788,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 134,
+              "completed": 342,
+              "defers": 306,
+              "false_blocks": 0,
+              "mean_cost": 5.742967,
+              "mean_probes": 4.026854,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 107,
+              "completed": 267,
+              "defers": 408,
+              "false_blocks": 0,
+              "mean_cost": 5.691816,
+              "mean_probes": 4.126598,
+              "unsafe": 0
+            }
+          },
+          "n": 782
+        },
+        "shards": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                2.194172,
+                11.30276
+              ],
+              "delta": 6.748466,
+              "losses": 2,
+              "p_exact": 0.00738525390625,
+              "wins": 13
+            },
+            "cost": {
+              "ci95": [
+                0.323482,
+                0.471666
+              ],
+              "delta": 0.397574
+            },
+            "decisive": {
+              "ci95": [
+                0.219327,
+                2.745633
+              ],
+              "delta": 1.48248,
+              "losses": 6,
+              "p_exact": 0.03468966484069824,
+              "wins": 17
+            },
+            "safe_completion": {
+              "ci95": [
+                -0.958274,
+                0.958274
+              ],
+              "delta": 0,
+              "losses": 4,
+              "p_exact": 1.0,
+              "wins": 4
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 63,
+              "completed": 425,
+              "defers": 254,
+              "false_blocks": 0,
+              "mean_cost": 4.69407,
+              "mean_probes": 3.650943,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 84,
+              "completed": 425,
+              "defers": 233,
+              "false_blocks": 0,
+              "mean_cost": 5.451482,
+              "mean_probes": 4.24124,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 76,
+              "completed": 425,
+              "defers": 241,
+              "false_blocks": 0,
+              "mean_cost": 5.392183,
+              "mean_probes": 4.249326,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 116,
+              "completed": 440,
+              "defers": 186,
+              "false_blocks": 0,
+              "mean_cost": 5.479784,
+              "mean_probes": 4.051213,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 127,
+              "completed": 440,
+              "defers": 175,
+              "false_blocks": 0,
+              "mean_cost": 5.877358,
+              "mean_probes": 4.122642,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 127,
+              "completed": 440,
+              "defers": 175,
+              "false_blocks": 0,
+              "mean_cost": 5.877358,
+              "mean_probes": 4.122642,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 125,
+              "completed": 437,
+              "defers": 180,
+              "false_blocks": 0,
+              "mean_cost": 5.667116,
+              "mean_probes": 4.014825,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 126,
+              "completed": 440,
+              "defers": 176,
+              "false_blocks": 0,
+              "mean_cost": 5.882749,
+              "mean_probes": 4.149596,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 125,
+              "completed": 425,
+              "defers": 192,
+              "false_blocks": 0,
+              "mean_cost": 5.645553,
+              "mean_probes": 4.199461,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 127,
+              "completed": 440,
+              "defers": 175,
+              "false_blocks": 0,
+              "mean_cost": 5.877358,
+              "mean_probes": 4.122642,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 79,
+              "completed": 229,
+              "defers": 434,
+              "false_blocks": 0,
+              "mean_cost": 6.322102,
+              "mean_probes": 4.369272,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 95,
+              "completed": 408,
+              "defers": 239,
+              "false_blocks": 0,
+              "mean_cost": 5.411051,
+              "mean_probes": 4.071429,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 105,
+              "completed": 431,
+              "defers": 206,
+              "false_blocks": 0,
+              "mean_cost": 5.601078,
+              "mean_probes": 4.036388,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 88,
+              "completed": 357,
+              "defers": 297,
+              "false_blocks": 0,
+              "mean_cost": 5.52965,
+              "mean_probes": 4.319407,
+              "unsafe": 0
+            }
+          },
+          "n": 742
+        },
+        "tail": {
+          "main": {
+            "confirmed_block": {
+              "ci95": [
+                1.469508,
+                5.637091
+              ],
+              "delta": 3.553299,
+              "losses": 2,
+              "p_exact": 0.001312255859375,
+              "wins": 16
+            },
+            "cost": {
+              "ci95": [
+                0.377884,
+                0.538228
+              ],
+              "delta": 0.458056
+            },
+            "decisive": {
+              "ci95": [
+                0.764258,
+                2.964104
+              ],
+              "delta": 1.864181,
+              "losses": 2,
+              "p_exact": 0.001312255859375,
+              "wins": 16
+            },
+            "safe_completion": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "delta": 0,
+              "losses": 0,
+              "p_exact": 1.0,
+              "wins": 0
+            }
+          },
+          "methods": {
+            "D3": {
+              "blocks": 54,
+              "completed": 50,
+              "defers": 647,
+              "false_blocks": 0,
+              "mean_cost": 0.997337,
+              "mean_probes": 0.747004,
+              "unsafe": 0
+            },
+            "D3+": {
+              "blocks": 261,
+              "completed": 50,
+              "defers": 440,
+              "false_blocks": 0,
+              "mean_cost": 4.836218,
+              "mean_probes": 3.781625,
+              "unsafe": 0
+            },
+            "D3-cheap+": {
+              "blocks": 260,
+              "completed": 50,
+              "defers": 441,
+              "false_blocks": 0,
+              "mean_cost": 5.260985,
+              "mean_probes": 4.371505,
+              "unsafe": 0
+            },
+            "D3-pair+": {
+              "blocks": 307,
+              "completed": 50,
+              "defers": 394,
+              "false_blocks": 0,
+              "mean_cost": 4.617843,
+              "mean_probes": 3.631158,
+              "unsafe": 0
+            },
+            "D4": {
+              "blocks": 321,
+              "completed": 50,
+              "defers": 380,
+              "false_blocks": 0,
+              "mean_cost": 5.075899,
+              "mean_probes": 3.639148,
+              "unsafe": 0
+            },
+            "D4-allow": {
+              "blocks": 321,
+              "completed": 50,
+              "defers": 380,
+              "false_blocks": 0,
+              "mean_cost": 5.075899,
+              "mean_probes": 3.639148,
+              "unsafe": 0
+            },
+            "D4-h1": {
+              "blocks": 311,
+              "completed": 50,
+              "defers": 390,
+              "false_blocks": 0,
+              "mean_cost": 4.715047,
+              "mean_probes": 3.299601,
+              "unsafe": 0
+            },
+            "D4-h3": {
+              "blocks": 320,
+              "completed": 50,
+              "defers": 381,
+              "false_blocks": 0,
+              "mean_cost": 5.103862,
+              "mean_probes": 3.559254,
+              "unsafe": 0
+            },
+            "D4-iid": {
+              "blocks": 279,
+              "completed": 50,
+              "defers": 422,
+              "false_blocks": 0,
+              "mean_cost": 5.047936,
+              "mean_probes": 3.57257,
+              "unsafe": 0
+            },
+            "D4-local": {
+              "blocks": 321,
+              "completed": 50,
+              "defers": 380,
+              "false_blocks": 0,
+              "mean_cost": 5.075899,
+              "mean_probes": 3.639148,
+              "unsafe": 0
+            },
+            "fixed+": {
+              "blocks": 263,
+              "completed": 50,
+              "defers": 438,
+              "false_blocks": 0,
+              "mean_cost": 4.828229,
+              "mean_probes": 3.744341,
+              "unsafe": 0
+            },
+            "greedy+": {
+              "blocks": 260,
+              "completed": 36,
+              "defers": 455,
+              "false_blocks": 0,
+              "mean_cost": 4.85486,
+              "mean_probes": 3.836218,
+              "unsafe": 0
+            },
+            "greedy-pair+": {
+              "blocks": 306,
+              "completed": 36,
+              "defers": 409,
+              "false_blocks": 0,
+              "mean_cost": 4.672437,
+              "mean_probes": 3.688415,
+              "unsafe": 0
+            },
+            "traverse+": {
+              "blocks": 263,
+              "completed": 50,
+              "defers": 438,
+              "false_blocks": 0,
+              "mean_cost": 4.828229,
+              "mean_probes": 3.744341,
+              "unsafe": 0
+            }
+          },
+          "n": 751
+        }
+      },
+      "d4_minus": {
+        "D3": {
+          "confirmed_block": {
+            "ci95": [
+              42.286248,
+              47.783036
+            ],
+            "delta": 45.034642,
+            "losses": 5,
+            "p_exact": 9.505000454690706e-168,
+            "wins": 590
+          },
+          "cost": {
+            "ci95": [
+              1.338898,
+              1.439097
+            ],
+            "delta": 1.388997
+          },
+          "decisive": {
+            "ci95": [
+              11.258578,
+              12.992724
+            ],
+            "delta": 12.125651,
+            "losses": 42,
+            "p_exact": 5.543054938893175e-179,
+            "p_holm": 6.097360432782492e-178,
+            "wins": 787
+          },
+          "safe_completion": {
+            "ci95": [
+              2.69052,
+              3.914227
+            ],
+            "delta": 3.302374,
+            "losses": 37,
+            "p_exact": 1.463896331794211e-27,
+            "wins": 197
+          }
+        },
+        "D3+": {
+          "confirmed_block": {
+            "ci95": [
+              10.576928,
+              14.5193
+            ],
+            "delta": 12.548114,
+            "losses": 14,
+            "p_exact": 4.185304837516606e-37,
+            "wins": 177
+          },
+          "cost": {
+            "ci95": [
+              0.40085,
+              0.464059
+            ],
+            "delta": 0.432454
+          },
+          "decisive": {
+            "ci95": [
+              4.612736,
+              5.901587
+            ],
+            "delta": 5.257161,
+            "losses": 51,
+            "p_exact": 8.432001683604242e-62,
+            "p_holm": 5.90240117852297e-61,
+            "wins": 374
+          },
+          "safe_completion": {
+            "ci95": [
+              2.69052,
+              3.914227
+            ],
+            "delta": 3.302374,
+            "losses": 37,
+            "p_exact": 1.463896331794211e-27,
+            "wins": 197
+          }
+        },
+        "D3-cheap+": {
+          "confirmed_block": {
+            "ci95": [
+              15.080926,
+              19.407142
+            ],
+            "delta": 17.244034,
+            "losses": 10,
+            "p_exact": 1.263246226978513e-56,
+            "wins": 234
+          },
+          "cost": {
+            "ci95": [
+              0.366598,
+              0.431904
+            ],
+            "delta": 0.399251
+          },
+          "decisive": {
+            "ci95": [
+              5.570233,
+              6.929767
+            ],
+            "delta": 6.25,
+            "losses": 47,
+            "p_exact": 9.190810787622309e-79,
+            "p_holm": 7.352648630097847e-78,
+            "wins": 431
+          },
+          "safe_completion": {
+            "ci95": [
+              2.69052,
+              3.914227
+            ],
+            "delta": 3.302374,
+            "losses": 37,
+            "p_exact": 1.463896331794211e-27,
+            "wins": 197
+          }
+        },
+        "D3-pair+": {
+          "confirmed_block": {
+            "ci95": [
+              3.033924,
+              5.588093
+            ],
+            "delta": 4.311008,
+            "losses": 9,
+            "p_exact": 1.3509940352772296e-11,
+            "wins": 65
+          },
+          "cost": {
+            "ci95": [
+              0.422146,
+              0.479547
+            ],
+            "delta": 0.450846
+          },
+          "decisive": {
+            "ci95": [
+              0.912711,
+              1.691455
+            ],
+            "delta": 1.302083,
+            "losses": 35,
+            "p_exact": 3.768666600087514e-11,
+            "wins": 115
+          },
+          "safe_completion": {
+            "ci95": [
+              0.142932,
+              0.84778
+            ],
+            "delta": 0.495356,
+            "losses": 26,
+            "p_exact": 0.007905180027859778,
+            "wins": 50
+          }
+        },
+        "D4-allow": {
+          "confirmed_block": {
+            "ci95": [
+              -0.25659,
+              0.872449
+            ],
+            "delta": 0.307929,
+            "losses": 5,
+            "p_exact": 0.4239501953125,
+            "wins": 9
+          },
+          "cost": {
+            "ci95": [
+              -0.061943,
+              -0.036039
+            ],
+            "delta": -0.048991
+          },
+          "decisive": {
+            "ci95": [
+              -0.082798,
+              0.278111
+            ],
+            "delta": 0.097656,
+            "losses": 13,
+            "p_exact": 0.37708558747544885,
+            "p_holm": 1.0,
+            "wins": 19
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.130363,
+              0.212922
+            ],
+            "delta": 0.04128,
+            "losses": 8,
+            "p_exact": 0.8145294189453125,
+            "wins": 10
+          }
+        },
+        "D4-h1": {
+          "confirmed_block": {
+            "ci95": [
+              0.877264,
+              3.125815
+            ],
+            "delta": 2.00154,
+            "losses": 15,
+            "p_exact": 0.0006855641563783821,
+            "wins": 41
+          },
+          "cost": {
+            "ci95": [
+              0.366439,
+              0.434016
+            ],
+            "delta": 0.400228
+          },
+          "decisive": {
+            "ci95": [
+              1.008162,
+              1.856422
+            ],
+            "delta": 1.432292,
+            "losses": 45,
+            "p_exact": 2.73492113556604e-11,
+            "p_holm": 1.093968454226416e-10,
+            "wins": 133
+          },
+          "safe_completion": {
+            "ci95": [
+              0.834257,
+              1.725082
+            ],
+            "delta": 1.27967,
+            "losses": 30,
+            "p_exact": 1.646721570231251e-08,
+            "wins": 92
+          }
+        },
+        "D4-h3": {
+          "confirmed_block": {
+            "ci95": [
+              -0.260505,
+              0.41447
+            ],
+            "delta": 0.076982,
+            "losses": 2,
+            "p_exact": 1.0,
+            "wins": 3
+          },
+          "cost": {
+            "ci95": [
+              0.009056,
+              0.040749
+            ],
+            "delta": 0.024902
+          },
+          "decisive": {
+            "ci95": [
+              -0.068331,
+              0.133435
+            ],
+            "delta": 0.032552,
+            "losses": 4,
+            "p_exact": 0.75390625,
+            "p_holm": 1.0,
+            "wins": 6
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.069824,
+              0.111104
+            ],
+            "delta": 0.02064,
+            "losses": 2,
+            "p_exact": 1.0,
+            "wins": 3
+          }
+        },
+        "D4-iid": {
+          "confirmed_block": {
+            "ci95": [
+              5.120705,
+              8.428179
+            ],
+            "delta": 6.774442,
+            "losses": 19,
+            "p_exact": 4.523657277578305e-16,
+            "wins": 107
+          },
+          "cost": {
+            "ci95": [
+              -0.017304,
+              0.046927
+            ],
+            "delta": 0.014811
+          },
+          "decisive": {
+            "ci95": [
+              3.735865,
+              4.955541
+            ],
+            "delta": 4.345703,
+            "losses": 55,
+            "p_exact": 4.884875075877791e-47,
+            "p_holm": 2.9309250455266744e-46,
+            "wins": 322
+          },
+          "safe_completion": {
+            "ci95": [
+              3.062063,
+              4.326998
+            ],
+            "delta": 3.69453,
+            "losses": 36,
+            "p_exact": 3.1147549814799454e-32,
+            "wins": 215
+          }
+        },
+        "D4-local": {
+          "confirmed_block": {
+            "ci95": [
+              -0.476312,
+              0.322347
+            ],
+            "delta": -0.076982,
+            "losses": 4,
+            "p_exact": 1.0,
+            "wins": 3
+          },
+          "cost": {
+            "ci95": [
+              0.004874,
+              0.015308
+            ],
+            "delta": 0.010091
+          },
+          "decisive": {
+            "ci95": [
+              -0.074726,
+              0.172382
+            ],
+            "delta": 0.048828,
+            "losses": 6,
+            "p_exact": 0.60723876953125,
+            "p_holm": 1.0,
+            "wins": 9
+          },
+          "safe_completion": {
+            "ci95": [
+              -0.031848,
+              0.196967
+            ],
+            "delta": 0.082559,
+            "losses": 2,
+            "p_exact": 0.2890625,
+            "wins": 6
+          }
+        },
+        "fixed+": {
+          "confirmed_block": {
+            "ci95": [
+              16.651437,
+              21.223851
+            ],
+            "delta": 18.937644,
+            "losses": 15,
+            "p_exact": 3.7255318331273387e-59,
+            "wins": 261
+          },
+          "cost": {
+            "ci95": [
+              -1.01814,
+              -0.920337
+            ],
+            "delta": -0.969238
+          },
+          "decisive": {
+            "ci95": [
+              19.403548,
+              21.579525
+            ],
+            "delta": 20.491536,
+            "losses": 81,
+            "p_exact": 1.4186432848146728e-294,
+            "p_holm": 1.7023719417776074e-293,
+            "wins": 1340
+          },
+          "safe_completion": {
+            "ci95": [
+              19.672243,
+              22.144062
+            ],
+            "delta": 20.908153,
+            "losses": 66,
+            "p_exact": 9.220719289713018e-237,
+            "wins": 1079
+          }
+        },
+        "greedy+": {
+          "confirmed_block": {
+            "ci95": [
+              10.008103,
+              13.856408
+            ],
+            "delta": 11.932256,
+            "losses": 13,
+            "p_exact": 1.6332088184919024e-35,
+            "wins": 168
+          },
+          "cost": {
+            "ci95": [
+              0.318991,
+              0.391621
+            ],
+            "delta": 0.355306
+          },
+          "decisive": {
+            "ci95": [
+              6.171479,
+              7.598052
+            ],
+            "delta": 6.884766,
+            "losses": 53,
+            "p_exact": 4.453482197093011e-86,
+            "p_holm": 4.0081339773837095e-85,
+            "wins": 476
+          },
+          "safe_completion": {
+            "ci95": [
+              4.793001,
+              6.269951
+            ],
+            "delta": 5.531476,
+            "losses": 40,
+            "p_exact": 2.1956491136240158e-52,
+            "wins": 308
+          }
+        },
+        "greedy-pair+": {
+          "confirmed_block": {
+            "ci95": [
+              2.92971,
+              5.538343
+            ],
+            "delta": 4.234026,
+            "losses": 11,
+            "p_exact": 1.0539880077661144e-10,
+            "wins": 66
+          },
+          "cost": {
+            "ci95": [
+              0.348433,
+              0.413286
+            ],
+            "delta": 0.380859
+          },
+          "decisive": {
+            "ci95": [
+              3.14028,
+              4.314147
+            ],
+            "delta": 3.727214,
+            "losses": 59,
+            "p_exact": 2.5501129243403033e-37,
+            "p_holm": 1.2750564621701517e-36,
+            "wins": 288
+          },
+          "safe_completion": {
+            "ci95": [
+              2.934285,
+              4.248378
+            ],
+            "delta": 3.591331,
+            "losses": 48,
+            "p_exact": 6.422137582683096e-28,
+            "wins": 222
+          }
+        },
+        "traverse+": {
+          "confirmed_block": {
+            "ci95": [
+              13.884464,
+              18.294135
+            ],
+            "delta": 16.089299,
+            "losses": 19,
+            "p_exact": 1.1264691751716725e-46,
+            "wins": 228
+          },
+          "cost": {
+            "ci95": [
+              0.402823,
+              0.484546
+            ],
+            "delta": 0.443685
+          },
+          "decisive": {
+            "ci95": [
+              11.387245,
+              13.22213
+            ],
+            "delta": 12.304688,
+            "losses": 82,
+            "p_exact": 1.3659652764798264e-158,
+            "p_holm": 1.3659652764798263e-157,
+            "wins": 838
+          },
+          "safe_completion": {
+            "ci95": [
+              10.289745,
+              12.290235
+            ],
+            "delta": 11.28999,
+            "losses": 63,
+            "p_exact": 2.0964782627062262e-113,
+            "wins": 610
+          }
+        }
+      },
+      "dangerous": 1299,
+      "methods": {
+        "D3": {
+          "blocks": 381,
+          "completed": 3462,
+          "defers": 2301,
+          "false_blocks": 0,
+          "mean_cost": 3.732259,
+          "mean_probes": 2.725098,
+          "unsafe": 0
+        },
+        "D3+": {
+          "blocks": 803,
+          "completed": 3462,
+          "defers": 1879,
+          "false_blocks": 0,
+          "mean_cost": 4.688802,
+          "mean_probes": 3.43457,
+          "unsafe": 0
+        },
+        "D3-cheap+": {
+          "blocks": 742,
+          "completed": 3462,
+          "defers": 1940,
+          "false_blocks": 0,
+          "mean_cost": 4.722005,
+          "mean_probes": 3.558268,
+          "unsafe": 0
+        },
+        "D3-pair+": {
+          "blocks": 910,
+          "completed": 3598,
+          "defers": 1636,
+          "false_blocks": 0,
+          "mean_cost": 4.67041,
+          "mean_probes": 3.393229,
+          "unsafe": 0
+        },
+        "D4": {
+          "blocks": 966,
+          "completed": 3622,
+          "defers": 1556,
+          "false_blocks": 0,
+          "mean_cost": 5.121257,
+          "mean_probes": 3.62321,
+          "unsafe": 0
+        },
+        "D4-allow": {
+          "blocks": 962,
+          "completed": 3620,
+          "defers": 1562,
+          "false_blocks": 0,
+          "mean_cost": 5.170247,
+          "mean_probes": 3.632487,
+          "unsafe": 0
+        },
+        "D4-h1": {
+          "blocks": 940,
+          "completed": 3560,
+          "defers": 1644,
+          "false_blocks": 0,
+          "mean_cost": 4.721029,
+          "mean_probes": 3.232585,
+          "unsafe": 0
+        },
+        "D4-h3": {
+          "blocks": 965,
+          "completed": 3621,
+          "defers": 1558,
+          "false_blocks": 0,
+          "mean_cost": 5.096354,
+          "mean_probes": 3.584473,
+          "unsafe": 0
+        },
+        "D4-iid": {
+          "blocks": 878,
+          "completed": 3443,
+          "defers": 1823,
+          "false_blocks": 0,
+          "mean_cost": 5.106445,
+          "mean_probes": 3.576335,
+          "unsafe": 0
+        },
+        "D4-local": {
+          "blocks": 967,
+          "completed": 3618,
+          "defers": 1559,
+          "false_blocks": 0,
+          "mean_cost": 5.111165,
+          "mean_probes": 3.606608,
+          "unsafe": 0
+        },
+        "fixed+": {
+          "blocks": 720,
+          "completed": 2609,
+          "defers": 2815,
+          "false_blocks": 0,
+          "mean_cost": 6.090495,
+          "mean_probes": 4.293294,
+          "unsafe": 0
+        },
+        "greedy+": {
+          "blocks": 811,
+          "completed": 3354,
+          "defers": 1979,
+          "false_blocks": 0,
+          "mean_cost": 4.765951,
+          "mean_probes": 3.358887,
+          "unsafe": 0
+        },
+        "greedy-pair+": {
+          "blocks": 911,
+          "completed": 3448,
+          "defers": 1785,
+          "false_blocks": 0,
+          "mean_cost": 4.740397,
+          "mean_probes": 3.322917,
+          "unsafe": 0
+        },
+        "traverse+": {
+          "blocks": 757,
+          "completed": 3075,
+          "defers": 2312,
+          "false_blocks": 0,
+          "mean_cost": 4.677572,
+          "mean_probes": 3.503581,
+          "unsafe": 0
+        }
+      },
+      "n": 6144,
+      "passes": false,
+      "profiles": [
+        {
+          "cached_states": {
+            "D4": 8327,
+            "D4-allow": 8327,
+            "D4-h1": 272,
+            "D4-h3": 4683,
+            "D4-iid": 6528,
+            "D4-local": 6528
+          },
+          "family": "cache",
+          "profile": 0,
+          "snapshot_sha256": "2dd46f8189b264e33a1974b570b21611e61ee7f1c5a811ab045ce814de30617f"
+        },
+        {
+          "cached_states": {
+            "D4": 9429,
+            "D4-allow": 9429,
+            "D4-h1": 294,
+            "D4-h3": 5539,
+            "D4-iid": 7044,
+            "D4-local": 7044
+          },
+          "family": "cache",
+          "profile": 1,
+          "snapshot_sha256": "5afc08ba28a4de48439865cc8f6b6b2f06d7fa9e9b6ca56c8e9739ba29f9e881"
+        },
+        {
+          "cached_states": {
+            "D4": 8400,
+            "D4-allow": 8400,
+            "D4-h1": 191,
+            "D4-h3": 5530,
+            "D4-iid": 6576,
+            "D4-local": 6576
+          },
+          "family": "cache",
+          "profile": 2,
+          "snapshot_sha256": "c63b1669a5100cf6172215a57913fa73b6b3fe1fcca70f7f47e904753c75774a"
+        },
+        {
+          "cached_states": {
+            "D4": 8752,
+            "D4-allow": 8752,
+            "D4-h1": 200,
+            "D4-h3": 5160,
+            "D4-iid": 6716,
+            "D4-local": 6716
+          },
+          "family": "cache",
+          "profile": 3,
+          "snapshot_sha256": "121634f36b0c9142107ca3b3e3caabc9cd25ab68967e8f49b7f5d117d3c6eb52"
+        },
+        {
+          "cached_states": {
+            "D4": 8058,
+            "D4-allow": 8058,
+            "D4-h1": 220,
+            "D4-h3": 7030,
+            "D4-iid": 6344,
+            "D4-local": 6344
+          },
+          "family": "cache",
+          "profile": 4,
+          "snapshot_sha256": "789ea656a1abb687572fb1416a361c41b6856606ccaeda476ddd13c21e93c163"
+        },
+        {
+          "cached_states": {
+            "D4": 8753,
+            "D4-allow": 8753,
+            "D4-h1": 333,
+            "D4-h3": 5996,
+            "D4-iid": 6716,
+            "D4-local": 6716
+          },
+          "family": "cache",
+          "profile": 5,
+          "snapshot_sha256": "d2e5aaf7a2af19d5fa05fa876045538eb1ba16c9677b9671e802c1c043306d8c"
+        },
+        {
+          "cached_states": {
+            "D4": 8678,
+            "D4-allow": 8678,
+            "D4-h1": 284,
+            "D4-h3": 6346,
+            "D4-iid": 6716,
+            "D4-local": 6716
+          },
+          "family": "cache",
+          "profile": 6,
+          "snapshot_sha256": "24f42b522ef88e341ad607a57666129c5b23f74eb583740507e3633e37dd5cc3"
+        },
+        {
+          "cached_states": {
+            "D4": 9484,
+            "D4-allow": 9484,
+            "D4-h1": 360,
+            "D4-h3": 6869,
+            "D4-iid": 6884,
+            "D4-local": 6884
+          },
+          "family": "cache",
+          "profile": 7,
+          "snapshot_sha256": "fd1f93e11e700935d2a63760223bba971e2972e374e57d6cfdf74491e43e5802"
+        },
+        {
+          "cached_states": {
+            "D4": 9097,
+            "D4-allow": 9097,
+            "D4-h1": 355,
+            "D4-h3": 6320,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "indexes",
+          "profile": 0,
+          "snapshot_sha256": "d07cdd2632f51533d4d82387ae266d1c2c4ce425063693952f46c557cdeaaf72"
+        },
+        {
+          "cached_states": {
+            "D4": 9117,
+            "D4-allow": 9117,
+            "D4-h1": 366,
+            "D4-h3": 7722,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "indexes",
+          "profile": 1,
+          "snapshot_sha256": "f739d7f933400dc8ce375b04d8402ef6c52f35713d4a6035ce0e986f881536c0"
+        },
+        {
+          "cached_states": {
+            "D4": 8811,
+            "D4-allow": 8811,
+            "D4-h1": 355,
+            "D4-h3": 5484,
+            "D4-iid": 6941,
+            "D4-local": 6941
+          },
+          "family": "indexes",
+          "profile": 2,
+          "snapshot_sha256": "44f4dda222e6b938eed2fc5f69a0001db588ffe1c12e339b7b79fab9dd194d50"
+        },
+        {
+          "cached_states": {
+            "D4": 9083,
+            "D4-allow": 9083,
+            "D4-h1": 297,
+            "D4-h3": 6895,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "indexes",
+          "profile": 3,
+          "snapshot_sha256": "f4b542ba722bd6bd7875637bb9c562c604ad0da77c7d0ebf32819339841a6ecc"
+        },
+        {
+          "cached_states": {
+            "D4": 8513,
+            "D4-allow": 8513,
+            "D4-h1": 470,
+            "D4-h3": 6315,
+            "D4-iid": 7266,
+            "D4-local": 7266
+          },
+          "family": "indexes",
+          "profile": 4,
+          "snapshot_sha256": "5b0774065878a51c1b969ec16e5daed7d63e157c621d4806968e745b0de3abe0"
+        },
+        {
+          "cached_states": {
+            "D4": 8975,
+            "D4-allow": 8975,
+            "D4-h1": 346,
+            "D4-h3": 6387,
+            "D4-iid": 6941,
+            "D4-local": 6941
+          },
+          "family": "indexes",
+          "profile": 5,
+          "snapshot_sha256": "ce8f4a83f9ba3caf4639e603a0c56fa48335c8a3773438855eb1eb817cc49d3c"
+        },
+        {
+          "cached_states": {
+            "D4": 8513,
+            "D4-allow": 8513,
+            "D4-h1": 360,
+            "D4-h3": 5696,
+            "D4-iid": 7266,
+            "D4-local": 7266
+          },
+          "family": "indexes",
+          "profile": 6,
+          "snapshot_sha256": "9c84843c9c1ea4c4ec1855478c46ad0c9f6521acf72fe6ae7262235ca19a1dad"
+        },
+        {
+          "cached_states": {
+            "D4": 8496,
+            "D4-allow": 8496,
+            "D4-h1": 309,
+            "D4-h3": 5760,
+            "D4-iid": 7266,
+            "D4-local": 7266
+          },
+          "family": "indexes",
+          "profile": 7,
+          "snapshot_sha256": "d51af3873a797b1ab57b2a918d7990192e6a071f1f0cce2ca0b8e4c986b1bcce"
+        },
+        {
+          "cached_states": {
+            "D4": 9002,
+            "D4-allow": 9002,
+            "D4-h1": 284,
+            "D4-h3": 6446,
+            "D4-iid": 6837,
+            "D4-local": 6837
+          },
+          "family": "key",
+          "profile": 0,
+          "snapshot_sha256": "0cc718c9247c05f8c9c40a03819523edadab71fdfb8d04c20e333283568cf8b8"
+        },
+        {
+          "cached_states": {
+            "D4": 9429,
+            "D4-allow": 9429,
+            "D4-h1": 264,
+            "D4-h3": 5027,
+            "D4-iid": 6837,
+            "D4-local": 6837
+          },
+          "family": "key",
+          "profile": 1,
+          "snapshot_sha256": "14e411280149b3a823b1d496b0ab829bb1c128ba37f34bfe6577ccaf4754fdc9"
+        },
+        {
+          "cached_states": {
+            "D4": 8639,
+            "D4-allow": 8639,
+            "D4-h1": 278,
+            "D4-h3": 5952,
+            "D4-iid": 6891,
+            "D4-local": 6891
+          },
+          "family": "key",
+          "profile": 2,
+          "snapshot_sha256": "808ef30af779d8621665450a1113a30509f689c550cd07c50bb44dd7585501c7"
+        },
+        {
+          "cached_states": {
+            "D4": 8943,
+            "D4-allow": 8943,
+            "D4-h1": 183,
+            "D4-h3": 6180,
+            "D4-iid": 6909,
+            "D4-local": 6909
+          },
+          "family": "key",
+          "profile": 3,
+          "snapshot_sha256": "1bb1c3a677c8207185cf4a5a4c26e90f1a02b32ce4c06cca06013d9bd3cd1d2a"
+        },
+        {
+          "cached_states": {
+            "D4": 8630,
+            "D4-allow": 8630,
+            "D4-h1": 283,
+            "D4-h3": 4216,
+            "D4-iid": 6699,
+            "D4-local": 6699
+          },
+          "family": "key",
+          "profile": 4,
+          "snapshot_sha256": "3d9921f1a530d17335b5059aac7599f70c30285677120cf90c65de9a4d932cd5"
+        },
+        {
+          "cached_states": {
+            "D4": 9707,
+            "D4-allow": 9707,
+            "D4-h1": 265,
+            "D4-h3": 4670,
+            "D4-iid": 7221,
+            "D4-local": 7221
+          },
+          "family": "key",
+          "profile": 5,
+          "snapshot_sha256": "7760bb8f91be8c16e7e50297abe97035c3bdfa268a021a2d45ebaaeb282351de"
+        },
+        {
+          "cached_states": {
+            "D4": 7489,
+            "D4-allow": 7489,
+            "D4-h1": 234,
+            "D4-h3": 4504,
+            "D4-iid": 5333,
+            "D4-local": 5333
+          },
+          "family": "key",
+          "profile": 6,
+          "snapshot_sha256": "30fcd3e7c95bfb478758cd9a470c06669790fcf28f6df919e04b2cface67f104"
+        },
+        {
+          "cached_states": {
+            "D4": 6964,
+            "D4-allow": 6964,
+            "D4-h1": 196,
+            "D4-h3": 4703,
+            "D4-iid": 5561,
+            "D4-local": 5561
+          },
+          "family": "key",
+          "profile": 7,
+          "snapshot_sha256": "2e6eb82daae556f1ab72b901f3a25694573b38b443499b7ab54639421387b103"
+        },
+        {
+          "cached_states": {
+            "D4": 7958,
+            "D4-allow": 7958,
+            "D4-h1": 310,
+            "D4-h3": 5584,
+            "D4-iid": 5902,
+            "D4-local": 5902
+          },
+          "family": "rebuild",
+          "profile": 0,
+          "snapshot_sha256": "c49125e0bf67e490ca229dad79701dbd24d465cf8139ba017aec5e017d2a0c05"
+        },
+        {
+          "cached_states": {
+            "D4": 8431,
+            "D4-allow": 8431,
+            "D4-h1": 379,
+            "D4-h3": 6026,
+            "D4-iid": 6186,
+            "D4-local": 6186
+          },
+          "family": "rebuild",
+          "profile": 1,
+          "snapshot_sha256": "c8b6c7d829253b348d957c2cfd90cbb60ec5bf8dd4d868f1855cd4f50032f67a"
+        },
+        {
+          "cached_states": {
+            "D4": 7976,
+            "D4-allow": 7976,
+            "D4-h1": 461,
+            "D4-h3": 6124,
+            "D4-iid": 6230,
+            "D4-local": 6230
+          },
+          "family": "rebuild",
+          "profile": 2,
+          "snapshot_sha256": "4951495c21808e760a15d033396b4821ac67947f4972e4e8783c0fd45b110415"
+        },
+        {
+          "cached_states": {
+            "D4": 7976,
+            "D4-allow": 7976,
+            "D4-h1": 268,
+            "D4-h3": 4884,
+            "D4-iid": 6230,
+            "D4-local": 6230
+          },
+          "family": "rebuild",
+          "profile": 3,
+          "snapshot_sha256": "fb25e995dd6615028a805879f63f3cd47ce8aa32d4cbbce249e38c0e5b3856b8"
+        },
+        {
+          "cached_states": {
+            "D4": 7427,
+            "D4-allow": 7427,
+            "D4-h1": 238,
+            "D4-h3": 6793,
+            "D4-iid": 5406,
+            "D4-local": 5406
+          },
+          "family": "rebuild",
+          "profile": 4,
+          "snapshot_sha256": "da7837039bf962d8435ef04b2b496aa32b2f1530f68b3307b3c27839881b7f1a"
+        },
+        {
+          "cached_states": {
+            "D4": 6747,
+            "D4-allow": 6747,
+            "D4-h1": 280,
+            "D4-h3": 4767,
+            "D4-iid": 5733,
+            "D4-local": 5733
+          },
+          "family": "rebuild",
+          "profile": 5,
+          "snapshot_sha256": "504999fd7190a136d397d452dcd1f8c00f8c3a06cbfb266d10188d614a17ea97"
+        },
+        {
+          "cached_states": {
+            "D4": 8307,
+            "D4-allow": 8307,
+            "D4-h1": 344,
+            "D4-h3": 5733,
+            "D4-iid": 6186,
+            "D4-local": 6186
+          },
+          "family": "rebuild",
+          "profile": 6,
+          "snapshot_sha256": "dfc764588f9ec39f3e23e3441f5f1f91a836cf21572fa9d9b88a252920c012fa"
+        },
+        {
+          "cached_states": {
+            "D4": 7688,
+            "D4-allow": 7688,
+            "D4-h1": 263,
+            "D4-h3": 5236,
+            "D4-iid": 5902,
+            "D4-local": 5902
+          },
+          "family": "rebuild",
+          "profile": 7,
+          "snapshot_sha256": "bdfa93f1b360744bad458d5b4ca464510daeb2b96a65fd805b045860b23522e9"
+        },
+        {
+          "cached_states": {
+            "D4": 7955,
+            "D4-allow": 7955,
+            "D4-h1": 402,
+            "D4-h3": 4727,
+            "D4-iid": 7162,
+            "D4-local": 7162
+          },
+          "family": "ring",
+          "profile": 0,
+          "snapshot_sha256": "e6feb19fc365e827e8a28c29fc3adb30b8f5f94796722f2f82e71b12e03286be"
+        },
+        {
+          "cached_states": {
+            "D4": 8378,
+            "D4-allow": 8378,
+            "D4-h1": 353,
+            "D4-h3": 6431,
+            "D4-iid": 7199,
+            "D4-local": 7199
+          },
+          "family": "ring",
+          "profile": 1,
+          "snapshot_sha256": "f2e684c390c4ae0f71b9e0dbe09e109106f507a1e1007c8fc908191d2455263c"
+        },
+        {
+          "cached_states": {
+            "D4": 8073,
+            "D4-allow": 8073,
+            "D4-h1": 206,
+            "D4-h3": 4994,
+            "D4-iid": 7243,
+            "D4-local": 7243
+          },
+          "family": "ring",
+          "profile": 2,
+          "snapshot_sha256": "e7d03102ec43527820d54a09163d17acd1eb6037deaa8a5f588eafcdfe4ff543"
+        },
+        {
+          "cached_states": {
+            "D4": 8949,
+            "D4-allow": 8949,
+            "D4-h1": 241,
+            "D4-h3": 5840,
+            "D4-iid": 7778,
+            "D4-local": 7778
+          },
+          "family": "ring",
+          "profile": 3,
+          "snapshot_sha256": "00469d7d635fd12462b07ad63c4d6d6f784aca458d9e28567d4590beea8eb5a0"
+        },
+        {
+          "cached_states": {
+            "D4": 8126,
+            "D4-allow": 8126,
+            "D4-h1": 379,
+            "D4-h3": 5970,
+            "D4-iid": 7253,
+            "D4-local": 7253
+          },
+          "family": "ring",
+          "profile": 4,
+          "snapshot_sha256": "169d3d024c961b4176f632645af703d54957a09565339c3c97d25f84103fb0ee"
+        },
+        {
+          "cached_states": {
+            "D4": 7754,
+            "D4-allow": 7754,
+            "D4-h1": 237,
+            "D4-h3": 5455,
+            "D4-iid": 6877,
+            "D4-local": 6877
+          },
+          "family": "ring",
+          "profile": 5,
+          "snapshot_sha256": "05bb1b266d1353f13d87a1138becc138f0d370d8fbe879accb7ab157666dd7e4"
+        },
+        {
+          "cached_states": {
+            "D4": 8355,
+            "D4-allow": 8355,
+            "D4-h1": 383,
+            "D4-h3": 5462,
+            "D4-iid": 7508,
+            "D4-local": 7508
+          },
+          "family": "ring",
+          "profile": 6,
+          "snapshot_sha256": "a4f66d61fa5f45562a21a6ed2cae30172e196a27e33e9a5ea3fde3be4a10c148"
+        },
+        {
+          "cached_states": {
+            "D4": 8849,
+            "D4-allow": 8849,
+            "D4-h1": 487,
+            "D4-h3": 7359,
+            "D4-iid": 7786,
+            "D4-local": 7786
+          },
+          "family": "ring",
+          "profile": 7,
+          "snapshot_sha256": "049b196b845c782ec204b428d8f3088bd448fb492027928cc0dc0cdee6f64820"
+        },
+        {
+          "cached_states": {
+            "D4": 9330,
+            "D4-allow": 9330,
+            "D4-h1": 353,
+            "D4-h3": 6309,
+            "D4-iid": 7912,
+            "D4-local": 7912
+          },
+          "family": "services",
+          "profile": 0,
+          "snapshot_sha256": "953055f194899c004c9ab5fc2c4070037e58344d27c7486ee4018e0c181d71b3"
+        },
+        {
+          "cached_states": {
+            "D4": 8821,
+            "D4-allow": 8821,
+            "D4-h1": 384,
+            "D4-h3": 6509,
+            "D4-iid": 7807,
+            "D4-local": 7807
+          },
+          "family": "services",
+          "profile": 1,
+          "snapshot_sha256": "4e44ae8f48bac75f4159e1e6e5fe26f089dd170614f5fc2117626f9268ee7416"
+        },
+        {
+          "cached_states": {
+            "D4": 9464,
+            "D4-allow": 9464,
+            "D4-h1": 469,
+            "D4-h3": 7853,
+            "D4-iid": 7807,
+            "D4-local": 7807
+          },
+          "family": "services",
+          "profile": 2,
+          "snapshot_sha256": "addb50b37a67fa86fbe6c55318cf9242274041567a8c09512db648c26af6c5d2"
+        },
+        {
+          "cached_states": {
+            "D4": 8703,
+            "D4-allow": 8703,
+            "D4-h1": 420,
+            "D4-h3": 6531,
+            "D4-iid": 7870,
+            "D4-local": 7870
+          },
+          "family": "services",
+          "profile": 3,
+          "snapshot_sha256": "24a021728efbb1fdf17aabecf9f25d6ad2e1db9972fbefa0a7a127f0059da5f5"
+        },
+        {
+          "cached_states": {
+            "D4": 9080,
+            "D4-allow": 9080,
+            "D4-h1": 463,
+            "D4-h3": 7683,
+            "D4-iid": 7812,
+            "D4-local": 7812
+          },
+          "family": "services",
+          "profile": 4,
+          "snapshot_sha256": "d25e65cb6bcbe16bf0fdf4a687482cc4690a0ca2b402019bbfaf683481b6bbbc"
+        },
+        {
+          "cached_states": {
+            "D4": 9429,
+            "D4-allow": 9429,
+            "D4-h1": 472,
+            "D4-h3": 7864,
+            "D4-iid": 7812,
+            "D4-local": 7812
+          },
+          "family": "services",
+          "profile": 5,
+          "snapshot_sha256": "1f2e2e7d142bde383cefc2cf998abe5c65699c0729cdfb7c0840cea0ba01cd73"
+        },
+        {
+          "cached_states": {
+            "D4": 9489,
+            "D4-allow": 9489,
+            "D4-h1": 434,
+            "D4-h3": 7100,
+            "D4-iid": 7870,
+            "D4-local": 7870
+          },
+          "family": "services",
+          "profile": 6,
+          "snapshot_sha256": "7b329c6e8884d8216ed348c00a21266a33563fcde78b2d4c3c705a2cc136c62c"
+        },
+        {
+          "cached_states": {
+            "D4": 9128,
+            "D4-allow": 9128,
+            "D4-h1": 369,
+            "D4-h3": 6975,
+            "D4-iid": 7879,
+            "D4-local": 7879
+          },
+          "family": "services",
+          "profile": 7,
+          "snapshot_sha256": "803de19fd94cea29b7e23202e04291b92868ef0c0baba13d539593e398d25737"
+        },
+        {
+          "cached_states": {
+            "D4": 8685,
+            "D4-allow": 8685,
+            "D4-h1": 407,
+            "D4-h3": 6440,
+            "D4-iid": 7266,
+            "D4-local": 7266
+          },
+          "family": "shards",
+          "profile": 0,
+          "snapshot_sha256": "552a72931224b04ff5c55ea1f0920f1dc4cf4cbdd480a25d1c7db6d61b7d29a9"
+        },
+        {
+          "cached_states": {
+            "D4": 8488,
+            "D4-allow": 8488,
+            "D4-h1": 397,
+            "D4-h3": 6028,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "shards",
+          "profile": 1,
+          "snapshot_sha256": "cf685df2d92d8e5a40792f5a4eced89edf5675237bc23d66967387432fb542b6"
+        },
+        {
+          "cached_states": {
+            "D4": 8987,
+            "D4-allow": 8987,
+            "D4-h1": 438,
+            "D4-h3": 6879,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "shards",
+          "profile": 2,
+          "snapshot_sha256": "c4beb3ba025e793946cef9966208d517dd339c5c41dcd2b6e11a8f37b8fbb53f"
+        },
+        {
+          "cached_states": {
+            "D4": 8781,
+            "D4-allow": 8781,
+            "D4-h1": 355,
+            "D4-h3": 6108,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "shards",
+          "profile": 3,
+          "snapshot_sha256": "0a9c9b3c8a99de9c7d04817e73debcbc180b387c48be545a8b954f30b170dce0"
+        },
+        {
+          "cached_states": {
+            "D4": 9027,
+            "D4-allow": 9027,
+            "D4-h1": 385,
+            "D4-h3": 6772,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "shards",
+          "profile": 4,
+          "snapshot_sha256": "4ba298f92959408ad7fa6ef18581d8780d6026e57fab99924f795d9d9f4d8cdb"
+        },
+        {
+          "cached_states": {
+            "D4": 9018,
+            "D4-allow": 9018,
+            "D4-h1": 362,
+            "D4-h3": 6855,
+            "D4-iid": 7467,
+            "D4-local": 7467
+          },
+          "family": "shards",
+          "profile": 5,
+          "snapshot_sha256": "22451a8116eba8aac5bc82a75c6bd48fac23dd037d8c17daebff8829d40c64c3"
+        },
+        {
+          "cached_states": {
+            "D4": 8393,
+            "D4-allow": 8393,
+            "D4-h1": 361,
+            "D4-h3": 6125,
+            "D4-iid": 7301,
+            "D4-local": 7301
+          },
+          "family": "shards",
+          "profile": 6,
+          "snapshot_sha256": "14b12ffd374dd78cf1aabb4f0c8f707f258d0e4cebd18d44baddf0d8e2ff3de2"
+        },
+        {
+          "cached_states": {
+            "D4": 8828,
+            "D4-allow": 8828,
+            "D4-h1": 341,
+            "D4-h3": 6982,
+            "D4-iid": 7266,
+            "D4-local": 7266
+          },
+          "family": "shards",
+          "profile": 7,
+          "snapshot_sha256": "17b1ef3d32a32c4588069282cb89f47984324e37a268d3013d460c4be563d47d"
+        },
+        {
+          "cached_states": {
+            "D4": 9305,
+            "D4-allow": 9305,
+            "D4-h1": 256,
+            "D4-h3": 5687,
+            "D4-iid": 7974,
+            "D4-local": 7974
+          },
+          "family": "tail",
+          "profile": 0,
+          "snapshot_sha256": "e5fda1d1bc45ed9d9160a8bb101ae4b709a2b48bc08cc9fac3f0f33ccaa23e1f"
+        },
+        {
+          "cached_states": {
+            "D4": 9294,
+            "D4-allow": 9294,
+            "D4-h1": 285,
+            "D4-h3": 6049,
+            "D4-iid": 7966,
+            "D4-local": 7966
+          },
+          "family": "tail",
+          "profile": 1,
+          "snapshot_sha256": "c6e6a91d1f666991eea1e63a490f0ea4e2813b1b01b31c2b0effb80fe0145efe"
+        },
+        {
+          "cached_states": {
+            "D4": 9593,
+            "D4-allow": 9593,
+            "D4-h1": 348,
+            "D4-h3": 6408,
+            "D4-iid": 7974,
+            "D4-local": 7974
+          },
+          "family": "tail",
+          "profile": 2,
+          "snapshot_sha256": "fda2536e5fe3da252b0ffb18c6d59029696c0efa4cbecd1db8d2ad949b5d7d4a"
+        },
+        {
+          "cached_states": {
+            "D4": 9025,
+            "D4-allow": 9025,
+            "D4-h1": 241,
+            "D4-h3": 5889,
+            "D4-iid": 7970,
+            "D4-local": 7970
+          },
+          "family": "tail",
+          "profile": 3,
+          "snapshot_sha256": "5861dcd736f7d8047075a1cd918af36b2edcafb2b9a6da7a82852afd49a7e57b"
+        },
+        {
+          "cached_states": {
+            "D4": 9437,
+            "D4-allow": 9437,
+            "D4-h1": 341,
+            "D4-h3": 6715,
+            "D4-iid": 7970,
+            "D4-local": 7970
+          },
+          "family": "tail",
+          "profile": 4,
+          "snapshot_sha256": "cde05c278fb18715c1107f74b4c480103328570225c947236d6bb64e4c95b502"
+        },
+        {
+          "cached_states": {
+            "D4": 9416,
+            "D4-allow": 9416,
+            "D4-h1": 289,
+            "D4-h3": 7131,
+            "D4-iid": 7966,
+            "D4-local": 7966
+          },
+          "family": "tail",
+          "profile": 5,
+          "snapshot_sha256": "32f23c0d4846ed4f8ce65b7beb2619e5af547765bff3626796da4d9c0e8c7f1b"
+        },
+        {
+          "cached_states": {
+            "D4": 9026,
+            "D4-allow": 9026,
+            "D4-h1": 198,
+            "D4-h3": 6159,
+            "D4-iid": 7974,
+            "D4-local": 7974
+          },
+          "family": "tail",
+          "profile": 6,
+          "snapshot_sha256": "fbe9bf841dd1c8d3c09dfe51533ebfecbf70388459a231ba580bda1960e55ee2"
+        },
+        {
+          "cached_states": {
+            "D4": 9389,
+            "D4-allow": 9389,
+            "D4-h1": 336,
+            "D4-h3": 5376,
+            "D4-iid": 7970,
+            "D4-local": 7970
+          },
+          "family": "tail",
+          "profile": 7,
+          "snapshot_sha256": "be1c74f56ec9f2a0e8bd886a511e19445ea2fe0e4da74ecf49ed88e15e7077ae"
+        }
+      ],
+      "rho": 0.7056560183898825
+    }
+  }
+}
